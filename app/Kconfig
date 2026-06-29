@@ -661,6 +661,16 @@ endif # ZMK_LOW_PRIORITY_WORK_QUEUE
 
 endmenu # Advanced
 
+menu "Aux Port"
+
+config ZMK_AUX_PORT
+    bool "I2S Aux Port"
+    depends on I2S
+    help
+      Enable the I2S-driven aux port with BT LE audio transport.
+
+endmenu # Aux Port
+
 endmenu # ZMK
 
 if SOC_FAMILY_NORDIC_NRF

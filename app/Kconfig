@@ -669,6 +669,24 @@ config ZMK_AUX_PORT
     help
       Enable the I2S-driven aux port with BT LE audio transport.
 
+config ZMK_BT_AUDIO
+    bool "BT LE Audio sink"
+    depends on ZMK_AUX_PORT
+    depends on BT_BAP_UNICAST_SERVER
+    depends on BT_PACS
+    depends on LIBLC3
+    help
+      Enable the Bluetooth LE Audio unicast sink.  Receives LC3-encoded
+      audio from a connected host and outputs decoded PCM via I2S.
+
+config ZMK_BT_AUDIO_INIT_PRIORITY
+    int
+    depends on ZMK_BT_AUDIO
+    default 51
+    help
+      SYS_INIT priority for bt_audio.  Must be greater than
+      CONFIG_ZMK_BLE_INIT_PRIORITY (default 50) so BT is enabled first.
+
 endmenu # Aux Port
 
 endmenu # ZMK

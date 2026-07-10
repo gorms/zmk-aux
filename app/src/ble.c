@@ -34,6 +34,11 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 #include <zmk/ble.h>
 #include <zmk/keys.h>
 #include <zmk/split/bluetooth/uuid.h>
+
+#if IS_ENABLED(CONFIG_ZMK_BT_AUDIO)
+#include <zephyr/bluetooth/audio/pacs.h>
+#include <zephyr/bluetooth/audio/bap.h>
+#endif
 #include <zmk/event_manager.h>
 #include <zmk/events/ble_active_profile_changed.h>
 
@@ -72,8 +77,13 @@ BUILD_ASSERT(
 static struct bt_data zmk_ble_ad[] = {
     BT_DATA_BYTES(BT_DATA_GAP_APPEARANCE, BT_BYTES_LIST_LE16(CONFIG_BT_DEVICE_APPEARANCE)),
     BT_DATA_BYTES(BT_DATA_FLAGS, (BT_LE_AD_GENERAL | BT_LE_AD_NO_BREDR)),
-    BT_DATA_BYTES(BT_DATA_UUID16_SOME, BT_UUID_16_ENCODE(BT_UUID_HIDS_VAL), /* HID Service */
-                  BT_UUID_16_ENCODE(BT_UUID_BAS_VAL)                        /* Battery Service */
+    BT_DATA_BYTES(BT_DATA_UUID16_SOME,
+                  BT_UUID_16_ENCODE(BT_UUID_HIDS_VAL), /* HID Service */
+                  BT_UUID_16_ENCODE(BT_UUID_BAS_VAL)   /* Battery Service */
+#if IS_ENABLED(CONFIG_ZMK_BT_AUDIO)
+                  , BT_UUID_16_ENCODE(BT_UUID_PACS_VAL) /* Published Audio Capabilities */
+                  , BT_UUID_16_ENCODE(BT_UUID_ASCS_VAL) /* Audio Stream Control Service */
+#endif
                   ),
 };
 

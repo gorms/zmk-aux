@@ -37,6 +37,22 @@
     pinctrl-names = "default", "sleep";
 };
 
+/*
+ * USB Audio Class 1 speaker: enumerates alongside ZMK's USB HID keyboard as a
+ * composite device.  Host-streamed PCM is fed into the same I2S aux port as
+ * the BT LE Audio sink.  Fixed 48 kHz / 16-bit / stereo (see usb_audio.c).
+ */
+&zephyr_udc0 {
+    aux_usb_speaker: usb_audio_hp {
+        compatible = "usb-audio-hp";
+        sample-rate-hz = <48000>;
+        resolution = <16>;
+        channel-l;
+        channel-r;
+        feature-mute;
+    };
+};
+
 / {
     chosen {
         zmk,kscan = &kscan0;

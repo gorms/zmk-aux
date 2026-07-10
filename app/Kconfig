@@ -687,6 +687,26 @@ config ZMK_BT_AUDIO_INIT_PRIORITY
       SYS_INIT priority for bt_audio.  Must be greater than
       CONFIG_ZMK_BLE_INIT_PRIORITY (default 50) so BT is enabled first.
 
+config ZMK_AUX_USB_AUDIO
+    bool "USB Audio sink"
+    depends on ZMK_AUX_PORT
+    depends on USB_DEVICE_STACK
+    select USB_DEVICE_AUDIO
+    help
+      Enable a USB Audio Class 1 speaker sink.  The device enumerates as a
+      USB speaker; PCM streamed from the host is decoded to I2S using the
+      same aux port pipeline as the BT LE Audio sink.  Useful for bring-up
+      without an LE Audio source.
+
+config ZMK_AUX_USB_AUDIO_INIT_PRIORITY
+    int
+    depends on ZMK_AUX_USB_AUDIO
+    default 94
+    help
+      SYS_INIT priority for registering the USB audio ops.  Must be less
+      than CONFIG_ZMK_USB_INIT_PRIORITY (default 96) so the callbacks are
+      registered before ZMK enables USB.
+
 endmenu # Aux Port
 
 endmenu # ZMK

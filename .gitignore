@@ -6,6 +6,7 @@
 /zephyr
 /zmk-config
 /build
+/build_netcore
 
 # macOS
 *.DS_Store

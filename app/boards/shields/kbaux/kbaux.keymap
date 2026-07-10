@@ -12,8 +12,14 @@
         compatible = "zmk,keymap";
 
         default_layer {
+            /*
+             * Real keycodes so USB HID is verifiable during bring-up:
+             * press SW1-SW4 and A/B/C/D should type on the host.
+             * BT profile controls for later:
+             *   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_CLR  &bt BT_NXT
+             */
             bindings = <
-                &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_CLR  &bt BT_NXT
+                &kp A  &kp B  &kp C  &kp D
             >;
         };
     };

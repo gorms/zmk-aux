@@ -8,7 +8,7 @@
  *
  * Pipeline:
  *   BT LE Audio source → up to 2 CIS (L + R mono LC3 streams)
- *   → lc3_decode() per channel → interleave → aux_port_submit_pcm() → I2S
+ *   → lc3_decode() per channel → interleave → aux_port_push() → I2S
  *
  * The host sends one stream_recv() callback per CIS per interval.  We
  * buffer each channel's decoded PCM and submit to I2S when all active
@@ -138,10 +138,12 @@ static void mix_and_submit(int n_samples)
         }
     }
 
-    int ret = aux_port_submit_pcm(mix_buf, (size_t)(n_samples * 2));
-    if (ret < 0 && ret != -EAGAIN) {
-        LOG_WRN("PCM submit failed: %d — restarting I2S", ret);
-        aux_port_stream_start(active_sample_rate, active_frame_dur_us, 2);
+    int ret = aux_port_push(ZMK_AUX_SRC_BT, active_sample_rate, 2, mix_buf,
+                            (size_t)(n_samples * 2));
+    /* -EBUSY: USB owns the sink. -ENOSPC: FIFO full (host outrunning us).
+     * Both are expected transients — just drop the frame. */
+    if (ret < 0 && ret != -EBUSY && ret != -ENOSPC) {
+        LOG_WRN("PCM push failed: %d", ret);
     }
 }
 
@@ -195,13 +197,7 @@ static void stream_started(struct bt_bap_stream *stream)
     n_active++;
     LOG_INF("Audio stream %p started (%u active)", (void *)stream, n_active);
 
-    /* Start I2S on the first channel; subsequent channels join the running stream. */
-    if (n_active == 1) {
-        int ret = aux_port_stream_start(active_sample_rate, active_frame_dur_us, 2);
-        if (ret < 0) {
-            LOG_ERR("aux_port_stream_start failed: %d", ret);
-        }
-    }
+    /* The I2S sink starts implicitly on the first pushed PCM frame. */
 }
 
 static void stream_metadata_updated(struct bt_bap_stream *stream)
@@ -231,7 +227,7 @@ static void stream_stopped(struct bt_bap_stream *stream, uint8_t reason)
             (void *)stream, reason, n_active);
 
     if (n_active == 0) {
-        aux_port_stream_stop();
+        /* Stop pushing; the sink releases itself after a sustained underrun. */
         n_ready = 0;
     }
 }

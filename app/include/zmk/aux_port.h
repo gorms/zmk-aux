@@ -9,27 +9,37 @@
 #include <stddef.h>
 
 /**
- * Configure and start the I2S TX stream.
- *
- * @param sample_rate_hz  PCM sample rate (must match codec negotiation)
- * @param frame_duration_us  LC3 frame duration in microseconds (7500 or 10000)
- * @param n_channels  Number of audio channels (1 or 2)
- * @return 0 on success, negative errno on failure
+ * Audio sources that can drive the single I2S sink, ordered by priority.
+ * Higher value wins: an active USB stream preempts BT, and BT resumes
+ * automatically once USB goes idle.
  */
-int aux_port_stream_start(uint32_t sample_rate_hz, uint32_t frame_duration_us,
-                          uint8_t n_channels);
-
-/** Stop the I2S TX stream and drain pending blocks. */
-void aux_port_stream_stop(void);
+enum zmk_aux_source {
+    ZMK_AUX_SRC_BT  = 1,
+    ZMK_AUX_SRC_USB = 2,
+};
 
 /**
- * Submit one decoded PCM frame to the I2S TX queue.
+ * Push interleaved PCM to the shared I2S sink. Non-blocking and size-agnostic:
+ * the sink buffers samples in an internal FIFO and slices them into I2S DMA
+ * blocks on its own, so callers may push whatever chunk size they have (a 1 ms
+ * USB packet, a 10 ms LC3 frame, ...).
  *
- * Must be called from a thread context (not ISR). Blocks briefly when the
- * TX slab is exhausted (i.e. I2S is not consuming fast enough).
+ * The sink lifecycle is implicit: it starts on the first accepted push and
+ * releases after a sustained underrun (the source stopped). Ownership is
+ * arbitrated by @ref zmk_aux_source priority — a push from a source outranked
+ * by the current owner is dropped; a push from an equal-or-higher source
+ * (re)claims the sink, discarding any buffered PCM from the previous owner.
  *
- * @param pcm     Interleaved 16-bit signed PCM samples
- * @param n_samples  Total samples (channels * samples_per_frame)
- * @return 0 on success, -EAGAIN if stream is not running, negative errno otherwise
+ * Must be called from thread context (not ISR-safe only in the sense that it
+ * takes a mutex; it never blocks on I/O).
+ *
+ * @param source          Submitting audio source
+ * @param sample_rate_hz  PCM sample rate in Hz
+ * @param n_channels      Channel count (interleaving of @p pcm)
+ * @param pcm             Interleaved 16-bit signed PCM samples
+ * @param n_samples       Total samples (n_channels * samples_per_channel)
+ * @return 0 on success, -EBUSY if outranked by the current owner, -ENOSPC if
+ *         the FIFO is full (source outrunning real time), -EINVAL on bad args
  */
-int aux_port_submit_pcm(const int16_t *pcm, size_t n_samples);
+int aux_port_push(enum zmk_aux_source source, uint32_t sample_rate_hz,
+                  uint8_t n_channels, const int16_t *pcm, size_t n_samples);

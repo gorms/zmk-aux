@@ -256,7 +256,7 @@ static void tx_thread(void *a, void *b, void *c)
     }
 }
 
-K_THREAD_DEFINE(aux_tx_tid, 1536, tx_thread, NULL, NULL, NULL,
+K_THREAD_DEFINE(aux_tx_tid, 2048, tx_thread, NULL, NULL, NULL,
                 K_PRIO_PREEMPT(9), 0, 0);
 
 static int aux_port_init(void)

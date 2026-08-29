@@ -109,6 +109,9 @@ static void mix_and_submit(int n_samples)
                 break;
             }
         }
+        if (!ch) {
+            return;
+        }
         for (int i = 0; i < n_samples; i++) {
             mix_buf[2 * i]     = ch->pcm[i];
             mix_buf[2 * i + 1] = ch->pcm[i];
@@ -193,7 +196,7 @@ static void stream_started(struct bt_bap_stream *stream)
         LOG_ERR("LC3 decoder setup failed for stream %p", (void *)stream);
         return;
     }
-
+    n_ready = 0;
     n_active++;
     LOG_INF("Audio stream %p started (%u active)", (void *)stream, n_active);
 
@@ -457,6 +460,13 @@ static int lc3_release_cb(struct bt_bap_stream *stream, struct bt_bap_ascs_rsp *
         ch->active    = false;
         ch->pcm_ready = false;
         ch->dec       = NULL;
+        if (n_active > 0) {
+            n_active--;
+        }
+    }
+
+    if (n_active == 0) {
+        n_ready = 0;
     }
 
     *rsp = BT_BAP_ASCS_RSP(BT_BAP_ASCS_RSP_CODE_SUCCESS, BT_BAP_ASCS_REASON_NONE);

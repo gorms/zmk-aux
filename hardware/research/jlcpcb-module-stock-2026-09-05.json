@@ -1,0 +1,248 @@
+{
+  "method": "Extracted Product JSON-LD and embedded page data from public JLCPCB HTML, without signing in. overseasStockCount is preserved by its source field name; it does not establish stock at the assembly factory. Prices and availability are time-sensitive and not a checkout quote.",
+  "parts": [
+    {
+      "source_url": "https://jlcpcb.com/partdetail/U_BLOXAG-NORA_B10600B/C5438434",
+      "retrieved_at_utc": "2026-09-05T03:54:29.738652+00:00",
+      "html_sha256": "1f3d07b2a2d19fca0a13ae0edc36f7fb8bead21e91bfd8ac2d9c89f9d5ea6984",
+      "manufacturer": "U-BLOX",
+      "mpn": "NORA-B106-00B",
+      "jlcpcb_part": "C5438434",
+      "schema_availability": "https://schema.org/InStock",
+      "overseasStockCount": 36,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 14.7574
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 14.7574
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_price_usd": 14.3643
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.3643
+        }
+      ]
+    },
+    {
+      "source_url": "https://jlcpcb.com/partdetail/RAYTAC-MDBT531M/C5355663",
+      "retrieved_at_utc": "2026-09-05T03:54:28.918658+00:00",
+      "html_sha256": "2e32ffeddec93b05ff1641be950e920f061689483af72a4aa7246233274448ee",
+      "manufacturer": "RAYTAC",
+      "mpn": "MDBT53-1M",
+      "jlcpcb_part": "C5355663",
+      "schema_availability": "https://schema.org/OutOfStock",
+      "overseasStockCount": 0,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 14.8939
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 14.8939
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 29,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 30,
+          "max_quantity": 99,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 100,
+          "max_quantity": 499,
+          "unit_price_usd": 14.5365
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.5365
+        }
+      ]
+    },
+    {
+      "source_url": "https://jlcpcb.com/partdetail/Fanstel-BT40/C7092386",
+      "retrieved_at_utc": "2026-09-05T03:52:46.996119+00:00",
+      "html_sha256": "1a224b68ed19dcfbdf897f4437d375656bce293315c936ce1c24b8723b90759e",
+      "manufacturer": "Fanstel",
+      "mpn": "BT40",
+      "jlcpcb_part": "C7092386",
+      "schema_availability": "https://schema.org/OutOfStock",
+      "overseasStockCount": 0,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 11,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 12,
+          "max_quantity": 199,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 499,
+          "unit_price_usd": 9.8551
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 9.8551
+        },
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 11,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 12,
+          "max_quantity": 199,
+          "unit_price_usd": 24.6969
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 499,
+          "unit_price_usd": 9.8551
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 9.8551
+        }
+      ]
+    },
+    {
+      "source_url": "https://jlcpcb.com/partdetail/InsightSiP-ISP2053_AXRS/C6061891",
+      "retrieved_at_utc": "2026-09-05T03:54:27.888666+00:00",
+      "html_sha256": "0c04fede7c9b28d87b6158927b09e4fe4f49b3c6b87a163b0dffb85230c2bbc0",
+      "manufacturer": "Insight SiP",
+      "mpn": "ISP2053-AX-RS",
+      "jlcpcb_part": "C6061891",
+      "schema_availability": "https://schema.org/OutOfStock",
+      "overseasStockCount": 0,
+      "price_tiers": [
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 11,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 12,
+          "max_quantity": 199,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 499,
+          "unit_price_usd": 14.0443
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.0443
+        },
+        {
+          "min_quantity": 1,
+          "max_quantity": 9,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 10,
+          "max_quantity": 11,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 12,
+          "max_quantity": 199,
+          "unit_price_usd": 35.1969
+        },
+        {
+          "min_quantity": 200,
+          "max_quantity": 499,
+          "unit_price_usd": 14.0443
+        },
+        {
+          "min_quantity": 500,
+          "max_quantity": 999,
+          "unit_price_usd": 14.0443
+        }
+      ]
+    }
+  ]
+}

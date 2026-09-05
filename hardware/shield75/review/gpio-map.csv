@@ -1,0 +1,28 @@
+Function,GPIO,Scan configuration
+ROW0,P0.04,input; active high; pull-down
+ROW1,P0.05,input; active high; pull-down
+ROW2,P0.06,input; active high; pull-down
+ROW3,P0.07,input; active high; pull-down
+ROW4,P0.08,input; active high; pull-down
+ROW5,P0.09,input; active high; pull-down
+COL0,P0.12,output; active high
+COL1,P0.13,output; active high
+COL2,P0.14,output; active high
+COL3,P0.15,output; active high
+COL4,P0.16,output; active high
+COL5,P0.17,output; active high
+COL6,P0.18,output; active high
+COL7,P0.19,output; active high
+COL8,P0.20,output; active high
+COL9,P0.21,output; active high
+COL10,P0.22,output; active high
+COL11,P0.23,output; active high
+COL12,P0.24,output; active high
+COL13,P0.25,output; active high
+COL14,P0.26,output; active high
+COL15,P0.27,output; active high
+I2S_BCLK,P1.12,output
+I2S_LRCK,P1.13,output
+I2S_DOUT,P1.14,output
+AUDIO_EN,P1.06,output
+DAC_XSMT,P1.07,output

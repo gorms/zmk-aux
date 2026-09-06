@@ -1,6 +1,9 @@
 # PCB floorplan — 2026-09-05
 
-Status: reviewable native KiCad placement drafts, **unrouted and not for fabrication**.
+Historical separate-board proposal, superseded on 2026-09-06 by the integrated
+four-layer project in `../keyboard75`. Old project paths below refer to files
+removed at the user's request and available in Git history. The pending source
+URLs below still apply. The active board is **unrouted and not for fabrication**.
 
 ## Mechanical proposal
 

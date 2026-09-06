@@ -1,5 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "PCM_JLCPCB") (type "KiCad") (uri "${KIPRJMOD}/../libraries/JLCPCB/footprints/JLCPCB.pretty") (options "") (descr "JLCPCB community footprints"))
-  (lib (name "Compute") (type "KiCad") (uri "${KIPRJMOD}/Compute.pretty") (options "") (descr "Compute board local footprints"))
-)

@@ -22,23 +22,21 @@ codex mcp add konnect -- \
   --config /home/gorm/.local/share/kicad/10.0/3rdparty/plugins/com_github_mixelpixx_konnect/settings.json
 ```
 
-The active KiCad project is:
+The primary KiCad project is:
 
-- Project directory: `hardware/zmk-aux`
-- Schematic: `hardware/zmk-aux/zmk-aux.kicad_sch`
-- PCB: `hardware/zmk-aux/zmk-aux.kicad_pcb`
+- Project directory: `hardware/keyboard75`
+- Schematic: `hardware/keyboard75/keyboard75.kicad_sch`
+- PCB: `hardware/keyboard75/keyboard75.kicad_pcb`
 
-The matching keyboard shield is a separate project:
-`hardware/shield75/shield75.kicad_pro`, with root schematic
-`shield75.kicad_sch` and child sheets `matrix.kicad_sch` and `audio.kicad_sch`.
-It is an 84-key 75% US ANSI schematic/layout draft; see
-`hardware/shield75/README.md` for interface mapping and remaining PCB work.
+This is one integrated four-layer board: 84-key 75% US ANSI matrix, NORA-B106,
+USB/power and stereo line output. Child sheets are `matrix.kicad_sch`,
+`audio.kicad_sch` and `compute.kicad_sch`. The obsolete separate-board projects
+were removed at the user's request; recover them from Git history if needed.
 
-PCB placement drafts are staged separately in `hardware/shield75/pcb-review`
-and `hardware/zmk-aux/pcb-review` to avoid replacing boards open in KiCad.
-Both are unrouted. See `hardware/research/pcb-floorplan.md` for dimensions,
-pending footprints, checks and source approvals. The shield targets two layers;
-the compute board is 36 × 40 mm, four layers, in the shield's top-right bay.
+See `hardware/keyboard75/README.md` for status and checks. The board is unrouted,
+with 85 footprint placeholders and two known USB-C footprint clearance issues.
+Use `hardware/keyboard75/scripts/verify.py` to check exported schematic nets,
+PCB pad nets, UUID links and key positions. Native KiCad files are authoritative.
 
 The connection was verified by reaching the running KiCad UI over IPC,
 identifying the open PCB, reading the schematic, and running ERC.

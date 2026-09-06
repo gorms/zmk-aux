@@ -55,32 +55,36 @@ def main():
     nets={}
     for name in sorted({n for c in d['components'].values() for n in c['nets'].values() if n}):
         net=p.NETINFO_ITEM(board,name);board.Add(net);nets[name]=net
-    # Main key field has a 6 mm border. The top-right bay alone extends upward.
-    width,height=316.8,170.3
-    boundary=[(0,44),(254.8,44),(254.8,0),(width,0),(width,height),(0,height)]
+    # Compact rectangle: a 6 mm border around the 304.8 x 114.3 mm key field.
+    width,height=316.8,126.3
+    boundary=[(0,0),(width,0),(width,height),(0,height)]
     for a,b in zip(boundary,boundary[1:]+boundary[:1]):line(board,a,b,p.Edge_Cuts,.05)
-    compute=(267.8,0)
+    compute=(161,118.25)
     io=p.PCB_IO_KICAD_SEXPR()
     library={'PCM_JLCPCB':HW/'libraries/JLCPCB/footprints/JLCPCB.pretty','Compute':PROJECT/'Compute.pretty'}
-    positions={'J3':(270,5,0,False),'J4':(261,8,0,False),
-        'U1':(270,13,0,True),'F1':(278,15,90,True),'U2':(285,28,0,True),
-        'R1':(265,13,0,True),'R2':(265,16,0,True),'C1':(274,13,0,True),
-        'C2':(286,18,90,True),'C3':(289,24,90,True),'C4':(289,28,90,True),'SW85':(265,40,0,False),
-        'U3':(259,25,0,True),'U4':(269,28,0,True),'R3':(259,29,90,True),
-        'C5':(258,21,0,True),'C6':(259,32,0,True),'C7':(268,22,0,True),'C8':(271,22,0,True),
-        'C9':(274,30,90,True),'C10':(274,26,90,True),'C11':(264,30,90,True),'C12':(264,26,90,True),
-        'R4':(276,23,90,True),'R5':(278,23,90,True),'R6':(276,20,90,True),'R7':(274,34,0,True),
-        'R8':(264,35,90,True),'R9':(267,35,90,True),'C13':(258,35,0,True),'C14':(261,35,0,True),
-        'U5':(285.8,8.05,90,False),'C15':(278.3,15.5,90,False),'C16':(278.3,12,90,False),
-        'C17':(278.3,8.5,90,False),'Y1':(283.8,18.5,0,False),'C18':(280.3,19,90,False),
-        'C19':(287.8,19,90,False)}
-    for i in range(1,7):positions[f'TP{i}']=(278.3+(i-1)*3,30,0,False)
+    positions={'J3':(82.2,4,180,True),'J4':(6,99.25,90,True),
+        'U1':(94,4,0,True),'F1':(100,4,90,True),'U2':(110,4,0,True),
+        'R1':(73,3,0,True),'R2':(73,6,0,True),'C1':(89,4,90,True),
+        'C2':(104,4,90,True),'C3':(115,4,90,True),'C4':(119,4,90,True),'SW85':(205,122,0,True),
+        'U3':(100,120,0,True),'U4':(110,111,0,True),'R3':(100,116,90,True),
+        'C5':(96,120,90,True),'C6':(104,120,90,True),'C7':(109,105,0,True),'C8':(113,105,0,True),
+        'C9':(115,113,90,True),'C10':(115,109,90,True),'C11':(105,113,90,True),'C12':(105,109,90,True),
+        'R4':(120,105,90,True),'R5':(120,109,90,True),'R6':(120,113,90,True),'R7':(115,118,0,True),
+        'R8':(110,122,0,True),'R9':(116,122,0,True),'C13':(93,124,0,True),'C14':(99,124,0,True),
+        'U5':(161,118.25,-90,True),'C15':(153.5,113.5,90,True),'C16':(153.5,117,90,True),
+        'C17':(153.5,121,90,True),'Y1':(161,106.3,0,True),'C18':(156.5,106.3,90,True),
+        'C19':(165.5,106.3,90,True)}
+    for i in range(1,7):positions[f'TP{i}']=(130+(i-1)*3,122,0,True)
+    for i in range(3):
+        positions[f'D{85+i}']=(313.8,58+i*7,90,False)
+        positions[f'R{10+i}']=(313.8,58+i*7,90,True)
+        text(board,str(i+1),313.8,60.5+i*7,.8,p.F_SilkS)
     key_by_ref={k['reference']:k for k in d['keys']}
     for k in d['keys']:
-        x,y=6+k['x_mm'],50+k['y_mm']
+        x,y=6+k['x_mm'],6+k['y_mm']
         positions[k['reference']]=(x,y,0,False)
         positions[k['diode']]=(x+7.5,y+5.5,90,True)
-        box(board,6+k['x_u']*19.05+.5,50+k['y_u']*19.05+.5,6+(k['x_u']+k['width_u'])*19.05-.5,50+(k['y_u']+1)*19.05-.5)
+        box(board,6+k['x_u']*19.05+.5,6+k['y_u']*19.05+.5,6+(k['x_u']+k['width_u'])*19.05-.5,6+(k['y_u']+1)*19.05-.5)
         text(board,k['legend'],x,y-2,1.1)
         text(board,k['reference'],x,y+2,.8)
         if k['stabilizer_u']:
@@ -112,34 +116,36 @@ def main():
         f.Reference().SetVisible(False)  # Labels live on drawing layer until final placement.
         f.SetLocked(ref in key_by_ref or ref=='U5')
     # Perimeter fixing points; daughterboard mounting hardware is eliminated.
-    holes=[(3,47,2.2),(157,47,2.2),(313.8,47,2.2),(3,167.3,2.2),(157,167.3,2.2),(313.8,167.3,2.2)]
+    holes=[(3,3,2.2),(157,3,2.2),(313.8,3,2.2),(3,123.3,2.2),(225,123.3,2.2),(313.8,123.3,2.2)]
     for i,(x,y,diam) in enumerate(holes,1):
         f=p.FOOTPRINT(board);f.SetReference('H'+str(i));f.SetAttributes(p.FP_EXCLUDE_FROM_BOM|p.FP_EXCLUDE_FROM_POS_FILES)
         pad=p.PAD(f);pad.SetNumber('');pad.SetAttribute(p.PAD_ATTRIB_NPTH);pad.SetShape(p.PAD_SHAPE_CIRCLE);pad.SetSize(V(diam,diam));pad.SetDrillSize(V(diam,diam));pad.SetLayerSet(through_layers());f.Add(pad)
         board.Add(f);f.SetPosition(V(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False)
-    # Match the compute board's antenna keepout at the assembly origin.
+    # Bottom-side module: -90 degree rotation, then left/right flip.
     poly=[(4.7,-4.1),(7.1,-4.1),(7.1,-3),(8.05,-3),(8.05,3),(7.1,3),(7.1,4.1),(4.7,4.1)]
     zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - all four copper layers')
     o=zone.Outline();o.NewOutline()
-    for x,y in poly:o.Append(MM(compute[0]+18+y),MM(8.05-x))
+    for x,y in poly:o.Append(MM(compute[0]+y),MM(compute[1]+x))
     board.Add(zone)
-    box(board,275.8,0,295.8,13,p.Cmts_User)
-    text(board,'ANTENNA - NO METAL / CASE CLEARANCE',285.8,-3,.9)
+    box(board,151,116.3,171,126.3,p.Cmts_User)
+    text(board,'ANTENNA / NO METAL',161,129,.9)
+    text(board,'USB-C',82.2,-3,1.0)
+    text(board,'AUX / LEFT EDGE',22,102,.8)
     # Both component sides have an adjacent ground reference. Fill after routing.
     for layer in [p.In1_Cu,p.In2_Cu]:
         fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(nets['GND']);fill.SetZoneName('GND reference plane')
         outline=fill.Outline();outline.NewOutline()
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)
-    text(board,'INTEGRATED FOUR-LAYER FLOORPLAN - UNROUTED',130,46,1.1)
-    text(board,'85 FOOTPRINTS PENDING APPROVED SOURCES - NOT FOR FABRICATION',160,168,1)
+    text(board,'4 LAYERS / UNDERSIDE ELECTRONICS / UNROUTED',215,3,.9)
+    text(board,'FOOTPRINTS / SOCKET CLEARANCE PENDING - NOT FOR FABRICATION',210,129,.7)
     board.BuildConnectivity();p.SaveBoard(str(out/'keyboard75.kicad_pcb'),board)
     config=json.loads((PROJECT/'keyboard75.kicad_pro').read_text())
     rules=config['board']['design_settings']['rules'];rules['min_copper_edge_clearance']=.25
     config['net_settings']={'classes':[{'name':'Default','clearance':.2,'track_width':.25,'via_diameter':.6,'via_drill':.3,'microvia_diameter':.3,'microvia_drill':.1,'diff_pair_width':.3,'diff_pair_gap':.15,'diff_pair_via_gap':.25,'pcb_color':'rgba(0,0,0,0)','schematic_color':'rgba(0,0,0,0)','wire_width':6,'bus_width':12,'line_style':0}],'meta':{'version':4},'net_colors':None,'netclass_assignments':None,'netclass_patterns':[]}
     config['meta']['filename']='keyboard75.kicad_pro'
     (out/'keyboard75.kicad_pro').write_text(json.dumps(config,indent=2)+'\n')
-    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'compute_origin_mm':compute,'positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
+    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'bottom','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
     print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 4 copper layers. No routing performed.')
 
 

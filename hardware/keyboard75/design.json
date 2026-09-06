@@ -3004,7 +3004,10 @@
         "M1": "GND",
         "M2": "GND",
         "M8": "GND",
-        "M9": "GND"
+        "M9": "GND",
+        "A4": "STATUS1",
+        "C4": "STATUS2",
+        "G4": "STATUS3"
       },
       "fields": {},
       "sheet": "compute"
@@ -3060,6 +3063,78 @@
       },
       "fields": {},
       "sheet": "compute"
+    },
+    "R10": {
+      "value": "6.8k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "STATUS1",
+        "2": "STATUS1_K"
+      },
+      "fields": {},
+      "sheet": "keyboard75"
+    },
+    "D85": {
+      "value": "STATUS 1 / GREEN",
+      "symbol": "LED",
+      "footprint": "PCM_JLCPCB:D_0603",
+      "nets": {
+        "1": "STATUS1_K",
+        "2": "+3V3"
+      },
+      "fields": {
+        "Status": "MPN pending"
+      },
+      "sheet": "keyboard75"
+    },
+    "R11": {
+      "value": "6.8k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "STATUS2",
+        "2": "STATUS2_K"
+      },
+      "fields": {},
+      "sheet": "keyboard75"
+    },
+    "D86": {
+      "value": "STATUS 2 / GREEN",
+      "symbol": "LED",
+      "footprint": "PCM_JLCPCB:D_0603",
+      "nets": {
+        "1": "STATUS2_K",
+        "2": "+3V3"
+      },
+      "fields": {
+        "Status": "MPN pending"
+      },
+      "sheet": "keyboard75"
+    },
+    "R12": {
+      "value": "6.8k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "STATUS3",
+        "2": "STATUS3_K"
+      },
+      "fields": {},
+      "sheet": "keyboard75"
+    },
+    "D87": {
+      "value": "STATUS 3 / GREEN",
+      "symbol": "LED",
+      "footprint": "PCM_JLCPCB:D_0603",
+      "nets": {
+        "1": "STATUS3_K",
+        "2": "+3V3"
+      },
+      "fields": {
+        "Status": "MPN pending"
+      },
+      "sheet": "keyboard75"
     }
   },
   "row_gpio": [
@@ -4183,5 +4258,31 @@
     }
   ],
   "architecture": "integrated-four-layer",
-  "layers": 4
+  "layers": 4,
+  "status_leds": [
+    {
+      "reference": "D85",
+      "resistor": "R10",
+      "gpio": "P1.00",
+      "net": "STATUS1",
+      "active": "low",
+      "resistance_ohm": 6800
+    },
+    {
+      "reference": "D86",
+      "resistor": "R11",
+      "gpio": "P1.01",
+      "net": "STATUS2",
+      "active": "low",
+      "resistance_ohm": 6800
+    },
+    {
+      "reference": "D87",
+      "resistor": "R12",
+      "gpio": "P1.04",
+      "net": "STATUS3",
+      "active": "low",
+      "resistance_ohm": 6800
+    }
+  ]
 }

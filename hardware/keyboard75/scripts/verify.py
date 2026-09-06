@@ -18,6 +18,28 @@ assert board.GetCopperLayerCount() == 4
 assert len(board.Zones()) == 3
 assert not ({'J1', 'J2', 'XJ1', 'XJ2'} & set(footprints))
 assert len(list(footprints['U5'].Pads())) == 82
+floorplan = json.loads((PROJECT / 'floorplan.json').read_text())
+assert floorplan['outline_mm'] == [[0, 0], [316.8, 0], [316.8, 126.3], [0, 126.3]]
+assert floorplan['key_origin_mm'] == [6, 6]
+for ref, component in physical.items():
+    if ref in {'D85', 'D86', 'D87'}:
+        assert footprints[ref].GetLayer() == p.F_Cu
+    elif not ref.startswith('SW') or ref == 'SW85':
+        assert footprints[ref].GetLayer() == p.B_Cu, (ref, 'must be underside')
+for ref in ['U5', 'U4', 'J3', 'J4']:
+    # Conservative screen against 14 mm switch bodies. Actual sockets/stabs
+    # still need mechanical verification after their footprints are approved.
+    bb = footprints[ref].GetBoundingBox(False, False)
+    x,y,w,h = [p.ToMM(v) for v in (bb.GetX(), bb.GetY(), bb.GetWidth(), bb.GetHeight())]
+    for key in design['keys']:
+        kx,ky = 6+key['x_mm'],6+key['y_mm']
+        assert not (x<kx+7 and x+w>kx-7 and y<ky+7 and y+h>ky-7), (ref,key['reference'],'body overlap')
+for idx,pad in enumerate(['A4', 'C4', 'G4'],1):
+    net,mid = f'STATUS{idx}', f'STATUS{idx}_K'
+    assert physical['U5']['nets'][pad] == net
+    assert physical[f'R{9+idx}']['nets'] == {'1':net,'2':mid}
+    assert physical[f'D{84+idx}']['nets'] == {'1':mid,'2':'+3V3'}
+    assert footprints[f'D{84+idx}'].GetPosition().x > p.FromMM(310.8)
 
 with tempfile.TemporaryDirectory(prefix='keyboard75-verify-') as tmp:
     output = Path(tmp) / 'netlist.xml'
@@ -66,11 +88,11 @@ for key in design['keys']:
     assert physical[ref]['nets']['2'] == physical[diode]['nets']['2']
     pos = footprints[ref].GetPosition()
     assert abs(p.ToMM(pos.x) - (6 + key['x_mm'])) < 1e-5
-    assert abs(p.ToMM(pos.y) - (50 + key['y_mm'])) < 1e-5
+    assert abs(p.ToMM(pos.y) - (6 + key['y_mm'])) < 1e-5
 
 review = PROJECT / 'review'
 with (review / 'bom.csv').open('w') as file:
-    writer = csv.writer(file)
+    writer = csv.writer(file, lineterminator='\n')
     writer.writerow(['Reference', 'Value', 'Footprint', 'MPN', 'LCSC', 'Sheet'])
     for c in components:
         ref = c.attrib['ref']
@@ -79,7 +101,8 @@ with (review / 'bom.csv').open('w') as file:
                          fields.get('MPN', ''), fields.get('LCSC', ''), physical[ref]['sheet']])
 result = {'physical_components': len(physical), 'schematic_pin_assignments_checked': checked,
           'pcb_pad_assignments_checked': pad_checks, 'missing_footprints': sorted(missing),
-          'matrix_keys': len(design['keys']), 'layers': 4, 'routing_complete': False}
+          'matrix_keys': len(design['keys']), 'status_leds': 3, 'outline_mm': floorplan['outline_mm'],
+          'layers': 4, 'routing_complete': False}
 (review / 'verification.json').write_text(json.dumps(result, indent=2) + '\n')
 print(f'PASS: {len(physical)} components; {checked} schematic pin assignments; '
       f'{pad_checks} PCB pad assignments; 84 key positions; four layers. 85 footprints pending.')

@@ -33,6 +33,12 @@ USB/power and stereo line output. Child sheets are `matrix.kicad_sch`,
 `audio.kicad_sch` and `compute.kicad_sch`. The obsolete separate-board projects
 were removed at the user's request; recover them from Git history if needed.
 
+The current outline is a 316.8 × 126.3 mm rectangle with a 6 mm key-field border.
+Compute/audio circuits are on B.Cu underneath the spacebar region. USB-C faces
+the top edge at x=82.2 mm; AUX is on the lower-left edge. Three F.Cu status LEDs
+on the right use P1.00/P1.01/P1.04, active low. Verify underside socket/stabilizer
+and antenna clearance before routing; the mechanical footprints remain provisional.
+
 See `hardware/keyboard75/README.md` for status and checks. The board is unrouted,
 with 85 footprint placeholders and two known USB-C footprint clearance issues.
 Use `hardware/keyboard75/scripts/verify.py` to check exported schematic nets,

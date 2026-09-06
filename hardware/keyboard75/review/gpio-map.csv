@@ -26,3 +26,6 @@ I2S_LRCK,P1.13,output
 I2S_DOUT,P1.14,output
 AUDIO_EN,P1.06,output
 DAC_XSMT,P1.07,output
+STATUS1,P1.00,output; active low; D85; 6.8k series
+STATUS2,P1.01,output; active low; D86; 6.8k series
+STATUS3,P1.04,output; active low; D87; 6.8k series

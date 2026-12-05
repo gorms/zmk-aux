@@ -9,16 +9,17 @@ USB/power and PCM5102A stereo line output.
 ## Design
 
 The 84-key field uses 19.05 mm pitch, ANSI Enter, 6.25u Space and 1.75u right
-Shift. `layout.json` and `matrix.csv` define the switch centers. The 316.8 ×
-126.3 mm body has a 6 mm border around the keys. A 37 × 7 mm PCB tab extends
-from the center of the top edge. Overall board dimensions are 316.8 × 133.3 mm.
+Shift. `layout.json` and `matrix.csv` define the switch centers. The PCB is a
+316.8 × 126.3 mm rectangle with a 6 mm border around the keys.
 
-U5, the NORA-B106 radio module, sits on the top face at (158.4, 1.05) mm.
-Its antenna faces outward at the end of the tab. The crystal, its load
-capacitors, supply bypass and three I²S source resistors sit on the same face.
-Keep the marked antenna area clear of metal in the plate, case and fasteners.
-Allow space outside the tab for the antenna. Check crystal and capacitor height
-under the function-row plate and confirm radio range with the assembled case.
+U5, the NORA-B106 radio module, mounts on the underside at (158.4, 8.05) mm
+with its antenna tip flush with the straight top edge. The six antenna ground
+pads sit fully on the PCB. The stepped antenna keepout extends 3.35 mm inward
+on all four copper layers. F7 and F8 use sockets rotated 180° about their key
+centers to clear the radio. Their diodes, the crystal, its load capacitors,
+supply bypass and I²S source resistors sit on the underside.
+Keep the plate, case metal and fasteners at least 10 mm from the antenna.
+Check switch pin lengths, case depth and RF range with the assembled keyboard.
 [Module integration manual](https://content.u-blox.com/sites/default/files/NORA-B1_SIM_UBX-20027617.pdf)
 
 Kailh CPG151101S11 hot-swap sockets occupy the underside at all 84 key centers.

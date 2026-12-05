@@ -94,11 +94,11 @@ def main():
         assert len(candidates) == 1, (c.attrib['ref'], candidates)
         paths[c.attrib['ref']]=c.find('sheetpath').attrib['tstamps']+candidates.pop()
     board=p.BOARD();board.SetCopperLayerCount(4);board.GetDesignSettings().SetBoardThickness(MM(1.6))
-    # Six-millimeter key-field border with a supported radio tab at the top.
+    # Six-millimeter key-field border around the rectangular base board.
     width,height=316.8,126.3
-    boundary=[(0,0),(140,0),(140,-7),(177,-7),(177,0),(width,0),(width,height),(0,height)]
+    boundary=[(0,0),(width,0),(width,height),(0,height)]
     for a,b in zip(boundary,boundary[1:]+boundary[:1]):line(board,a,b,p.Edge_Cuts,.05)
-    compute=(158.4,1.05)
+    compute=(158.4,8.05)
     io=p.PCB_IO_KICAD_SEXPR()
     library={'PCM_JLCPCB':HW/'libraries/JLCPCB/footprints/JLCPCB.pretty','Compute':PROJECT/'Compute.pretty','Keyboard':PROJECT/'Keyboard.pretty'}
     positions={'J3':(82.2,4,180,True),'J4':(1.7,77.5,-90,True),
@@ -108,11 +108,11 @@ def main():
         'U3':(100,120,0,True),'U4':(110,111,0,True),'R3':(100,116,90,True),
         'C5':(96,120,90,True),'C6':(104,120,90,True),'C7':(115,109.4,-90,True),'C8':(116.9,111.5,90,True),
         'C9':(105,109.4,90,True),'C10':(113.2,106,0,True),'C11':(115,114.8,90,True),'C12':(107,106,0,True),
-        'R4':(165.5,-1.8,0,False),'R5':(165.5,-3.5,0,False),'R6':(165.5,-0.1,0,False),'R7':(115,118,0,True),
+        'R4':(151.3,5.2,0,True),'R5':(151.3,3.5,0,True),'R6':(151.3,6.9,0,True),'R7':(115,118,0,True),
         'R8':(110,122,0,True),'R9':(116,122,0,True),'C13':(93,124,0,True),'C14':(99,124,0,True),
-        'U5':(*compute,90,False),'C15':(151.7,5.1,90,False),'C16':(151.7,1.6,90,False),
-        'C17':(151.7,-1.9,90,False),'Y1':(158.4,9.7,0,False),'C18':(157.15,12.5,-90,False),
-        'C19':(159.65,12.5,-90,False)}
+        'U5':(*compute,90,True),'C15':(165.1,12.1,90,True),'C16':(165.1,8.6,90,True),
+        'C17':(165.1,5.1,90,True),'Y1':(158.95,15.65,0,True),'C18':(161.4,17.65,0,True),
+        'C19':(159.1,18.35,-90,True)}
     # Battery circuitry fits in the underside strip above the function row.
     power_positions = {
         'J5': (18, 5), 'RT1': (24, 5), 'U6': (34, 4.6), 'U8': (44, 4.6),
@@ -137,8 +137,10 @@ def main():
     key_by_ref={k['reference']:k for k in d['keys']}
     for k in d['keys']:
         x,y=6+k['x_mm'],6+k['y_mm']
-        positions[k['reference']]=(x,y,0,True)
-        positions[k['diode']]=(x+7.5,y+5.5,90,True)
+        # Turn the two sockets flanking U5 away from its underside courtyard.
+        reverse = k['reference'] in {'SW8', 'SW9'}
+        positions[k['reference']]=(x,y,180 if reverse else 0,True)
+        positions[k['diode']]=(x+7.5,y + (8.8 if reverse else 5.5),90,True)
         box(board,6+k['x_u']*19.05+.5,6+k['y_u']*19.05+.5,6+(k['x_u']+k['width_u'])*19.05-.5,6+(k['y_u']+1)*19.05-.5)
         text(board,k['legend'],x,y-2,1.1)
         text(board,k['reference'],x,y+2,.8)
@@ -176,14 +178,14 @@ def main():
         board.Add(f);f.SetPosition(V(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False)
         f.SetBoardOnly(True)
     sync_schematic(board, xml)
-    # Top-side module, rotated so its antenna meets the outer edge of the tab.
+    # The antenna is flush with the straight top edge. Reflect the local polygon for B.Cu.
     poly=[(4.7,-4.1),(7.1,-4.1),(7.1,-3),(8.05,-3),(8.05,3),(7.1,3),(7.1,4.1),(4.7,4.1)]
     zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - all four copper layers')
     o=zone.Outline();o.NewOutline()
-    for x,y in poly:o.Append(MM(compute[0]+y),MM(compute[1]-x))
+    for x,y in poly:o.Append(MM(compute[0]-y),MM(compute[1]-x))
     board.Add(zone)
-    box(board,144.3,-7,172.5,6.35,p.Cmts_User)
-    text(board,'ANTENNA / NO METAL',158.4,-9,.9)
+    box(board,144.3,-10,172.5,13.35,p.Cmts_User)
+    text(board,'ANTENNA / NO METAL',158.4,-3,.9)
     text(board,'USB-C',82.2,-3,1.0)
     text(board,'AUX / LEFT EDGE',22,79,.8)
     # Both component sides have an adjacent ground reference. Fill after routing.
@@ -208,7 +210,7 @@ def main():
     config['meta']['filename']='keyboard75.kicad_pro'
     (out/'keyboard75.kicad_pro').write_text(json.dumps(config,indent=2)+'\n')
     copyfile(PROJECT/'keyboard75.kicad_dru', out/'keyboard75.kicad_dru')
-    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'top','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
+    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'bottom','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
     print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 4 copper layers. No routing performed.')
 
 

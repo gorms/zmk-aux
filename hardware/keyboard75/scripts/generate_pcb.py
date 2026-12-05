@@ -95,9 +95,9 @@ def main():
     board=p.BOARD();board.SetCopperLayerCount(4);board.GetDesignSettings().SetBoardThickness(MM(1.6))
     # Compact rectangle: a 6 mm border around the 304.8 x 114.3 mm key field.
     width,height=316.8,126.3
-    boundary=[(0,0),(width,0),(width,height),(0,height)]
+    boundary=[(0,0),(140,0),(140,-7),(177,-7),(177,0),(width,0),(width,height),(0,height)]
     for a,b in zip(boundary,boundary[1:]+boundary[:1]):line(board,a,b,p.Edge_Cuts,.05)
-    compute=(161,118.25)
+    compute=(158.4,1.05)
     io=p.PCB_IO_KICAD_SEXPR()
     library={'PCM_JLCPCB':HW/'libraries/JLCPCB/footprints/JLCPCB.pretty','Compute':PROJECT/'Compute.pretty','Keyboard':PROJECT/'Keyboard.pretty'}
     positions={'J3':(82.2,4,180,True),'J4':(1.7,77.5,-90,True),
@@ -107,11 +107,11 @@ def main():
         'U3':(100,120,0,True),'U4':(110,111,0,True),'R3':(100,116,90,True),
         'C5':(96,120,90,True),'C6':(104,120,90,True),'C7':(115,109.4,-90,True),'C8':(116.9,111.5,90,True),
         'C9':(105,109.4,90,True),'C10':(113.2,106,0,True),'C11':(115,114.8,90,True),'C12':(107,106,0,True),
-        'R4':(150.3,119.2,0,True),'R5':(150.3,120.8,0,True),'R6':(150.3,117.6,0,True),'R7':(115,118,0,True),
+        'R4':(165.5,-1.8,0,False),'R5':(165.5,-3.5,0,False),'R6':(165.5,-0.1,0,False),'R7':(115,118,0,True),
         'R8':(110,122,0,True),'R9':(116,122,0,True),'C13':(93,124,0,True),'C14':(99,124,0,True),
-        'U5':(161,118.25,-90,True),'C15':(153.5,113.5,90,True),'C16':(153.5,117,90,True),
-        'C17':(153.5,121,90,True),'Y1':(161,106.3,0,True),'C18':(156.5,106.3,90,True),
-        'C19':(165.5,106.3,90,True)}
+        'U5':(*compute,90,False),'C15':(151.7,5.1,90,False),'C16':(151.7,1.6,90,False),
+        'C17':(151.7,-1.9,90,False),'Y1':(158.4,9.7,0,False),'C18':(157.15,12.5,-90,False),
+        'C19':(159.65,12.5,-90,False)}
     for i in range(1,7):positions[f'TP{i}']=(130+(i-1)*3,122,0,True)
     for i in range(3):
         positions[f'D{85+i}']=(313.8,58+i*7,90,False)
@@ -131,6 +131,8 @@ def main():
             stab.SetFPIDAsString(f'Keyboard:{name}')
             stab.SetReference('HST' + k['reference'][2:])
             stab.SetPosition(V(x, y))
+            if k['stabilizer_u'] == 6.25:
+                stab.SetOrientationDegrees(180)
             stab.SetBoardOnly(True)
             stab.Value().SetVisible(False)
             board.Add(stab)
@@ -150,21 +152,21 @@ def main():
         f.Reference().SetVisible(False)  # Labels live on drawing layer until final placement.
         f.SetLocked(ref in key_by_ref or ref=='U5')
     # Perimeter fixing points; daughterboard mounting hardware is eliminated.
-    holes=[(3,3,2.2),(157,3,2.2),(313.8,3,2.2),(3,123.3,2.2),(225,123.3,2.2),(313.8,123.3,2.2)]
+    holes=[(3,3,2.2),(136,3,2.2),(313.8,3,2.2),(3,123.3,2.2),(225,123.3,2.2),(313.8,123.3,2.2)]
     for i,(x,y,diam) in enumerate(holes,1):
         f=p.FOOTPRINT(board);f.SetReference('H'+str(i));f.SetAttributes(p.FP_EXCLUDE_FROM_BOM|p.FP_EXCLUDE_FROM_POS_FILES)
         pad=p.PAD(f);pad.SetNumber('');pad.SetAttribute(p.PAD_ATTRIB_NPTH);pad.SetShape(p.PAD_SHAPE_CIRCLE);pad.SetSize(V(diam,diam));pad.SetDrillSize(V(diam,diam));pad.SetLayerSet(through_layers());f.Add(pad)
         board.Add(f);f.SetPosition(V(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False)
         f.SetBoardOnly(True)
     sync_schematic(board, xml)
-    # Bottom-side module: -90 degree rotation, then left/right flip.
+    # Top-side module, rotated so its antenna meets the outer edge of the tab.
     poly=[(4.7,-4.1),(7.1,-4.1),(7.1,-3),(8.05,-3),(8.05,3),(7.1,3),(7.1,4.1),(4.7,4.1)]
     zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - all four copper layers')
     o=zone.Outline();o.NewOutline()
-    for x,y in poly:o.Append(MM(compute[0]+y),MM(compute[1]+x))
+    for x,y in poly:o.Append(MM(compute[0]+y),MM(compute[1]-x))
     board.Add(zone)
-    box(board,151,116.3,171,126.3,p.Cmts_User)
-    text(board,'ANTENNA / NO METAL',161,129,.9)
+    box(board,144.3,-7,172.5,6.35,p.Cmts_User)
+    text(board,'ANTENNA / NO METAL',158.4,-9,.9)
     text(board,'USB-C',82.2,-3,1.0)
     text(board,'AUX / LEFT EDGE',22,79,.8)
     # Both component sides have an adjacent ground reference. Fill after routing.
@@ -173,15 +175,22 @@ def main():
         outline=fill.Outline();outline.NewOutline()
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)
-    text(board,'4 LAYERS / UNDERSIDE ELECTRONICS / UNROUTED',215,3,.9)
+    text(board,'4 LAYERS / UNROUTED',215,3,.9)
     text(board,'MECHANICAL FIT CHECK PENDING - NOT FOR FABRICATION',210,129,.7)
     board.BuildConnectivity();p.SaveBoard(str(out/'keyboard75.kicad_pcb'),board)
+    # pcbnew's Python binding does not expose the layer stackup editor.
+    # Carry the native project's fabrication stackup into the comparison board.
+    native = (PROJECT/'keyboard75.kicad_pcb').read_text()
+    setup = next(item for item in expressions(native) if item.startswith('(setup'))
+    stackup = next(item for item in expressions(setup) if item.startswith('(stackup'))
+    pcb = out/'keyboard75.kicad_pcb'
+    pcb.write_text(pcb.read_text().replace('(setup', '(setup\n\t\t' + stackup, 1))
     config=json.loads((PROJECT/'keyboard75.kicad_pro').read_text())
     rules=config['board']['design_settings']['rules'];rules['min_copper_edge_clearance']=.25
-    config['net_settings']={'classes':[{'name':'Default','clearance':.2,'track_width':.25,'via_diameter':.6,'via_drill':.3,'microvia_diameter':.3,'microvia_drill':.1,'diff_pair_width':.3,'diff_pair_gap':.15,'diff_pair_via_gap':.25,'pcb_color':'rgba(0,0,0,0)','schematic_color':'rgba(0,0,0,0)','wire_width':6,'bus_width':12,'line_style':0}],'meta':{'version':4},'net_colors':None,'netclass_assignments':None,'netclass_patterns':[]}
+    # Preserve the project net classes, including the USB pair geometry.
     config['meta']['filename']='keyboard75.kicad_pro'
     (out/'keyboard75.kicad_pro').write_text(json.dumps(config,indent=2)+'\n')
-    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'bottom','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
+    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'top','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
     print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 4 copper layers. No routing performed.')
 
 

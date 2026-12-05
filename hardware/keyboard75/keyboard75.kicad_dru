@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "USB90 external differential trace width"
+  (condition "A.inDiffPair('USB_D')")
+  (constraint track_width (min 0.19mm) (opt 0.19mm) (max 0.19mm)))

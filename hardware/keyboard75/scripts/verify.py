@@ -19,10 +19,10 @@ assert len(board.Zones()) == 3
 assert not ({'J1', 'J2', 'XJ1', 'XJ2'} & set(footprints))
 assert len(list(footprints['U5'].Pads())) == 82
 floorplan = json.loads((PROJECT / 'floorplan.json').read_text())
-assert floorplan['outline_mm'] == [[0, 0], [316.8, 0], [316.8, 126.3], [0, 126.3]]
+assert floorplan['outline_mm'] == [[0, 0], [140, 0], [140, -7], [177, -7], [177, 0], [316.8, 0], [316.8, 126.3], [0, 126.3]]
 assert floorplan['key_origin_mm'] == [6, 6]
 for ref, component in physical.items():
-    if ref in {'D85', 'D86', 'D87'}:
+    if ref in {'D85','D86','D87','U5','Y1','C15','C16','C17','C18','C19','R4','R5','R6'}:
         assert footprints[ref].GetLayer() == p.F_Cu
     else:
         assert footprints[ref].GetLayer() == p.B_Cu, (ref, 'must be underside')

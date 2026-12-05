@@ -1,7 +1,7 @@
 {
-  "physical_components": 218,
-  "schematic_pin_assignments_checked": 525,
-  "pcb_pad_assignments_checked": 894,
+  "physical_components": 244,
+  "schematic_pin_assignments_checked": 605,
+  "pcb_pad_assignments_checked": 975,
   "missing_footprints": [],
   "matrix_keys": 84,
   "status_leds": 3,

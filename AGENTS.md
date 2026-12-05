@@ -30,17 +30,18 @@ The primary KiCad project is:
 
 This is one integrated four-layer board: 84-key 75% US ANSI matrix, NORA-B106,
 USB/power and stereo line output. Child sheets are `matrix.kicad_sch`,
-`audio.kicad_sch` and `compute.kicad_sch`. The obsolete separate-board projects
+`audio.kicad_sch`, `compute.kicad_sch` and `power.kicad_sch`. The obsolete separate-board projects
 were removed at the user's request; recover them from Git history if needed.
 
-The current outline is a 316.8 × 126.3 mm rectangle with a 6 mm key-field border.
-Compute/audio circuits are on B.Cu underneath the spacebar region. USB-C faces
-the top edge at x=82.2 mm; AUX is on the lower-left edge. Three F.Cu status LEDs
-on the right use P1.00/P1.01/P1.04, active low. Verify underside socket/stabilizer
-and antenna clearance before routing; the mechanical footprints remain provisional.
+The 316.8 × 126.3 mm body has a 37 × 7 mm tab at the top center. The
+top-facing NORA-B106 has its antenna at the end of the tab. USB-C faces
+the top edge at x=82.2 mm and AUX faces left at y=77.5 mm. The audio DAC
+sits underneath the spacebar region. Three F.Cu status LEDs on the right use
+P1.00/P1.01/P1.04, active low. The battery power path is on the underside.
 
-See `hardware/keyboard75/README.md` for status and checks. The board is unrouted,
-with 85 footprint placeholders and two known USB-C footprint clearance issues.
+See `hardware/keyboard75/README.md` for status and checks. The board is unrouted.
+Socket, stabilizer and jack footprints are placed. Verify assembled case, plate,
+socket, battery and antenna clearances before routing.
 Use `hardware/keyboard75/scripts/verify.py` to check exported schematic nets,
 PCB pad nets, UUID links and key positions. Native KiCad files are authoritative.
 

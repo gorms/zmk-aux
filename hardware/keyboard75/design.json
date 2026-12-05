@@ -94,9 +94,9 @@
       "symbol": "AP2112K_3V3",
       "footprint": "PCM_JLCPCB:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
       "nets": {
-        "1": "USB_VBUS",
+        "1": "VREG_3V75",
         "2": "GND",
-        "3": "USB_VBUS",
+        "3": "VREG_3V75",
         "4": null,
         "5": "+3V3"
       },
@@ -122,7 +122,7 @@
       "symbol": "C",
       "footprint": "PCM_JLCPCB:C_0603",
       "nets": {
-        "1": "USB_VBUS",
+        "1": "VREG_3V75",
         "2": "GND"
       },
       "fields": {},
@@ -2537,7 +2537,7 @@
       "symbol": "AP2112K_3V3",
       "footprint": "PCM_JLCPCB:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
       "nets": {
-        "1": "USB_VBUS",
+        "1": "VREG_3V75",
         "2": "GND",
         "3": "AUDIO_EN",
         "4": null,
@@ -2564,7 +2564,7 @@
       "symbol": "C",
       "footprint": "PCM_JLCPCB:C_0603",
       "nets": {
-        "1": "USB_VBUS",
+        "1": "VREG_3V75",
         "2": "GND"
       },
       "fields": {},
@@ -2922,7 +2922,9 @@
         "M9": "GND",
         "A4": "STATUS1",
         "C4": "STATUS2",
-        "G4": "STATUS3"
+        "G4": "STATUS3",
+        "G5": "USB_ILIM_EN1",
+        "G7": "USB_ILIM_EN2"
       },
       "fields": {},
       "sheet": "compute"
@@ -3050,6 +3052,335 @@
         "Status": "MPN pending"
       },
       "sheet": "keyboard75"
+    },
+    "U6": {
+      "value": "BQ24074RGTR",
+      "symbol": "BQ24074",
+      "footprint": "Keyboard:TI_RGT0016B",
+      "nets": {
+        "13": "USB_VBUS",
+        "5": "USB_ILIM_EN2",
+        "6": "USB_ILIM_EN1",
+        "4": "CHG_CE_N",
+        "1": "PACK_TS",
+        "16": "CHG_ISET",
+        "12": "CHG_ILIM",
+        "14": "CHG_TMR",
+        "15": null,
+        "10": "SYS",
+        "11": "SYS",
+        "2": "PACK_POS",
+        "3": "PACK_POS",
+        "7": null,
+        "9": null,
+        "8": "GND",
+        "17": "GND"
+      },
+      "fields": {
+        "MPN": "BQ24074RGTR"
+      },
+      "sheet": "power"
+    },
+    "U7": {
+      "value": "TPS63030DSKR",
+      "symbol": "TPS63030",
+      "footprint": "Keyboard:TI_DSK0010A",
+      "nets": {
+        "5": "SYS",
+        "8": "SYS",
+        "6": "SYS",
+        "7": "GND",
+        "4": "SW_L1",
+        "2": "SW_L2",
+        "1": "VREG_3V75",
+        "10": "REG_FB",
+        "9": "GND",
+        "3": "GND",
+        "11": "GND"
+      },
+      "fields": {
+        "MPN": "TPS63030DSKR"
+      },
+      "sheet": "power"
+    },
+    "U8": {
+      "value": "TLV6700DDCR",
+      "symbol": "TLV6700",
+      "footprint": "PCM_JLCPCB:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "nets": {
+        "5": "USB_VBUS",
+        "3": "TS_HOT",
+        "4": "TS_COLD",
+        "1": "TEMP_OK",
+        "6": "TEMP_OK",
+        "2": "GND"
+      },
+      "fields": {
+        "MPN": "TLV6700DDCR"
+      },
+      "sheet": "power"
+    },
+    "Q1": {
+      "value": "2N7002",
+      "symbol": "2N7002",
+      "footprint": "PCM_JLCPCB:SOT-23-3_L2.9-W1.3-P0.95-LS2.4-BR",
+      "nets": {
+        "1": "TEMP_OK",
+        "3": "CHG_CE_N",
+        "2": "GND"
+      },
+      "fields": {
+        "MPN": "2N7002"
+      },
+      "sheet": "power"
+    },
+    "J5": {
+      "value": "JST-PH battery pigtail",
+      "symbol": "CellHarness",
+      "footprint": "Keyboard:Cell_Harness",
+      "nets": {
+        "1": "PACK_POS",
+        "2": "GND"
+      },
+      "fields": {
+        "MPN": "Adafruit 3814"
+      },
+      "sheet": "power"
+    },
+    "RT1": {
+      "value": "10k NTC on cell",
+      "symbol": "PackNTC",
+      "footprint": "Keyboard:NTC_Leads",
+      "nets": {
+        "1": "PACK_TS",
+        "2": "GND"
+      },
+      "fields": {
+        "MPN": "103AT-2"
+      },
+      "sheet": "power"
+    },
+    "L1": {
+      "value": "1.5uH shielded",
+      "symbol": "PowerInductor",
+      "footprint": "Keyboard:TDK_VLS3015",
+      "nets": {
+        "1": "SW_L1",
+        "2": "SW_L2"
+      },
+      "fields": {
+        "MPN": "VLS3015ET-1R5N"
+      },
+      "sheet": "power"
+    },
+    "R13": {
+      "value": "8.87k 0.1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "CHG_ISET",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R14": {
+      "value": "7.87k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "CHG_ILIM",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R15": {
+      "value": "68.1k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "CHG_TMR",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R16": {
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "USB_ILIM_EN1",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R17": {
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "USB_ILIM_EN2",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C20": {
+      "value": "10uF 10V",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "PACK_POS",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C21": {
+      "value": "10uF 10V",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R18": {
+      "value": "100k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "PACK_TS",
+        "2": "TS_HOT"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R19": {
+      "value": "620k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "TS_HOT",
+        "2": "TS_COLD"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R20": {
+      "value": "274k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "TS_COLD",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R21": {
+      "value": "47k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "USB_VBUS",
+        "2": "TEMP_OK"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R22": {
+      "value": "47k",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "USB_VBUS",
+        "2": "CHG_CE_N"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C22": {
+      "value": "100nF",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "USB_VBUS",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C23": {
+      "value": "10uF 10V",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C24": {
+      "value": "100nF",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C25": {
+      "value": "10uF 10V",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "VREG_3V75",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "C26": {
+      "value": "10uF 10V",
+      "symbol": "C",
+      "footprint": "PCM_JLCPCB:C_0603",
+      "nets": {
+        "1": "VREG_3V75",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R23": {
+      "value": "649k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "VREG_3V75",
+        "2": "REG_FB"
+      },
+      "fields": {},
+      "sheet": "power"
+    },
+    "R24": {
+      "value": "100k 1%",
+      "symbol": "R",
+      "footprint": "PCM_JLCPCB:R_0603",
+      "nets": {
+        "1": "REG_FB",
+        "2": "GND"
+      },
+      "fields": {},
+      "sheet": "power"
     }
   },
   "row_gpio": [

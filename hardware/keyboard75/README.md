@@ -4,23 +4,30 @@ Open **keyboard75.kicad_pro** in KiCad 10. This is the primary hardware project:
 one four-layer PCB containing the NORA-B106 compute circuitry, 84-key matrix,
 USB/power and PCM5102A stereo line output.
 
-[PCB preview](review/placement.png) · [Four-sheet schematic PDF](review/schematic.pdf)
+[PCB preview](review/placement.png) · [Five-sheet schematic PDF](review/schematic.pdf)
 
 ## Design
 
-The key field uses 19.05 mm pitch, ANSI Enter, 6.25u Space and 1.75u right Shift.
-`layout.json` and `matrix.csv` define all 84 positions. The current PCB envelope
-is a 316.8 × 126.3 mm rectangle: a 6 mm border around the key field, with no
-electronics extension. Case and plate mechanics are provisional.
+The 84-key field uses 19.05 mm pitch, ANSI Enter, 6.25u Space and 1.75u right
+Shift. `layout.json` and `matrix.csv` define the switch centers. The 316.8 ×
+126.3 mm body has a 6 mm border around the keys. A 37 × 7 mm PCB tab extends
+from the center of the top edge. Overall board dimensions are 316.8 × 133.3 mm.
 
-The NORA-B106 (U5) is on the underside beneath the spacebar, with its antenna
-at the bottom edge. The audio DAC and supporting circuits are also underneath,
-using the open space between the spacebar switch and stabilizers. USB-C faces
-outwards from the top edge at x=82.2 mm (near F3/F4); the AUX jack is reserved
-on the left edge at y=99.25 mm. Its exact body and mouth remain provisional
-until the approved footprint is available. The two male headers, two female sockets and daughterboard mounting
-holes have been removed. TP1–TP6 retain voltage reference, ground, SWD, reset
-and optional SWO access. Fifteen unused GPIO are marked no-connect.
+U5, the NORA-B106 radio module, sits on the top face at (158.4, 1.05) mm.
+Its antenna faces outward at the end of the tab. The crystal, its load
+capacitors, supply bypass and three I²S source resistors sit on the same face.
+Keep the marked antenna area clear of metal in the plate, case and fasteners.
+Allow space outside the tab for the antenna. Check crystal and capacitor height
+under the function-row plate and confirm radio range with the assembled case.
+[Module integration manual](https://content.u-blox.com/sites/default/files/NORA-B1_SIM_UBX-20027617.pdf)
+
+Kailh CPG151101S11 hot-swap sockets occupy the underside at all 84 key centers.
+Backspace, Enter and left Shift use 2u Cherry PCB-mount stabilizers. Space uses
+a 6.25u stabilizer with its wire facing the function row. The PCM5102A line DAC
+and audio passives fit below the spacebar region. USB-C faces the top edge at
+x = 82.2 mm. The SJ1-3533NG stereo jack faces left at y = 77.5 mm. Allow room
+for both plug bodies in the case. TP1–TP6 provide voltage reference, ground,
+SWD, reset and optional SWO access. [Footprint sources](Keyboard.pretty/SOURCES.md)
 
 Three top-facing green status LEDs (D85–D87) sit in the right border at
 x=313.8 mm, y=58/65/72 mm. STATUS1/2/3 use P1.00/P1.01/P1.04 respectively,
@@ -32,43 +39,50 @@ select efficient LEDs and verify brightness. The generic 0603 land pattern,
 MPN, colour and polarity require part verification. Case/plate windows must
 leave the LEDs visible.
 
-Four copper layers, nominal 1.6 mm FR-4: outer layers carry signals/components
-and both inner layers have GND zones, giving each component side an adjacent
-reference. Zones are not yet filled. The antenna exclusion applies to every
-copper layer. A JLCPCB dielectric stack-up and 90-ohm USB geometry must be
-selected before routing; the current default trace geometry is provisional.
+The four-layer, 1.6 mm board uses the JLC04161H-7628 stackup. Each outer
+signal layer has an adjacent inner GND plane. The antenna rule area excludes
+copper on all four layers. The USB90 class specifies 0.190 mm outer-layer
+traces with a 0.127 mm gap for the 90 Ω differential target. Confirm finished
+impedance with the fabricator before ordering.
 
-Defaults retained: MX hot-swap sockets, USB-only power and stereo AUX line output.
-No battery, headphone amplifier, RGB or microphone is fitted. Firmware remains
-the development-board version and needs a board definition, keymap and audio
-power/mute sequencing before this hardware can operate.
+## Battery and system power
+
+The design supports USB and a removable protected single-cell LiPo. The
+selected 500 mAh pack measures 36 × 29 × 4.75 mm. J5 accepts leads from a
+keyed JST-PH pigtail, with red on pad 1 and black on pad 2. RT1 is an
+insulated 103AT-2 thermistor bonded to the pouch and wired separately to the
+PCB. Check polarity at J5 before connecting the pack.
+[Battery](https://www.adafruit.com/product/1578) · [Pigtail](https://www.adafruit.com/product/3814)
+
+The BQ24074 shares input current between the system and a nominal 100 mA
+charger. The board starts in USB100 mode. Firmware controls EN1 (P1.08) and
+EN2 (P1.09) for USB suspend and the negotiated operating current. A TLV6700
+window comparator checks the pack sensor and gates charger enable. A TPS63030
+buck-boost supplies a nominal 3.745 V to both 3.3 V regulators. U5 senses
+USB presence on the fused VBUS rail. [Charger datasheet](https://www.ti.com/lit/ds/symlink/bq24074.pdf) · [Regulator datasheet](https://www.ti.com/lit/ds/symlink/tps63030.pdf)
+
+The board drawing reserves a 40 × 33 mm pocket in a separate insulating case
+tray under the left key field. Size its depth for the pack, lead exit,
+strain relief and swelling allowance. Keep socket tails, screws and stabilizer
+hardware clear of the pouch throughout key travel. The case and plate are
+still open. Before release, check the fit using the actual parts, and bench
+test charge current, termination, USB suspend, source handoff and charger
+inhibit with hot, cold, open and shorted sensor inputs.
 
 ## Review status
 
-Checked 2026-09-06 with KiCad CLI 10.0.6:
+KiCad 10.0.8 reports zero ERC violations across five sheets, zero placement DRC
+violations and zero schematic-to-PCB parity issues. The independent netlist
+check covers 244 components, 605 schematic pin assignments, 975 PCB pad
+assignments and all 84 key positions. All electrical components have pads.
 
-- ERC: zero violations across four sheets.
-- Exported schematic versus manifest: 218 components and 525 net assignments.
-- PCB versus schematic/manifest: 387 pad assignments, all component UUID links,
-  84 switch positions, four layers and no board-to-board connectors checked.
-- PCB DRC: two existing USB-C footprint hole-clearance violations (0.2036 mm
-  versus the 0.25 mm rule), plus 215 unconnected items.
-
-**Unrouted and not for fabrication.** The 84 socket footprints and J4 audio
-jack remain clearly marked mechanical placeholders without copper pads.
-Unconnected-item counts therefore understate unfinished routing. Stabilizer
-markers are guides, not drill patterns. Source approval, exact footprint and
-assembly verification, USB footprint correction, routing, plane filling,
-antenna/case checks, audio-jack ESD and power/thermal validation remain.
-The module, DAC and connectors pass a conservative screen against 14 mm
-switch-body rectangles, but this does not certify actual underside socket,
-stabilizer wire, solder-tail or component-height clearance. The radio antenna
-needs a metal-free case/plate region at the bottom edge; verify RF performance
-with the real spacebar/stabilizer assembly.
-
-`review/bom.csv` is an ungrouped design BOM, not an order-ready assembly BOM.
-Source URLs awaiting approval are preserved in
-[research/pcb-floorplan.md](../research/pcb-floorplan.md#pending-source-verification).
+**Unrouted.** KiCad reports 450 unconnected items. The board contains zero
+tracks and vias, and both ground planes await filling. Verify actual
+socket, stabilizer, case, plate and antenna fit before routing. AUX jack ESD,
+thermal performance and prototype measurements remain release checks.
+The development-board firmware still needs a board definition, keymap and
+power/audio sequencing. The review BOM records the design parts. Assembly
+ordering requires verified part choices and polarity.
 
 ## Editing
 
@@ -80,7 +94,7 @@ are included here. No legacy project is required.
 ```sh
 kicad-cli sch erc hardware/keyboard75/keyboard75.kicad_sch --format json -o hardware/keyboard75/review/erc.json
 python hardware/keyboard75/scripts/verify.py
-kicad-cli pcb drc hardware/keyboard75/keyboard75.kicad_pcb --format json -o hardware/keyboard75/review/drc.json
+kicad-cli pcb drc hardware/keyboard75/keyboard75.kicad_pcb --schematic-parity --format json -o hardware/keyboard75/review/drc.json
 ```
 
 `scripts/verify.py` exports the schematic independently and compares it with

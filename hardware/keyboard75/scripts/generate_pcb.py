@@ -7,6 +7,7 @@ This script does not claim to produce a routed or fabrication-ready board.
 import argparse
 import json
 from pathlib import Path
+from shutil import copyfile
 import xml.etree.ElementTree as ET
 import pcbnew as p
 import re
@@ -93,7 +94,7 @@ def main():
         assert len(candidates) == 1, (c.attrib['ref'], candidates)
         paths[c.attrib['ref']]=c.find('sheetpath').attrib['tstamps']+candidates.pop()
     board=p.BOARD();board.SetCopperLayerCount(4);board.GetDesignSettings().SetBoardThickness(MM(1.6))
-    # Compact rectangle: a 6 mm border around the 304.8 x 114.3 mm key field.
+    # Six-millimeter key-field border with a supported radio tab at the top.
     width,height=316.8,126.3
     boundary=[(0,0),(140,0),(140,-7),(177,-7),(177,0),(width,0),(width,height),(0,height)]
     for a,b in zip(boundary,boundary[1:]+boundary[:1]):line(board,a,b,p.Edge_Cuts,.05)
@@ -112,6 +113,22 @@ def main():
         'U5':(*compute,90,False),'C15':(151.7,5.1,90,False),'C16':(151.7,1.6,90,False),
         'C17':(151.7,-1.9,90,False),'Y1':(158.4,9.7,0,False),'C18':(157.15,12.5,-90,False),
         'C19':(159.65,12.5,-90,False)}
+    # Battery circuitry fits in the underside strip above the function row.
+    power_positions = {
+        'J5': (18, 5), 'RT1': (24, 5), 'U6': (34, 4.6), 'U8': (44, 4.6),
+        'U7': (57, 4.5), 'Q1': (49, 4.6), 'L1': (61, 4.6),
+        'R13': (29.5, 2), 'R14': (29.5, 4), 'R15': (29.5, 6),
+        'R16': (34, 1.3), 'R17': (38, 1.3), 'C20': (38, 3.4), 'C21': (38, 5.5),
+        'R18': (42, 1.2), 'R19': (45.4, 1.2), 'R20': (48.8, 1.2),
+        'R21': (42, 7.7), 'R22': (46, 7.7), 'C22': (50, 7.7),
+        'C23': (53.4, 4.4), 'C24': (53.4, 2.1), 'C25': (56.8, 1.4),
+        'C26': (60.3, 1.4), 'R23': (56.8, 7.5), 'R24': (60.3, 7.5),
+    }
+    for ref, (x, y) in power_positions.items():
+        positions[ref] = (x, y, 0, True)
+    # Pocket in the separate insulating case tray, below the socket tails.
+    box(board, 30, 26, 70, 59, p.Cmts_User)
+    text(board, 'CELL TRAY BELOW PCB', 50, 42.5, 1, p.Cmts_User)
     for i in range(1,7):positions[f'TP{i}']=(130+(i-1)*3,122,0,True)
     for i in range(3):
         positions[f'D{85+i}']=(313.8,58+i*7,90,False)
@@ -190,6 +207,7 @@ def main():
     # Preserve the project net classes, including the USB pair geometry.
     config['meta']['filename']='keyboard75.kicad_pro'
     (out/'keyboard75.kicad_pro').write_text(json.dumps(config,indent=2)+'\n')
+    copyfile(PROJECT/'keyboard75.kicad_dru', out/'keyboard75.kicad_dru')
     (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'top','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
     print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 4 copper layers. No routing performed.')
 

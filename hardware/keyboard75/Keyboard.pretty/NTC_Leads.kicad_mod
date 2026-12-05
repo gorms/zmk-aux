@@ -1,0 +1,11 @@
+(footprint "NTC_Leads" (version 20250108) (generator "pcbnew") (layer "F.Cu")
+(descr "Insulated leads from the cell-mounted NTC. No polarity.")
+(property "Reference" "RT**" (at 0 -2.5) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))
+(property "Value" "NTC_Leads" (at 0 2.5) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+(attr through_hole)
+(fp_rect (start -2.5 -1) (end 2.5 1) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+(fp_rect (start -2.8 -1.3) (end 2.8 1.3) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+
+(pad "1" thru_hole rect (at -1.5 0) (size 1.9 1.9) (drill 1) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 1.5 0) (size 1.9 1.9) (drill 1) (layers "*.Cu" "*.Mask"))
+)

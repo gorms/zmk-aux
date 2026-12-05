@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "Compute") (type "KiCad") (uri "${KIPRJMOD}/Compute.kicad_sym") (options "") (descr "Integrated compute symbols"))
   (lib (name "Shield") (type "KiCad") (uri "${KIPRJMOD}/Shield.kicad_sym") (options "") (descr "Keyboard symbols"))
+  (lib (name "KeyboardPower") (type "KiCad") (uri "${KIPRJMOD}/KeyboardPower.kicad_sym") (options "") (descr "Battery power path"))
 )

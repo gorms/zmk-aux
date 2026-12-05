@@ -21,6 +21,27 @@ assert len(list(footprints['U5'].Pads())) == 82
 floorplan = json.loads((PROJECT / 'floorplan.json').read_text())
 assert floorplan['outline_mm'] == [[0, 0], [140, 0], [140, -7], [177, -7], [177, 0], [316.8, 0], [316.8, 126.3], [0, 126.3]]
 assert floorplan['key_origin_mm'] == [6, 6]
+outline = [tuple(vertex) for vertex in floorplan['outline_mm']]
+expected_edges = {frozenset((a, b)) for a, b in zip(outline, outline[1:] + outline[:1])}
+actual_edges = [
+    frozenset((p.ToMM(v.x), p.ToMM(v.y)) for v in (edge.GetStart(), edge.GetEnd()))
+    for edge in board.GetDrawings() if edge.GetLayer() == p.Edge_Cuts
+]
+assert len(actual_edges) == len(expected_edges) and set(actual_edges) == expected_edges
+module = footprints['U5']
+assert module.GetPosition() == p.VECTOR2I(p.FromMM(158.4), p.FromMM(1.05))
+assert module.GetOrientationDegrees() == 90
+for number in ('L1', 'L9', 'M1', 'M2', 'M8', 'M9'):
+    pad = module.FindPadByNumber(number)
+    assert pad.GetNetname() == 'GND' and p.FromMM(-7) < pad.GetPosition().y < 0
+antenna, = (zone for zone in board.Zones() if zone.GetIsRuleArea())
+assert set(antenna.GetLayerSet().CuStack()) == set(board.GetEnabledLayers().CuStack())
+assert antenna.GetDoNotAllowTracks() and antenna.GetDoNotAllowVias()
+assert antenna.GetDoNotAllowPads() and antenna.GetDoNotAllowZoneFills()
+antenna_box = antenna.GetBoundingBox()
+assert (antenna_box.GetX(), antenna_box.GetY()) == (p.FromMM(154.3), p.FromMM(-7))
+for name in ('USB_D+', 'USB_D-'):
+    assert board.FindNet(name).GetNetClassName() == 'USB90'
 for ref, component in physical.items():
     if ref in {'D85','D86','D87','U5','Y1','C15','C16','C17','C18','C19','R4','R5','R6'}:
         assert footprints[ref].GetLayer() == p.F_Cu
@@ -52,6 +73,18 @@ actual = {}
 for net in xml.findall('./nets/net'):
     for node in net.findall('node'):
         actual[node.attrib['ref'], node.attrib['pin']] = net.attrib['name']
+# Check connector polarity, USB presence detection, and the separate system rail.
+for name, nodes in {
+    'PACK_POS': [('J5', '1'), ('U6', '2'), ('U6', '3')],
+    'GND': [('J5', '2'), ('RT1', '2')],
+    'PACK_TS': [('RT1', '1'), ('U6', '1')],
+    'USB_VBUS': [('F1', '2'), ('U5', 'B9'), ('U6', '13')],
+    'SYS': [('U6', '10'), ('U6', '11'), ('U7', '5')],
+    'VREG_3V75': [('U7', '1'), ('U2', '1'), ('U3', '1')],
+    'CHG_CE_N': [('Q1', '3'), ('U6', '4')],
+}.items():
+    for node in nodes:
+        assert actual.get(node) == name, (node, name)
 checked = 0
 for ref, c in physical.items():
     for number, expected in c['nets'].items():
@@ -93,6 +126,11 @@ for key in design['keys']:
     pos = footprints[ref].GetPosition()
     assert abs(p.ToMM(pos.x) - (6 + key['x_mm'])) < 1e-5
     assert abs(p.ToMM(pos.y) - (6 + key['y_mm'])) < 1e-5
+    if key['stabilizer_u']:
+        stab = board.FindFootprintByReference('HST' + ref[2:])
+        assert stab.IsBoardOnly() and stab.GetPosition() == pos
+        assert len(list(stab.Pads())) == 4
+        assert all(pad.GetAttribute() == p.PAD_ATTRIB_NPTH for pad in stab.Pads())
 
 review = PROJECT / 'review'
 with (review / 'bom.csv').open('w') as file:

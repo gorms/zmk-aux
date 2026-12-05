@@ -139,6 +139,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fa6b43c6-5926-4a08-9bc8-15e0bca34d36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3c4e8642-515e-4b71-9db9-90b86a19c0bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "68753d77-e72c-455a-9503-b75a04d76c2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/1e875f84-2264-53fc-a07b-a0440642b726")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -232,7 +265,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -287,6 +320,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5b0d418b-bb61-4c1b-a550-ff6c848a18f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f0a183c2-7d39-49eb-ab91-8989f01d2ecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8237b439-ae75-47fc-8e42-90de3dd31c26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c70e1d1a-8b3d-4577-95aa-26f76d5823ac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -388,6 +454,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6b60b323-d234-447e-8bac-925dc6268917")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "def6394c-69d3-4905-b092-b5b07ec3c146")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1a4d40bc-d84f-4d4f-a079-1ba24dcde03e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/37ecc621-d3c8-5698-b81c-b9f05a37b9b0")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -477,6 +576,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f63a5ca0-00de-4ddb-b56b-0936187c787c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "561f1079-ff1f-4b1e-911d-f42fb56d5009")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c79b1ed3-0353-4bb0-81da-e2af7e411a5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "db8171af-92ae-4e7b-9b94-57c8de69741e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -578,6 +710,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e4d2e62f-ee0a-4432-9a81-689956e70a25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6c8dbdc2-4da4-4853-a458-dc3733456740")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e5bcf9dc-8d5b-43ba-9986-2729da8db01a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f7004803-fe8c-5acc-80d0-4875ef2e2209")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -667,6 +832,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d5db1426-de79-4b11-9fcf-1563c51bd490")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "57f87f27-b3f5-46c6-81b9-df7e7f268173")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "985e9ca1-b986-49c9-8fbd-16f38d33fbd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9df24b87-49cc-435c-aa2c-847b3135aba5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -768,6 +966,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ce4c21eb-cb2a-4b68-bf9d-ac258a58c337")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "37ddc91c-5051-4597-86cc-897bb4c619b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4b6fb717-12fa-4d98-801c-be243af07861")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f465d40c-fe36-51de-8d49-bffc80223d4c")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -857,6 +1088,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b3af313-a6ce-4951-8c30-32595d9ee490")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b0c16b5-859d-4c6e-acbd-d7113d729627")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "45310a6e-4115-4e9b-a2c4-56614dbdef20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cf641889-316e-4d82-95fc-5cc94e4afb32")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -958,6 +1222,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3da00728-32d1-4bc1-920b-4eb45316baea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e0a0c96e-8939-4f91-8f1c-35bb8ba95497")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5d4c7c7b-3edc-4364-b5bd-55b3f69b9534")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/45142bbb-ec55-5784-be66-9093208f417b")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1051,7 +1348,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -1106,6 +1403,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4ff7937e-4db7-4932-8d4a-d315124cc1fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "16eb3be2-5cae-4a37-87bb-fa843c84bf22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dbd6f23b-06eb-4be0-8f0b-8956b20f7f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "53799f0d-b505-4613-a192-330140ddcb9a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1207,6 +1537,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9691a144-8f7c-45dc-a88d-eb672c5b8f43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6d312058-04d2-4c3d-b3da-4324bcd716d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "914e6a5f-4405-4eab-af50-3b92f1dc9438")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/25cbb543-e9f3-525f-9914-f4b2a55bc466")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1296,6 +1659,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ebb7a2d0-cb97-4c81-808c-35e71191daf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "61defa6d-69c4-4a89-b839-d486ee24db32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "aeb0b9a9-4faf-4279-ba7d-d653d8c51212")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2ed7c19e-0f8b-4044-953b-607a4e5d7bb9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1397,6 +1793,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "716c092d-fab8-4b99-b6c1-f113e386df03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "72aab11d-741e-443e-849a-1571b73b7e79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1c89ffae-5a61-4434-9162-8fcf49b5df7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/95534173-6aa2-55c7-8613-d1de6e48594a")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1486,6 +1915,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da3362f2-4b1f-491c-9197-3232cfa9cdd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "acad5e39-ba5c-4372-82db-5ee259d7afcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f43aafb5-dae7-4cb3-ae0e-dc2f86d4f079")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f881c478-3c69-4d64-aa1b-115cabee0c2e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1587,6 +2049,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "18285b78-b817-4441-a080-518b4f6a47f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "21a9aab8-38bd-4cee-8004-81909d367646")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "14270bdf-a621-484d-acf5-e64e6d15466f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/1e2bb7be-2760-59d7-94fc-600a2a53ace7")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1676,6 +2171,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6a03503a-265d-4609-81ee-d28642fcc218")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4b142ac1-70d9-4aea-9826-47f226ca9020")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "af50e18f-bd76-4e70-b2ae-728f7c66af85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "48e0e1e4-f60c-4198-ac2f-943a346e83d9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1777,6 +2305,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "86dded38-ebdf-4802-8424-975b5e2d27b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1a989e0a-1745-4757-bd9a-c94db26b1dae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "075a084e-549f-421d-8a22-f75294439dae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0e8c7c36-3f4a-5ff6-b8eb-f750ac63ede2")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1866,6 +2427,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b207a628-9f99-49b3-89cd-13dc2879d34f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1ff6a898-ae24-41de-a939-5e25f3ca83d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d14a35d6-62a7-4b06-9e0b-6d26e2db1cc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3e66b33a-cf11-4e67-b8db-6029ba2ba74e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1967,6 +2561,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "128dace9-84ef-4594-a340-f946008e81fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ad07183a-b8dc-481a-b398-6df36bfe6506")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "92f44bed-c734-4eca-beaf-297578af6355")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/cc8537d6-6ea9-5c93-92c5-379c79f5dda3")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2056,6 +2683,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8993385b-d383-4013-9f90-023df602f611")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c5342c79-8f60-4ccb-b94d-d53bad571628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e971a159-6eb9-460a-ab62-3be4fc969e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e815d388-02a4-4307-8b01-15f9bba7bc08")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2157,6 +2817,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3275884e-dc09-4c65-afbf-462cc668f951")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "632e6fa4-b5df-41df-b590-3bdf51a0742e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "deddee20-3e9b-48b2-96df-6a3825f79e32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/69a64758-d70c-5c75-bcb6-3ab84fb63d10")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2250,7 +2943,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -2305,6 +2998,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "396ceb6d-0421-48f7-b20a-3b2ca3e2894d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2c031714-c8f6-4dce-8406-142dacf2e710")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2223ee9f-879b-4022-90a0-f1dd69b87929")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a1493c47-83d1-41c0-98b5-604e86763578")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2406,6 +3132,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1147896d-c1ca-4a58-a657-fc0666d8c21f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "90865039-ec0b-4399-81be-0e27a59ca8a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3f5933bd-3a32-42e5-80c6-8a4b087192e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ce872bc9-64e0-5aa7-889c-89bc80015492")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2495,6 +3254,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "24309903-6052-4a79-a594-1de67210f872")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8da95d61-d931-4d67-a64d-ae33b696451c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9c51dadf-6dd7-4a85-82c2-8e783c4d6128")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "125b7f8f-42b0-462f-a1bc-757edba36b50")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2596,6 +3388,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ce8fa396-c909-466a-9224-87796295a59d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "968fb69c-d3cb-4ca3-8317-f9e4ab4efba1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8ce6668b-d75a-487b-9b7e-32f24612ced0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/17124887-1cde-5264-891f-e009fd12f80d")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2641,7 +3466,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_0603"
+	(footprint "PCM_JLCPCB:D_0603"
 		(layer "F.Cu")
 		(uuid "4af5a735-7298-40e6-bd1a-767fa3b955f5")
 		(at 313.8 72 90)
@@ -2694,6 +3519,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "69898e46-357e-42bc-b403-a519d0eeafff")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2911,6 +3747,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "33cb133f-a07c-4f93-834a-c1e3deb42c17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "29c2d136-341d-4be3-85e0-69df1cb1b4d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f53a68a5-ee04-40b3-91ce-342cabfbded0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/70d88590-a98f-529b-b438-12516b1699fc")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3000,6 +3869,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9b503496-68cf-4b75-a283-9aa042bf5a8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "71e9d455-0c72-452a-a573-e5fe36298b47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "153d387b-b645-4105-a459-06a839179aff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "60ff5691-66ad-431d-a811-791f3be1e5ec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3099,7 +4001,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -3154,6 +4056,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c049073-876f-43e2-b141-a7262e4826f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e2c5bd1e-c7d5-4e8a-bd58-83d45a4dc92d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1b04bae6-bf69-4771-89fc-af029a8f75e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ad745911-b99c-45c3-a4c5-89a64b278743")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3255,6 +4190,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3f167432-5e61-4b21-878b-c77691e69787")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9dae6170-205e-4d8f-bc85-b2292d7a2f08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b6e68a1-0cf4-446d-803e-6718f564bb8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/fcae2c43-401d-5456-8931-c728df1e07f0")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3344,6 +4312,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd023079-ca47-497c-95a6-cdf09ad4e9b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "483d41cb-8c7a-4cfc-aa7c-82a1cf4df63f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7dee3871-da03-4791-aefd-1a3d2f39f897")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b60372f-7c97-4f04-a257-78d608f0ae25")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3445,6 +4446,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "48ae684a-4cfe-4ac4-ac71-dde31caa32d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "30df6110-7913-4db7-95f0-99102637a5f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d7a9f481-5078-4ae5-b678-eb038fa8c775")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/90b810bb-7ccb-512a-ac7e-6338b6c0e928")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3534,6 +4568,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6d8aa120-d1f5-43c2-b650-17742da665ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "56d82997-5012-41b2-b1c4-932e66632fb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cbb8f667-57ae-4462-a303-f0cc2039db10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "946e6173-e565-49bb-a177-2784664c5b59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3635,6 +4702,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ef57ef97-fe02-48bb-8776-4e5d5cc4970d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "932e4dc6-881a-432f-ba8d-9cd98d49430a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a89fcde3-01ed-46f3-b6df-8e056a5ed836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/02eae8f5-3b0e-5eb2-a025-2d32974759c9")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3724,6 +4824,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "015ce4f1-2237-4e05-9964-e3674bdbceb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8533943d-92a2-483f-92a1-796e32c84933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4d338332-cab0-46c2-a708-4810a351acb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c1fafa5d-6227-4d50-8321-8f7b024d297d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3825,6 +4958,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7410a256-41d2-4780-8259-d6047ba1233b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f99d26b5-5c34-4e23-8b2f-b245d8187944")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e29e8b39-028a-4ace-98ba-7e0b79937334")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/39aec416-ee49-5ab8-87e1-1e0a798f4495")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -3914,6 +5080,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c10c0e1b-c88b-404b-afc8-53bfbf393f29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ffc57602-6ee4-40c3-825f-658f2d4d9616")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "756d667b-2976-4f4b-8d05-53fc8d5bb0ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7ac33e87-9f2a-42d2-99f5-bae3f26b85d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4015,6 +5214,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9fb1c7af-2091-434b-9c16-ee60cd3d00a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "353be6db-9ba2-42e7-b03f-d92ddf2c457f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "04ae506c-a59f-46a7-8a4e-e1ddf9294dd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e51ee923-782b-5029-a25f-8dccbff3a6f8")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4104,6 +5336,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9951e698-4972-4e16-b57d-b20bc4e185c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c90cee88-4597-41a7-850f-a88d1f7002b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5c2d2486-6794-4493-ac8c-ad376f0eda40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2a3ffcd2-f632-40f3-b36e-cea588caab2f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4205,6 +5470,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bd1ebfca-5c5a-4a1e-87bf-c397969acbd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dc4448c0-3750-40c5-9280-ebd8680b1e6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0ca799c0-5b43-48e9-b9f0-a9aa377612d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/1b428f99-9a42-59bb-bd8b-8281539b37fe")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4294,6 +5592,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "118bfc46-b852-473a-8baf-64aedd682949")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "17c82778-cdb9-442e-b124-599d67881814")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fba1d836-ad0d-4bf9-bdb5-baebc2a43f14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5fef5399-fa7e-40a9-ae34-5a52763589a0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4395,6 +5726,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c37bf68e-13bd-49b2-b09f-6c5a85fc5ab7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4f55bffd-35d1-440c-9968-08309410c288")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b2435c26-b4cb-4ac5-9766-626e789f1dbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6551386a-d0de-5fd5-9ede-86f21ac18831")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4484,6 +5848,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8265195b-45f8-43a7-861d-6702e7dd1fe2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e568ee8b-285c-457c-9108-6751ee8c32b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2d08a471-5edd-4d91-8c8a-0a22dbfcb8e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "92ff2a74-e9ba-4866-8f7d-1750e9d8c86e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4585,6 +5982,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ccd1838-ced8-4e93-9c18-4aae0ec444d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "73fda4b6-59fb-42af-b02f-2399fd5ace91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dd1a4bc5-dec3-4b5b-b387-d4ee7375120e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/c193e6a8-3fd9-51e6-a2d9-dc141dc2cc2b")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4674,6 +6104,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f4ea52bc-0a19-4139-94ae-c41aced7dd72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "06835b34-af92-4c8e-bfcc-7f5801392586")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "248c10dd-f4f0-4984-9cbc-6466bf577d05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fc3445b2-8731-47b8-a5ee-29e78c887304")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4775,6 +6238,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d20e0f52-cc7d-4a6f-82fe-fe462404cbe3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9d07266b-ad6f-4668-ba21-f687982721b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a7d8a5ae-1db2-47da-91ef-9f00204f1b95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e641c042-aa38-5f8d-9105-dcc25ed248e1")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -4864,6 +6360,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "77dc36e7-cc72-4a5a-b403-3a152c288e80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3edc997b-9743-413b-9aad-213e88604844")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5707c08b-c579-463e-8a69-2886def9dcb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "60e4e4f6-b884-4b69-b597-5830fdcf43ad")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4965,6 +6494,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6bec3759-cfa2-417c-a173-0f65891e50a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fd88903f-0997-4c3e-baae-508588762559")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "db87c3f7-c84c-4023-b417-b4f38148311a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/485c05d6-f00b-581b-9e9f-ac76d4728429")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5058,7 +6620,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -5113,6 +6675,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c44b39bf-0bab-41fd-9ca4-b12980eb2d88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "14c9be88-3308-4257-8a08-7df0ddbbb56f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f9bc3015-2cda-4ffd-8108-e4252e7a976f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "726e9b26-321c-4a51-a3db-fab52b91a997")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5214,6 +6809,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ef4f17d3-09f6-49ae-9728-ac7c5bccbefd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4818f230-daf6-42c1-882a-ffe53cc453df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "26c0d0b4-418a-4816-9fb2-fb7cc1d256f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6e3a41ca-0ff0-589d-932e-676616ba00ce")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5303,6 +6931,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6363cd4b-3cc5-41d2-a9ae-094edf7da3e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d3f9ad4d-896f-40f8-9502-8b2e2847df4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f98b0c30-ab36-4855-9381-57e17e67d3d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f902d6b4-48cb-4ff9-8ec3-d716397ed536")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5404,6 +7065,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cddff6fd-93da-45c3-ae78-9a105fadc564")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "929e8a04-a8ab-4935-9ea1-582e36b1a7e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0c5b38da-91d3-40fe-88db-37e6445d1334")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/1b8d4a6e-6677-5185-ac3b-28ab556fd8e3")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5493,6 +7187,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51579a24-5c2d-410c-9583-6a779a459d90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "52548bfc-a0ca-4f2f-ac9e-a7d74b0423f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e466f57d-dd67-4c6d-ba6a-6a9175425648")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "86d55847-07fd-4c89-b101-9fccb1ab0975")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5594,6 +7321,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b897228c-f132-4f1e-958b-49f5cf8e803d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "375790af-3df8-4b21-9343-ba7c63391bc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ea3c74c8-d988-4c33-acae-d1f7c86c640d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/7e5aa031-af4b-5e90-acf5-6aefaa99c5b8")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5639,7 +7399,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_0603"
+	(footprint "PCM_JLCPCB:D_0603"
 		(layer "F.Cu")
 		(uuid "96a32d5c-5a45-4d1a-aab3-0a3482bbe5fc")
 		(at 313.8 58 90)
@@ -5692,6 +7452,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "be7d0007-f71e-40da-84d5-2e9ab8855ba2")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5909,6 +7680,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0edc1357-2f38-48a4-a853-eb8f30b7da69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3888ff4c-1752-42b2-8649-e3298fd057de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dade575f-c9a7-4b5f-8be5-84c991b32b91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/766ea857-2e4e-5d84-877f-0156cc448b76")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -5998,6 +7802,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c9406774-1093-4432-91fd-957b69ed02e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "97ba3672-87ad-4ed9-a94e-60b5da654318")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "228f728b-6fec-47ab-ae03-9c51d7c57b57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9097e7f3-78b6-4922-be46-0973ea43ce68")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6099,6 +7936,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f142e591-d91e-4dc0-b8ff-dc7eac1f272b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d011291c-3c5f-4831-a5d7-5fba4ffc3168")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "80c48662-516a-4faa-ae3b-ad68dd026169")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/74d582f0-87c1-5e9c-bb2b-20a29fbf76bc")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6188,6 +8058,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "80e76df4-e818-4512-8f9f-22a78a1da76f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b3bdbaec-cd58-41a4-aebf-abd63ce2982a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d01905ef-5246-48b0-9ca2-dc7552c0b8af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5897a174-d1b5-4f92-8d30-da4dd0b83c33")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6289,6 +8192,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cf102107-d63b-471a-97b4-dd37ba303f4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "611c2176-ecec-4c2e-bde4-1440005f4c7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bfe9653d-dc74-4586-917d-293f50124e8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/d8733a72-e18b-56b3-bd0a-f4e0b9960412")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6334,7 +8270,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_0603"
+	(footprint "PCM_JLCPCB:D_0603"
 		(layer "F.Cu")
 		(uuid "a3b3aab2-8076-463c-a0ed-1d107281516c")
 		(at 313.8 65 90)
@@ -6387,6 +8323,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1bc7617f-58e2-4a2d-8492-d98286abc4ce")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6604,6 +8551,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d53f9ae7-f751-4f44-8950-8416d4c4030b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d64a891b-bb88-40ec-856e-9ce1a77d86ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "144f02fb-e6f6-4206-9b21-6ee33f50d776")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e0f785f9-3a96-504e-b119-8f180708b912")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6693,6 +8673,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a6ebc780-f848-463c-9735-77a35cd70bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6f897319-cd35-4d0b-9cf1-fd0af8e32efa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ba960071-897b-4ed2-b3df-6a54e491db12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "30ef1497-798a-46fc-87dd-e362f27297dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6794,6 +8807,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7c313429-430b-436c-a04d-7c8d7f4a9815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b6b4d36a-1611-44dd-989a-024faaf5e88a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "007084ec-00e7-4cb0-b04a-39069e097bec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/c6690eeb-8388-5302-8487-dc5ded29bbef")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6883,6 +8929,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8c777add-7d12-49a7-9099-f1ad345706da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "aee343e5-49e0-4cff-ba7f-f8f32cafadee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fba2a763-eb1f-4a35-9cd6-08239b397e5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2b781bb9-0384-4494-88e8-d070cba95a37")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6984,6 +9063,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7f7c0d5f-daa3-4908-ac72-ad6c1045ea9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ed2ab113-bf8f-4155-b716-d0ed6dc50b0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "965f9388-380e-481f-921b-9888452cd6f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6d93823a-8206-5fe8-8ed1-bcef32a2dcb5")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7073,6 +9185,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cb710bf8-795a-4e4d-90b5-f71f846d7732")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "489adc65-9c1e-45f1-a523-8848a217d5d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "27f285bd-257b-4c38-9586-43c8b394426b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fde996f9-6d64-46a9-ac1b-465a4c8944b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7174,6 +9319,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1fc09e83-e0d7-4277-be17-75ed9eaaf4df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6c77bb55-9eb4-41d8-8cb4-d58b4d6cb052")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a9d4c9bc-e60d-4017-9892-5e5e664c7141")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0690f8b4-909d-53a0-8718-1ef8e8492ae8")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7263,6 +9441,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59773fee-aeda-4ba1-bfc4-0aae36744ded")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b4e2810-9047-4e84-8e57-16dea142f45d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "03e88152-360c-4e05-8987-5fb1f556c9b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cdbb69ea-e491-4b5b-ac13-de986e472dbc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7364,6 +9575,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "16ce73cf-df52-4389-a46b-0cc99a9a005d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "780ba66a-dfed-4cc6-8c50-4c9ddc37f2aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6c6680bd-9059-441e-9a90-ea68148cde2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/c447f3de-9fc4-5dc0-9c8d-7145e8ef8392")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7453,6 +9697,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9cff38ee-0ee0-461c-bdf4-35fe3b17e9ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6f8ca977-8ba2-4fbf-b0b8-304908fd92a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ad33879f-af71-45ab-8a17-f75e92f09c69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c595e9e7-bc41-4f65-b0a8-8320c75096c6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7554,6 +9831,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7f1f99f4-ddf9-4cf8-9915-0ab79263125e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1ab0c552-50ab-4d53-8a3d-149c507fc2e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "71969726-1f70-4ba2-9419-3de9b2c1b553")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f090c348-93d9-58cf-aa6f-ccc9219f4ba2")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7643,6 +9953,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c8c7b44-acbb-4991-b3ee-3e9bb6a6cbf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "599d0d90-5477-496a-9ed8-55c02bd5ab1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c85616c9-9123-487d-87f3-167c18d03fd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b4c03081-d554-45d7-b218-6c85e05ee3c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7744,6 +10087,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7b751ebb-c85b-4eae-8c33-6d6efc3ed08e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a7d4f494-e409-4a5e-a376-e3f921340eb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "18d9466e-5248-4f62-b578-094a68e3492d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/24267e30-feab-51c3-91b8-634633070979")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7837,7 +10213,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -7892,6 +10268,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ffc8cc1f-b11c-444f-96e8-b7696babf9de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eeeb697e-74f6-4197-ad3d-3cbcdaf6dfd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "01231a11-414d-4ba7-a12e-c4c63cd665bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "da2598d8-9ca3-4c1e-b188-11dc91ea90f8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7993,6 +10402,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eb891e44-062f-438f-b3e8-209243d6dcd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "751456ef-b7e4-4ccd-b490-ed047ae6d30d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b07693fc-8b95-4108-970a-6aaefb444b8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3de0bab0-38a2-5569-9c8d-2994eb5c95a9")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8082,6 +10524,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c92b31be-022c-41fb-91a8-d2bf1adb5be9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4c04eb23-1b7f-4661-a924-d3ec492b6732")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f8dba087-5c42-4da6-b5f6-3e6ba2b08309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "33950f00-3cc7-46e9-8d7a-f1d27e4f76e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8183,6 +10658,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7317b521-45a3-4697-9eb7-704daeb64057")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fde07c33-cc86-4ba4-969c-619ca8e7b215")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "33fcb3ca-0a73-4aac-8c81-ff0d2bbb5efa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/07a2a212-54f4-580b-9888-f40fa38dc6ef")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8272,6 +10780,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af67c15c-9105-4b35-8de4-8fa0e61aea3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "19764723-ed4b-498a-9aa1-6c801ce822e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f0976bff-9848-47a8-b97b-c9083452246e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "891c7a0a-62f4-4eb6-ad12-c01cfbaf0ad4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8373,6 +10914,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ffe879d8-5350-4c59-91f1-6ba1e6f7ff56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2d6dffbe-1450-4490-a626-d3f5aea5a0cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c19ed776-a7fe-4d15-8cc3-b7021013a1da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/bf23c6b9-c826-5172-89f5-6c0a5e640d9e")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8462,6 +11036,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "475277a4-4a13-460f-887e-cefe025ce244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b287fbff-4184-4e14-9ba4-1c986fa52309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c5343a4c-651b-4060-8a27-847fab3c3c6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "289a4ec0-44ac-4cd6-96c0-5a8a7d73a973")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8563,6 +11170,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c03fc0aa-321f-4f71-a98a-c35c0bfba678")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4bccccad-5cb0-41b0-b5f6-414de1237898")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "98e7edb9-cb72-4e55-a157-362ab49f9ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/5b685e69-cdfb-59df-81be-5c6001ce7be9")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8652,6 +11292,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "72961e97-8dd0-456c-bf1b-a682b488c471")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f34d3f9f-58f9-4b99-b80c-8a1d0ae9364b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c8825974-5ce0-4040-be76-400b40086c5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a59fec70-49fe-49e9-90b4-e2a1d2c07059")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8753,6 +11426,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9c2da3c8-8411-4b8c-8817-ea793d9a030d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ce0e34ee-e0e1-4124-8a9a-28484f9dd71e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "92822ffd-7e66-4d40-98c4-96fe046ca450")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ea0d7326-ebae-5561-a3ec-b4883bf28a93")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8842,6 +11548,39 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47f111cc-689c-4b58-a460-8b6c8523b31b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2d79c102-f769-4269-a54f-88c825cc35a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f93ee415-1a27-451b-a6bd-ba7385752854")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f73e2844-317c-4bfc-bc0d-899c4b5e9d5d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8943,6 +11682,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2537d962-f14d-4e16-ada1-712df0977b62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "749775c6-39c6-4771-b3df-2d5d1cce5dcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7bd661ba-723f-4cec-9afb-2dc05f3b21cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/fb073773-91b7-5d54-ba4a-ea51cdc5e226")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9038,6 +11810,39 @@
 				)
 			)
 		)
+		(property "MPN" "CPG151101S11"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1dcba9a2-0d69-4757-b48b-3c8526b15154")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hot-swap socket; MX switch installed manually"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1c12d9f6-8150-4109-941f-d76d8472b3f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Socket footprint must be selected and verified before layout"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c8dfb009-4a56-454e-88d0-b92f0ebae61a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/a7ccfe81-dc9b-5bcb-9e14-5f00ace4c332")
 		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9083,7 +11888,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+	(footprint "PCM_JLCPCB:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
 		(layer "B.Cu")
 		(uuid "086c9be8-0ab5-415b-822b-0c32b2254388")
 		(at 110 4 180)
@@ -9115,7 +11920,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP2112.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9139,6 +11944,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "AP2112K-3.3TRG1"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0169e91d-6f2f-4596-9e6a-b738765cbdd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/87897528-3c86-5ea2-baa3-c511ba6c9ab2")
@@ -9277,6 +12093,7 @@
 			(size 0.49 1.18)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U2-NC-Pad4)")
 			(uuid "b55b24a3-202d-458a-860a-9395daab9954")
 		)
 		(pad "5" smd roundrect
@@ -9300,7 +12117,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "0907fbef-8dfb-4ac6-8380-49d46dc5a6a1")
 		(at 104 120 90)
@@ -9485,7 +12302,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "099f7b74-70bd-43e5-925b-0a22d141b42e")
 		(at 289.725 116.275 90)
@@ -9543,6 +12360,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "045b5092-6bfb-446b-9bc0-bbf07ff0eba0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0ffdc4d3-5f87-4c32-ab3a-19386357fad2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/cbba6b39-6f32-571e-9647-298f784f650a")
@@ -9770,7 +12609,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "0d510eeb-3bc2-472d-9190-0beb39b0dd89")
 		(at 104 4 90)
@@ -9955,7 +12794,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "0e08534b-8cbb-4cf0-96e9-b2803596b64f")
 		(at 151.6125 78.175 90)
@@ -10013,6 +12852,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "94474808-c7fe-42d0-9f8a-7b273efc32f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fd0c1222-3598-42b4-a278-94bba54c8e32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/d948ea35-af0e-5342-a21e-3446a83b6933")
@@ -10240,7 +13101,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "0f59ca21-5a83-45df-b23b-e8e0d14d4954")
 		(at 284.9625 59.125 90)
@@ -10298,6 +13159,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a17e9d17-07e9-49f9-bcef-681c05e08a3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a788e610-4494-4bdd-8423-0dec18578588")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/edb684bb-8868-56b1-821f-1ed455e625cb")
@@ -10525,7 +13408,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "126621c4-1fef-4692-9a62-904abb109acf")
 		(at 289.725 97.225 90)
@@ -10583,6 +13466,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2a6d921f-03a5-4528-9693-e65629a8060c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "cf67c066-29d0-4abf-a37b-14c5cce4b245")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/8a11b390-751f-5a67-921a-d593d2638ecf")
@@ -10810,7 +13715,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "13a1dd6e-b22c-451b-93c8-b4dca467c482")
 		(at 161.1375 97.225 90)
@@ -10868,6 +13773,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c4a94d5a-86a0-4885-921a-7c5c08626155")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d7f48057-e370-42a1-9ea2-80d48528d1b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/344ca8a2-6510-5df6-afad-cc05c98f0fb1")
@@ -11095,7 +14022,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "1616c3de-2850-4c23-9d40-0d6b63acbbb8")
 		(at 42.075 40.075 90)
@@ -11153,6 +14080,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "62774213-ab4e-4c21-8bdc-e5b167991c7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2f9ef0d8-07db-4de3-a2ec-5bc6eb0a74af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/7c2a5219-4229-5d05-9ff2-c306eb78938f")
@@ -11380,7 +14329,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "1986681a-9621-4fb1-8fb4-7b4d55b435cc")
 		(at 65.8875 97.225 90)
@@ -11438,6 +14387,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c224a98c-6f7d-4819-930a-90a4bdfcb68d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7d989efc-6597-4360-ba66-cb50fd72a669")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/669ffeec-8730-58af-806c-969276bf93e3")
@@ -11665,7 +14636,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "20e84b54-a3b5-4b49-b9b6-b7caf2448b59")
 		(at 70.65 59.125 90)
@@ -11723,6 +14694,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c4134124-ea95-4539-a65e-2aa4ea6ec678")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "31d3c1c6-54de-4218-b4b9-ef40bf7c4457")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/9799e73a-aadc-5a39-880e-baa503bf4b6e")
@@ -11950,7 +14943,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "211965d9-2136-40c3-97b5-7fd54532dd65")
 		(at 119 4 90)
@@ -12135,7 +15128,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "25787ffc-5a97-49fa-8e62-18343c2ac080")
 		(at 142 122 180)
@@ -12240,7 +15233,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "26694761-55c2-4ecd-9c7e-d3c26cc3f51d")
 		(at 120 105 90)
@@ -12425,7 +15418,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "2841727a-6488-428d-a060-634c0cabf6b4")
 		(at 232.575 21.025 90)
@@ -12483,6 +15476,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4ac0384d-f350-4436-b725-0e4122334a08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e5ae6780-3c16-4a17-b7d7-fcbcaa939d8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/8a8480c3-78a2-5b83-b31d-717b7d338402")
@@ -12710,7 +15725,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "28e5ef18-e0cb-4279-a85a-712337633184")
 		(at 89 4 90)
@@ -12895,7 +15910,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "2a65798b-d2cd-4999-8508-a6a28ed7c511")
 		(at 277.8188 78.175 90)
@@ -12953,6 +15968,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a3bcce00-8481-4d2b-9cc8-5cbd50f4c430")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e28b4f46-ec84-43c1-aa41-a9ece5232b7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/23eb7db8-bec5-5730-921f-2d22d4893ba2")
@@ -13180,7 +16217,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "2c4ffe45-ce90-4c1d-8f1d-5147fe07dfa1")
 		(at 251.625 40.075 90)
@@ -13238,6 +16275,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "5ab9aa3f-f3c9-4855-bc32-837ca918d59e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "026c821b-3f45-4a1e-8884-02c7fdb1390a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/93e47516-9f92-5558-8a45-988feb758da8")
@@ -13465,7 +16524,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "2c504114-952d-41af-8536-3f985f1df916")
 		(at 142.0875 97.225 90)
@@ -13523,6 +16582,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4f9fb316-09f8-49a2-9506-67e817b123d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b55bb7f0-6d4c-4fe8-b85c-272e58883dc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/4830d7f5-3abf-5f5a-a10d-5870b23199b3")
@@ -13750,7 +16831,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "2cbee234-5317-4296-a0f2-5b10d75564ec")
 		(at 105 109 90)
@@ -13935,7 +17016,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "2cf00568-8fc8-4a0e-848d-1e72a75ae380")
 		(at 194.475 40.075 90)
@@ -13993,6 +17074,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "683e9d43-b7d2-4a68-a774-c9403976048b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0132da29-683c-4097-b5e1-64fe860a3769")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/51a6b85f-1fbe-5050-9dae-4207e7a6e647")
@@ -14220,7 +17323,7 @@
 			)
 		)
 	)
-	(footprint "SW_TS-1088-AR02016"
+	(footprint "PCM_JLCPCB:SW_TS-1088-AR02016"
 		(layer "B.Cu")
 		(uuid "2ffbda78-f6fe-4a4e-b7e7-49da48c7920d")
 		(at 205 122 180)
@@ -14430,7 +17533,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "308cefc6-3453-462b-8464-90039d5aceb2")
 		(at 251.625 21.025 90)
@@ -14488,6 +17591,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "438dcebf-b799-44c2-b084-5c7c3ec049a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9adb90de-3c55-42d0-90b3-9301d90d1f7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/dd5e665e-2b4b-5feb-bd57-927197b2f8a0")
@@ -14715,7 +17840,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "31be9342-6ac0-4ce2-8050-b30019735413")
 		(at 156.375 40.075 90)
@@ -14773,6 +17898,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "becc6e46-70e2-429a-ad65-33227bc2ae33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c415c94c-ee9f-46ad-861f-5676f1f37c27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/09a0d2ba-2a04-5dbd-a46f-36ac21886f1b")
@@ -15000,7 +18147,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3544fc97-c396-4c7b-b6ec-65c2e7c03bff")
 		(at 180.1875 97.225 90)
@@ -15058,6 +18205,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d2363661-ccdf-43da-afac-451a80675f36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8f54ffde-2f7b-43e5-8b0a-aa2edb7ef1e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/63a63ceb-e9cb-52af-851d-7ff35c04479d")
@@ -15285,7 +18454,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "36146186-901a-4467-93a0-475c959e67d2")
 		(at 227.8125 78.175 90)
@@ -15343,6 +18512,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9d052e15-13df-495c-84cc-185d91812993")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7b681510-be33-4cf7-a489-a6f13890dd5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/20a80d46-7ac5-54d5-b911-fb09f9a80af6")
@@ -15570,7 +18761,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "36706799-827d-4e20-b2fb-9c317faa035e")
 		(at 237.3375 97.225 90)
@@ -15628,6 +18819,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "267b0360-4a56-468f-909b-70c49a46187b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ac83d7f0-8fc1-494d-b1bb-dc386c7e6fd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/35e593e6-97ec-5151-9bcb-081631ad8537")
@@ -15855,7 +19068,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3778ea0e-9325-46c7-bd32-95ec7a768b25")
 		(at 42.075 21.025 90)
@@ -15913,6 +19126,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3b6e0c47-60db-41e4-8e04-9768a38c2d2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "21157efd-4c8e-45c5-be1b-0204a44e0b29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ef3339a4-1121-572e-ad2d-341301d3dbf1")
@@ -16140,7 +19375,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "380f5fad-6390-4426-8086-de25f0a5c2c8")
 		(at 170.6625 78.175 90)
@@ -16198,6 +19433,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "062b9c4b-93d0-47f5-a284-37d114f494ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d20637eb-9276-4a5a-9f15-023457a5a1e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/cebb4fb9-4382-5e30-9b80-65a41a5d4fa6")
@@ -16425,7 +19682,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "3b770c79-69f8-4365-a8de-df836c956479")
 		(at 109 105 180)
@@ -16610,7 +19867,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3c2e6a41-1e5d-4f7d-8d01-18156d886751")
 		(at 270.675 116.275 90)
@@ -16668,6 +19925,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7394347e-fadd-4e51-9c42-bf06fbdba6d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a2e893db-9b1f-478c-a3d2-481e340994b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ce1091c1-e827-50b6-8bfb-f7b443faacf8")
@@ -16895,7 +20174,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3c7e811e-b019-4422-8af6-3f0a9d6bc964")
 		(at 137.325 40.075 90)
@@ -16953,6 +20232,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "11748860-7482-471a-bcaa-77129ec345fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "113df494-d57e-4ecc-a13d-296ae6586481")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/97f171c9-f745-5f24-82e5-429ac574dde9")
@@ -17180,7 +20481,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3ea433af-0b24-4715-b0cd-6a726f26f5ef")
 		(at 189.7125 78.175 90)
@@ -17238,6 +20539,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3fc69cb0-6d84-4fdc-bdb6-ef5b201391bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "5de2a2eb-ff07-40f3-85c2-fc700fdc1dd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ad6a042a-8664-5408-ab19-5c12ae25ea15")
@@ -17465,7 +20788,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3f032c62-8152-4e95-ae2b-b09f2a65952e")
 		(at 223.05 59.125 90)
@@ -17523,6 +20846,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8150fb6b-473c-4409-a847-410ffb57295d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b616ece1-e952-4465-9dab-d32d91d88bed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/658ea55a-589c-5cd8-807f-8f0ac75a49f2")
@@ -17750,7 +21095,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "45d140d8-ce90-4939-ac54-bfa99c2531ca")
 		(at 175.425 40.075 90)
@@ -17808,6 +21153,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e514b6fe-83ca-49d3-a740-c1aafb46f26a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "43a76099-d67c-4fd6-a81d-7e39e1b0096c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/470152f4-2681-58c8-8dfb-601fb551823a")
@@ -18035,7 +21402,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "48c40215-297e-4db3-a1f7-dcbde6072c52")
 		(at 118.275 21.025 90)
@@ -18093,6 +21460,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f6279de6-d550-4d38-8e57-366aac01ef5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7d7f90f5-5896-4cf5-a869-03c459167f81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/814f7beb-c5da-5f70-8f7e-02b80239709b")
@@ -18320,7 +21709,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4a95e95b-1b30-425e-abd6-5bb1363e6b1c")
 		(at 289.725 21.025 90)
@@ -18378,6 +21767,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "348b38b1-0aee-4bda-812a-1e30ed006b4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e6da41f8-bfbe-41d8-bb5f-6abd269762b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/c8df6579-c4b2-54ad-8fa5-c33de908ba35")
@@ -18605,7 +22016,7 @@
 			)
 		)
 	)
-	(footprint "R_1206"
+	(footprint "PCM_JLCPCB:R_1206"
 		(layer "B.Cu")
 		(uuid "4b4b619b-96e4-4714-9ba2-84e576d57a70")
 		(at 100 4 90)
@@ -18663,6 +22074,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "Status" "1206 PTC supplier / trip curve pending"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ad27b368-876d-4661-a95e-5820c9567c01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/a9b10613-529c-5468-8a7c-8884fff20956")
@@ -18790,7 +22212,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "4b98fa71-0f44-4e3c-9217-acc44ef182b7")
 		(at 145 122 180)
@@ -18895,7 +22317,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4c2d96a0-5e52-46a2-a85a-63bf39288e64")
 		(at 103.9875 97.225 90)
@@ -18953,6 +22375,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6e07b53c-85fb-4bd4-b231-c80b7bf7efe1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "98ed4646-c03c-46f6-88c2-741a6b043819")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/8c3984e4-de0a-5eef-a763-66949ef4c371")
@@ -19180,7 +22624,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4cacbaab-10ac-4a4a-ae8e-fa07036e07c0")
 		(at 308.775 78.175 90)
@@ -19238,6 +22682,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f6e0e9ab-c786-4742-bbb7-48a5ed999e52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "30d2c9d1-b3de-4629-bceb-0af998ed0452")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/651d1f6d-6ef7-56b0-885f-6a6a2dcc4c1f")
@@ -19465,7 +22931,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "4e7710b9-522d-4dad-9559-2d651e1cb9e9")
 		(at 99 124 180)
@@ -19650,7 +23116,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4f330be5-c8a7-4d28-ac19-5ce2bc74fb9d")
 		(at 49.2188 116.275 90)
@@ -19708,6 +23174,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "513a03de-8161-4086-845b-e80c8a77e880")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "43f5e130-936f-4d2e-b456-a3273d2a7d38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/88ffdd27-12bf-54cd-a3ed-e613a783e528")
@@ -19935,7 +23423,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4ff36ee1-2956-4892-9318-2cbd31545449")
 		(at 30.1687 78.175 90)
@@ -19993,6 +23481,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f94f2164-7d49-44ad-a32f-17e15e9dd4a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "99dad41d-04af-41cd-90aa-9ff4bb3644fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/396d5c3f-9289-5e7a-8ad2-2fa010a6b7ff")
@@ -20220,7 +23730,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "5173a432-5892-4662-bf08-6786b3b505a7")
 		(at 242.1 59.125 90)
@@ -20278,6 +23788,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ab8f52df-7a8d-46a8-bec5-856a0d2d1e78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e6024db9-f309-404b-853a-efceb8222b9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/535a7909-4b57-57aa-a43f-834b28b37a98")
@@ -20505,7 +24037,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "559ebe44-f67f-435e-b4a3-74bc373ffe1a")
 		(at 100 116 90)
@@ -20690,7 +24222,7 @@
 			)
 		)
 	)
-	(footprint "FC-135R_L3.2-W1.5"
+	(footprint "Compute:FC-135R_L3.2-W1.5"
 		(layer "B.Cu")
 		(uuid "55b9728a-3db9-42d5-8fa2-e914f69a4adc")
 		(at 161 106.3 180)
@@ -20746,6 +24278,39 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C32346"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6ea3afb3-7ace-4e49-ac94-aa7f048f93aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Q13FC13500004"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "110f3536-4972-41fb-9f03-f391b9f4c667")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Seiko Epson"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "781ce7a8-05d4-4518-84cb-549ee4475851")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/3f6e57b6-c9a6-5c0a-bc46-e74b0659ac12")
@@ -20852,7 +24417,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "5a42eb43-d87b-4cbd-af25-f94ff4a414eb")
 		(at 175.425 21.025 90)
@@ -20910,6 +24475,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "54f0dca8-e6aa-4013-a708-46ebd1357903")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7046db63-3af6-486b-9222-619b73d1dd9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/20214468-ea0f-59ac-a86f-08cfbee1bb37")
@@ -21137,7 +24724,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "5c69c6b2-99a6-456c-8eb1-84b73b2f81c8")
 		(at 213.525 21.025 90)
@@ -21195,6 +24782,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "21798270-370f-4281-8d58-07065d971fad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6b0452dd-19f6-4c06-8a2e-03570725ad85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/11f8072e-1728-5900-88dd-5fff6cf96b7a")
@@ -21422,7 +25031,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "5d8f60bf-e7c4-42f5-ae0f-c0370bed9e53")
 		(at 73 6 180)
@@ -21607,7 +25216,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "5e3e6b47-6cc7-47a0-ae1a-c57362a86128")
 		(at 308.775 59.125 90)
@@ -21665,6 +25274,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4c5e28c7-3481-499b-986f-9c2a89c81e95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "af6ae70a-b08f-4f41-8cfa-8da19dfbdbdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3d644a2a-82f4-5346-bc37-bd9c4a7b4aab")
@@ -21892,7 +25523,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "5f31c83c-a38e-43f8-9c76-2d185af55586")
 		(at 313.8 65 90)
@@ -22077,7 +25708,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "Compute:C_0603"
 		(layer "B.Cu")
 		(uuid "6170004c-2742-4617-8104-8bd00040e714")
 		(at 153.5 113.5 90)
@@ -22135,6 +25766,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8384ba2c-9310-4c0a-814f-2c5b4b11e0da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KP8NNNC"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fe728ad2-6eb6-49db-ada7-dabe3ff08d19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/480c8cb4-057b-5f68-81b7-6dc61405a977")
@@ -22262,7 +25915,7 @@
 			)
 		)
 	)
-	(footprint "NORA-B106"
+	(footprint "Compute:NORA-B106"
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "618eabfa-c634-4ab1-8558-331513658373")
@@ -22293,7 +25946,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://content.u-blox.com/sites/default/files/NORA-B1_DataSheet_UBX-20027119.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -22315,6 +25968,39 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C5438434"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4c1ab18d-b825-492e-bf53-5a5625c522a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "u-blox"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "530082dc-a51b-42df-960c-b2b7c4784244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NORA-B106-00B"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9d3bb00a-cc4b-4da2-a452-18443f1d0bb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/a4f7449f-4e57-55e0-aa1f-d6e22689928d")
@@ -22420,6 +26106,7 @@
 			(at -5.5 -2.2 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.03{slash}TWI-PadA3)")
 			(thermal_bridge_angle 45)
 			(uuid "a6da070a-43df-44a3-9d35-c4db221b4f8a")
 		)
@@ -22443,6 +26130,7 @@
 			(at -5.5 1.1 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-N{slash}C-PadA6)")
 			(thermal_bridge_angle 45)
 			(uuid "d70abb68-f543-4ac7-9a94-886a736b3c33")
 		)
@@ -22498,6 +26186,7 @@
 			(at -4.4 -1.1 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.02{slash}TWI-PadB4)")
 			(thermal_bridge_angle 45)
 			(uuid "d2092d85-4d9d-4829-9798-7167ff017fb6")
 		)
@@ -22505,6 +26194,7 @@
 			(at -4.4 0 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.03{slash}NFC2-PadB5)")
 			(thermal_bridge_angle 45)
 			(uuid "85c13b68-73a8-4a86-b3d1-cdea0f17c300")
 		)
@@ -22544,6 +26234,7 @@
 			(at -3.3 -4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.10{slash}TRACEDATA1{slash}MISO-PadC1)")
 			(thermal_bridge_angle 45)
 			(uuid "4b5aa46e-d242-49ff-8260-15fbece241c3")
 		)
@@ -22567,6 +26258,7 @@
 			(at -3.3 0 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.02{slash}NFC1-PadC5)")
 			(thermal_bridge_angle 45)
 			(uuid "72b29854-cb7b-454f-85c3-965ac61cb784")
 		)
@@ -22702,6 +26394,7 @@
 			(at -1.099999 4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.05-PadE9)")
 			(thermal_bridge_angle 45)
 			(uuid "35de21c9-69ef-497a-803d-a5b9db9fa4b7")
 		)
@@ -22765,6 +26458,7 @@
 			(at 0 4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.15-PadF9)")
 			(thermal_bridge_angle 45)
 			(uuid "8369594b-cdfd-4bf8-a6e1-e005aa3263c2")
 		)
@@ -22804,6 +26498,7 @@
 			(at 1.1 0.55 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.08-PadG5)")
 			(thermal_bridge_angle 45)
 			(uuid "7d121d2b-0d18-4878-b90e-327d7eb752a1")
 		)
@@ -22811,6 +26506,7 @@
 			(at 1.1 2.2 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.09-PadG7)")
 			(thermal_bridge_angle 45)
 			(uuid "76d49321-e6ed-47bc-816b-d96a38f20113")
 		)
@@ -22858,6 +26554,7 @@
 			(at 2.2 2.2 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.29-PadH7)")
 			(thermal_bridge_angle 45)
 			(uuid "c0b514fc-1e75-42b8-a81f-5722368233dd")
 		)
@@ -22865,6 +26562,7 @@
 			(at 2.2 3.3 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.30-PadH8)")
 			(thermal_bridge_angle 45)
 			(uuid "6534ea91-64b2-43fb-8a85-6130c4aa7b13")
 		)
@@ -22872,6 +26570,7 @@
 			(at 2.2 4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.11-PadH9)")
 			(thermal_bridge_angle 45)
 			(uuid "5f91690d-705a-42f6-8fae-2de4cb4071e9")
 		)
@@ -22879,6 +26578,7 @@
 			(at 3.3 -4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-N{slash}C-PadJ1)")
 			(thermal_bridge_angle 45)
 			(uuid "81bb82a6-596c-4b50-881e-001b42a68560")
 		)
@@ -22902,6 +26602,7 @@
 			(at 3.3 -0.55 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-N{slash}C-PadJ4)")
 			(thermal_bridge_angle 45)
 			(uuid "35b0ac53-10de-4bb6-b202-145878115ead")
 		)
@@ -22909,6 +26610,7 @@
 			(at 3.3 0.55 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-N{slash}C-PadJ5)")
 			(thermal_bridge_angle 45)
 			(uuid "dffc410d-13fa-47d3-88d9-052b01d3e8ef")
 		)
@@ -22916,6 +26618,7 @@
 			(at 3.3 2.2 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5C-P1.10-PadJ7)")
 			(thermal_bridge_angle 45)
 			(uuid "44d7c395-6ef4-4f70-aa31-5dae6f6f5f89")
 		)
@@ -22923,6 +26626,7 @@
 			(at 3.3 3.3 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.28{slash}AIN7-PadJ8)")
 			(thermal_bridge_angle 45)
 			(uuid "527ce1ed-41bf-442b-8144-99d5757085dd")
 		)
@@ -22930,6 +26634,7 @@
 			(at 3.3 4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5B-P0.31-PadJ9)")
 			(thermal_bridge_angle 45)
 			(uuid "02363bd4-9d25-46ae-b514-2e2bcdcda35b")
 		)
@@ -22937,6 +26642,7 @@
 			(at 4.4 -4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-N{slash}C-PadK1)")
 			(thermal_bridge_angle 45)
 			(uuid "a924c5cf-9a0c-4ed3-a279-53d508db7276")
 		)
@@ -22984,6 +26690,7 @@
 			(at 4.4 4.4 270)
 			(size 0.6 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(U5A-ANT-PadK9)")
 			(thermal_bridge_angle 45)
 			(uuid "6b1e1404-6cfa-423b-bb41-69de28d0181e")
 		)
@@ -23037,7 +26744,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "61e0ba90-cdf8-412a-ad19-59e17f0be640")
 		(at 232.575 40.075 90)
@@ -23095,6 +26802,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "51b84da8-6a6a-4882-a97d-88f0629f09f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "60e6d9de-08d9-40dc-a83a-c74fb5ae1722")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/c1453c1c-b291-5316-9dad-1777e77b8310")
@@ -23322,7 +27051,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "6302787d-411f-4922-83e5-a542f0677154")
 		(at 51.6 59.125 90)
@@ -23380,6 +27109,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "bcc9799e-4e42-4289-a2e3-d7a138d00802")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a8c370c3-c82a-493c-ad6c-b08ce0c24340")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/4b2a0c54-42f7-5031-93b6-41a1ee30ac84")
@@ -23607,7 +27358,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "6510b74d-9f69-42ae-94e9-0165b6223f19")
 		(at 115 113 90)
@@ -23792,7 +27543,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "652fa54b-b92d-499d-a3ec-1ea14cb0c2d4")
 		(at 23.025 21.025 90)
@@ -23850,6 +27601,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "196df7e4-6e66-4e92-abf5-74710ba7027a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "5eba36a5-1553-41cd-9cad-c89f8f3765ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3176dacc-7ae0-506f-a171-d8b494ba295b")
@@ -24077,7 +27850,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "65a89523-dc9b-489e-984a-9430a7c3b304")
 		(at 184.95 59.125 90)
@@ -24135,6 +27908,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "237e498f-b303-483a-a755-8722a15984f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "afcd9966-461a-4c2e-b424-98019d3eb4d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/67284f92-6f06-5160-a14a-e4781f41b677")
@@ -24362,7 +28157,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "68124087-5a0c-4b2d-915f-7dd194725a36")
 		(at 213.525 40.075 90)
@@ -24420,6 +28215,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "12ebfb50-329e-4d3a-998a-910bf4267554")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fa9267b8-e71d-486b-8892-d098d04e05e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/a1dc7210-f7c8-5039-80c3-f46defec8e52")
@@ -24647,7 +28464,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "70bacaf0-8146-4ecc-bf61-6bb01283bd74")
 		(at 23.025 40.075 90)
@@ -24705,6 +28522,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d1da1c7f-1ec4-425a-9d78-5470ae3b9206")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4347e4a3-a1de-4bfc-9373-7ed71bd4aa6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/5bcc7641-2c1f-52c7-bac3-42579a52de67")
@@ -24932,7 +28771,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "73035519-6618-413e-8c3a-34530ed4d08e")
 		(at 73.0312 116.275 90)
@@ -24990,6 +28829,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ade82a4c-4df3-42de-8600-4cb046f6997d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "786d82ee-a470-4868-a5e1-ea37632e489c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/bdb888a2-e0d3-55a0-b5ab-11f31b2664b9")
@@ -25217,7 +29078,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "73973dfe-e1f0-4855-b830-30f42f82d952")
 		(at 208.7625 78.175 90)
@@ -25275,6 +29136,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d5902bcd-6244-420f-9b9f-b10e2c6b1cb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9c78537a-629e-4cd1-b136-d551072565de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0533f023-2fa9-58bf-a8ed-9257248b43f8")
@@ -25502,7 +29385,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "7a7d15aa-b5b9-4ace-ada3-281c299c0875")
 		(at 93 124 180)
@@ -25687,7 +29570,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "7bf4a240-6daf-4dff-a782-39a3c3c71504")
 		(at 144.4688 116.275 90)
@@ -25745,6 +29628,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3f6103b1-79d5-4d19-858a-b2e088836e94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "52fffa53-f665-4d73-b125-487eb8e4adae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/120614bf-de75-5d44-8985-8e3470ff3b98")
@@ -25972,7 +29877,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "80eb1e1f-eaae-4506-86ce-fb046087b1f8")
 		(at 61.125 40.075 90)
@@ -26030,6 +29935,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "1f2cf8e9-d1b2-463c-b296-1bd26946f48a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "313c3dde-a5d5-4a15-b8d5-76f29dc9f5a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e925592f-3371-5c43-8651-7cb68907ac77")
@@ -26257,7 +30184,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "81bc0c8b-0bf6-424c-9137-f2f92aeb266f")
 		(at 261.149999 59.125 90)
@@ -26315,6 +30242,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b9d9610e-0285-4162-ac63-7889dbc94219")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3468502a-c26a-4918-86eb-a6242db43157")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/1ad9a3a8-45d9-54a4-ad28-d9c9c24a10eb")
@@ -26542,7 +30491,7 @@
 			)
 		)
 	)
-	(footprint "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+	(footprint "PCM_JLCPCB:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
 		(layer "B.Cu")
 		(uuid "8208fe7b-8df0-4d64-b699-e08b242236c7")
 		(at 100 120 180)
@@ -26598,6 +30547,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "AP2112K-3.3TRG1"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ce656914-61e6-4786-a45b-20678965a823")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/dd0e5d54-f232-5267-a84a-6a78c98e99b4/ede702bc-83ba-5e14-90de-4d7876953290")
@@ -26736,6 +30696,7 @@
 			(size 0.49 1.18)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
+			(net "unconnected-(U3-NC-Pad4)")
 			(uuid "7a7491a4-8edb-41d5-b005-42c9e7cb091f")
 		)
 		(pad "5" smd roundrect
@@ -26759,7 +30720,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "8320e30e-7e01-4c3c-9a41-bbd534a11b22")
 		(at 56.3625 78.175 90)
@@ -26817,6 +30778,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "1a508c31-9658-45db-96b0-23dd4b5d7030")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7aff82a8-4cb7-48d3-bba5-2a81f29b502f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/ad1ed14b-9ffa-5b80-99f1-ccb05be04af3")
@@ -27044,7 +31027,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "836d3737-df20-4fec-93ce-7dcea604926b")
 		(at 113.5125 78.175 90)
@@ -27102,6 +31085,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "50dcf614-79de-4e46-9f71-8e71d135f31a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "873ed44c-f2e8-4f45-92cb-93880b21dfcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e9ca41e4-cf5a-5478-9798-6ea26317929b")
@@ -27329,7 +31334,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "84b5bea4-92ce-4074-8e8a-88bfbc5ef0a8")
 		(at 115 109 90)
@@ -27514,7 +31519,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "853d438d-81f3-43f7-b057-e9b12dacc127")
 		(at 246.8625 78.175 90)
@@ -27572,6 +31577,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "cf566dbe-1b33-4d2b-9577-473112ff5f24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ae0e418d-fd3c-4ab4-b95b-d404789c0691")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/90e970d1-3d12-586a-94c5-c6c4e352c8f7")
@@ -27799,7 +31826,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "8697d94e-367f-4114-ad7f-7612f7947251")
 		(at 113 105 180)
@@ -27984,7 +32011,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "881d18cf-3697-4cc5-8800-9d204af5c066")
 		(at 115 118 180)
@@ -28169,7 +32196,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "89132f29-a190-483b-8a2b-9244d52d483e")
 		(at 137.325 21.025 90)
@@ -28227,6 +32254,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3ef34419-08d9-49cc-8606-2406a869ec54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9198b6e6-474a-4489-ab79-c64542af4659")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/56dbedd9-d50c-50a3-8070-57ade01b50da")
@@ -28454,7 +32503,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "8be1b993-b2a5-4068-bdbe-daa4ebb91ab6")
 		(at 115 4 90)
@@ -28639,7 +32688,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "Compute:C_0603"
 		(layer "B.Cu")
 		(uuid "8bf88268-e3f5-4bf6-baf1-f5f08cc990ac")
 		(at 153.5 121 90)
@@ -28697,6 +32746,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f466cf83-1329-4e49-938d-a76de4512923")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R7BB104"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f16770fc-8729-4d63-94d8-a5fad44b8f7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/d2aabdb2-e3eb-57af-88d6-31c9bacf8825")
@@ -28824,7 +32895,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "8f864a08-f8e0-43dc-86b9-85508d51c9ff")
 		(at 270.675 21.025 90)
@@ -28882,6 +32953,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d4ee43d7-0fd8-4366-9cd4-5cb9791addf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "49e0120a-402d-4630-a52f-628e38a24c25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/b8c052a9-dfa8-575f-b371-6465479eac13")
@@ -29109,7 +33202,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "91cb1859-d18f-4c48-9ba0-fa1736b4263b")
 		(at 89.7 59.125 90)
@@ -29167,6 +33260,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e5be7bde-2bcc-4fe7-b7c9-d66869b13135")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c27a324f-a2bd-4c06-a2e7-9d78d06c0ffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6415d4e6-6069-52c2-ae2f-a6db24b83b0e")
@@ -29394,7 +33509,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "94248030-54a5-4af8-96b0-895c1b8cc612")
 		(at 123.0375 97.225 90)
@@ -29452,6 +33567,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "dc013ef7-eb0e-429d-9c63-5a64b5f22d3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "39b2387c-7f7e-48a4-bfe3-bd6ce66d84ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/06b8b465-dd6d-5f04-8b1c-e6ea7d712d2a")
@@ -29679,7 +33816,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "95e189af-6086-424d-a19d-af669c51c582")
 		(at 313.8 72 90)
@@ -29864,7 +34001,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "98380662-9fd8-44c8-b817-a5db27e814fc")
 		(at 127.8 59.125 90)
@@ -29922,6 +34059,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "58122ae5-017f-4478-8323-e2b3ea5baff2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "05e20fc5-0994-428b-82ba-8e089fe84660")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/26b3ec88-17c3-5574-b57b-8fb78b83cb0a")
@@ -30149,7 +34308,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "9d7157b4-f635-46f6-9bda-afc7d161e755")
 		(at 308.775 97.225 90)
@@ -30207,6 +34366,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "97bf0f44-640d-4966-afa1-f8631d8264b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "cbce5471-c1f4-47f0-a017-a45c8b86af61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/59ee7c43-94f7-5766-a705-927d3f3bfa2c")
@@ -30434,7 +34615,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "9f8bacba-2418-4e55-9051-c614a38f1a15")
 		(at 110 122 180)
@@ -30619,7 +34800,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "9fed8848-b80b-4c43-a677-e4d9401efec1")
 		(at 27.7875 59.125 90)
@@ -30677,6 +34858,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2fca4d57-bfbf-4ca7-878b-17fc88ddcdef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fdbe3b5c-a21e-4a06-8cdb-06ee265f7e4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0b6cd930-f197-5dc7-8bad-4bde1f295a2b")
@@ -30904,7 +35107,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "9ff61726-d58d-4359-b76a-4f93fa0db474")
 		(at 80.175 40.075 90)
@@ -30962,6 +35165,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "aa80060e-847c-4fff-9602-e192e51f2402")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "20bc6296-f8da-4808-8827-3bd870897b8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/791b18b8-1ea1-5db2-a235-dc14b8c6586d")
@@ -31218,7 +35443,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/sj1-353xng.pdf"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -31240,6 +35465,39 @@
 					(size 1.27 1.27)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "SJ1-3533NG"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "dc258df8-5b5f-4787-9d2f-b8447dece7f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint status" "Author/verify from manufacturer drawing before layout"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "126f924a-5303-4d1b-ac56-925bd65aac13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Through-hole / procurement pending"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7a41735d-dad3-4982-a839-e8f78d2ee10e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/dd0e5d54-f232-5267-a84a-6a78c98e99b4/2851ff3f-d449-5e71-84fe-1fdbf31bdd0a")
@@ -31287,7 +35545,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "abc74a68-0e37-45c8-b1b9-a673126a3a8b")
 		(at 99.225 40.075 90)
@@ -31345,6 +35603,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "57a3069b-3b54-4e1f-b40c-01e387211941")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2c244897-a5b4-4907-ad38-ace5d496b4c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/52ee4606-2c44-59d4-b8ca-2c76b4b6bcf4")
@@ -31572,7 +35852,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "ad1d3402-9337-46dd-b107-931b57eb32a7")
 		(at 105 113 90)
@@ -31757,7 +36037,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "adb0547d-38e7-418d-83b6-8e8b09a26afd")
 		(at 165.9 59.125 90)
@@ -31815,6 +36095,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "698db278-efd6-4124-9288-f7d594ff45d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9b70ca86-f4c8-4b41-bf07-f13adadfceaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/a079740d-b920-5570-b3fb-aa88ae269090")
@@ -32042,7 +36344,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "b05641ae-87c0-4a34-8157-8bb295cee247")
 		(at 80.175 21.025 90)
@@ -32100,6 +36402,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "779bbc74-663d-462d-9fa6-a4202d2d55e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "319f1481-6bf7-4882-8075-69146a29a875")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/896b2b98-c6bd-5be0-9b56-a8b8cf62094e")
@@ -32327,7 +36651,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "b20e4cbf-dc92-4354-89cf-ae53d791d0d2")
 		(at 84.9375 97.225 90)
@@ -32385,6 +36709,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "1dee5c54-d57b-46ae-955d-1dc5146c152e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "71d9d33b-51c5-42d1-bcef-df164c9ec127")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e48b6f1b-4762-57da-92ea-9c5ee05e4192")
@@ -32612,7 +36958,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "b5a56897-87a3-4ae1-9b89-a0d3d5746f04")
 		(at 136 122 180)
@@ -32717,7 +37063,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "b71b6951-ff0f-46d2-9b94-2a53cb9282fc")
 		(at 146.85 59.125 90)
@@ -32775,6 +37121,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "43374b8b-c422-4b3f-83ad-236aff1d5e2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "46fb2507-0149-45f0-80d2-a93ac0ad6f2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/a61f8088-db6f-59bf-941c-2b411a3404ec")
@@ -33002,7 +37370,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "bae3fdeb-b450-4465-bcb5-aa26d796f3e9")
 		(at 308.775 116.275 90)
@@ -33060,6 +37428,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0eb15067-b078-4a17-ae7c-b7eb0474781e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "53482bde-65ff-4d0a-9c3c-f5d0d9719852")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/41328867-8cde-5c94-9a9d-460f96382af2")
@@ -33287,7 +37677,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "bd16cfa4-1802-4a92-8468-294fea71dd32")
 		(at 132.5625 78.175 90)
@@ -33345,6 +37735,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "386d8439-d129-41d4-a645-fd88e7cc6500")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ac50142a-4766-48dd-9452-bc81083b150f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f72788e9-cfbe-52f5-ac03-bfd2b75ca8a0")
@@ -33572,7 +37984,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "Compute:C_0603"
 		(layer "B.Cu")
 		(uuid "bd1adf59-da32-41c6-b13a-05b693fbfc8a")
 		(at 165.5 106.3 90)
@@ -33630,6 +38042,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1653"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "133903bc-4dd8-4632-9738-a90047c4868e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603CG220J500NT"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "1cbbbbbe-558d-481d-b80d-e6b7bdc2739f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/3ea12da5-1b63-5688-a8ab-a9487bedd7f2")
@@ -33757,7 +38191,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "be2b6e8d-6ab4-40ce-a96b-c64754d38115")
 		(at 94.4625 78.175 90)
@@ -33815,6 +38249,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b5d14ba6-d48d-412b-84de-626689f31825")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "bc90d0a7-1b91-4edc-874f-2397313210ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/050dfac3-8d14-5145-8268-cfde6d33843c")
@@ -34042,7 +38498,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "Compute:C_0603"
 		(layer "B.Cu")
 		(uuid "c28081d4-c7e8-4758-a160-ab9485a7726c")
 		(at 156.5 106.3 90)
@@ -34100,6 +38556,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C1653"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7998f367-549b-4ee1-86cf-4b6e2934e273")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603CG220J500NT"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "09356032-8150-4e89-b4e9-fe09870ca224")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/ca90c6ab-2e33-5cb8-bdb4-396bde3d7033")
@@ -34227,7 +38705,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "c312dc3f-dbac-4099-a7e5-1c8593b163e7")
 		(at 280.2 40.075 90)
@@ -34285,6 +38763,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fac519a7-efe1-454f-b62d-5cb06e33c69e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "997e7402-2998-466a-8572-dc79ca07b99b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0886167d-36f3-5851-879c-8bc3a6a21465")
@@ -34512,7 +39012,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "c3e12ddc-2ba0-46a8-a5a4-3a473c5b0648")
 		(at 108.75 59.125 90)
@@ -34570,6 +39070,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fdd584c3-74f2-4490-b800-e75ce6fcd707")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3609eca2-e2fe-4654-a978-c40647fb8600")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6ec9c6f5-aeb4-5214-bc55-67e70a5ffa71")
@@ -34797,7 +39319,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "Compute:C_0603"
 		(layer "B.Cu")
 		(uuid "c4725a96-c544-40d8-88f4-f3d16fc730fd")
 		(at 153.5 117 90)
@@ -34855,6 +39377,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d5f42528-977c-4543-a303-d3445c4eb8da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R7BB104"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ce09f26c-e5f0-449c-86d7-2ee5a419c313")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/bceff3b5-8c94-53ba-9994-900990ec656c/1840125e-4cbe-5fdb-a516-cdb4a86fb189")
@@ -34982,7 +39526,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "cbb67111-05f6-48e1-9182-aa0c3d88c48b")
 		(at 133 122 180)
@@ -35087,7 +39631,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "cd84804e-e4a0-4401-b831-ded2ee5d86d7")
 		(at 139 122 180)
@@ -35192,7 +39736,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "cdd21759-2501-4f7a-9a56-2986dad56718")
 		(at 73 3 180)
@@ -35377,7 +39921,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "d7e52d89-108c-4eb4-933a-a1c6f30c276d")
 		(at 118.275 40.075 90)
@@ -35435,6 +39979,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9ceee52d-c5ea-4a38-8c97-573f445fbe0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4992cefd-1177-4a9a-b70d-9b46b8cd2edc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f9f8fec0-b0b0-5176-913d-27107f85c0f9")
@@ -35662,7 +40228,7 @@
 			)
 		)
 	)
-	(footprint "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+	(footprint "PCM_JLCPCB:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 		(layer "B.Cu")
 		(uuid "d8a1bad7-9c62-440b-955a-1497a62a2279")
 		(at 94 4 180)
@@ -35694,7 +40260,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -35718,6 +40284,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7c80fb48-cfb1-489d-ab5b-05c6756be4f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/9c2a190c-3aba-50b1-a775-53353ea69bab")
@@ -35878,7 +40455,7 @@
 			)
 		)
 	)
-	(footprint "C_0603"
+	(footprint "PCM_JLCPCB:C_0603"
 		(layer "B.Cu")
 		(uuid "daa20937-8f95-4a7b-8777-9750e0893f17")
 		(at 96 120 90)
@@ -36063,7 +40640,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "db531804-8e03-4448-9593-a749723fe175")
 		(at 308.775 40.075 90)
@@ -36121,6 +40698,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "98c9a3e5-1ef3-45c5-98aa-3bc52ce8b522")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "749072c8-a3b4-4486-b30f-55c975de9e3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3f36f07b-aa5e-5b1e-9ffa-3fd6ed7b7435")
@@ -36348,7 +40947,7 @@
 			)
 		)
 	)
-	(footprint "TSSOP-20_4.4x6.5mm_P0.65mm"
+	(footprint "PCM_JLCPCB:TSSOP-20_4.4x6.5mm_P0.65mm"
 		(layer "B.Cu")
 		(uuid "dd520fe9-4040-4abc-b61c-733597b96600")
 		(at 110 111 180)
@@ -36380,7 +40979,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/pcm5102a.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36406,6 +41005,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "PCM5102APWR"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ff30276a-e649-40b0-92ab-95d6b52a5399")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/dd0e5d54-f232-5267-a84a-6a78c98e99b4/d500a461-ac3e-558a-9398-ef0420b78ead")
@@ -36738,7 +41348,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "dd697ea2-807c-4d55-ab8d-f3383b040719")
 		(at 25.4062 116.275 90)
@@ -36796,6 +41406,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "73663200-9ae8-4b48-bb7f-1db0608ac380")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "ed7bca93-7625-408a-ae0b-5e28dba94923")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/d6950125-6c36-553f-b29f-2e26a8d1545a")
@@ -37023,7 +41655,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e0720dd3-f89d-485e-82b7-7137f50f32cc")
 		(at 61.125 21.025 90)
@@ -37081,6 +41713,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f19f5bba-a72c-4da4-a734-cb6ebdb022d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "81da458a-99c9-4f19-ad5e-cc4c5fac196a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/eb0be265-8ad9-514e-a66e-db88662d20b2")
@@ -37308,7 +41962,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e159ee3e-d219-48a3-b085-02a123a9bb9c")
 		(at 194.475 21.025 90)
@@ -37366,6 +42020,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b0aa926f-e9ff-4720-9960-1c96b2d45573")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "778d7308-c02d-4804-8a5c-b74809e9b309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/0a095dad-ae31-50a5-8ce2-6c90e1c6f21f")
@@ -37593,7 +42269,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "e2588c66-dad7-4f3f-9337-00c081359b3c")
 		(at 120 109 90)
@@ -37778,7 +42454,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e30bbc45-2f45-4392-9f21-dd423b76a2bd")
 		(at 213.525 116.275 90)
@@ -37836,6 +42512,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "82a129da-cf50-4e4f-a8c4-44102c26061d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9eaca5c9-6b2a-412e-87bd-067fd17c7c4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3f253d92-682a-5cc7-bb8f-5710d3991d63")
@@ -38063,7 +42761,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "e73fb94f-f461-4ce8-b56c-369403ffe22e")
 		(at 116 122 180)
@@ -38248,7 +42946,7 @@
 			)
 		)
 	)
-	(footprint "TYPE-C-SMD_HX-TYPE-C-16PIN"
+	(footprint "PCM_JLCPCB:TYPE-C-SMD_HX-TYPE-C-16PIN"
 		(layer "B.Cu")
 		(uuid "e751043e-2294-4d08-8956-f248873d19ce")
 		(at 82.2 4)
@@ -38304,6 +43002,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "HX-TYPE-C-16PIN"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6ff6343c-d132-4342-b866-4054019a9f47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Status" "Verify exact connector drawing before PCB release"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fd5a69b4-3561-449e-808a-6844dc338133")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/709686c2-8747-5de9-a998-56d5574aed34")
@@ -38410,6 +43130,7 @@
 			(at 1.25 2.5)
 			(size 0.3 1.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(J3-SBU1-PadA8)")
 			(uuid "f428cfe8-4f31-428b-a188-2744738b823a")
 		)
 		(pad "A9B4" smd rect
@@ -38451,6 +43172,7 @@
 			(at -1.75 2.5)
 			(size 0.3 1.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(net "unconnected-(J3-SBU2-PadB8)")
 			(uuid "2585c60d-fda5-4851-b6c4-c335e7ee1bc7")
 		)
 		(pad "B9A4" smd rect
@@ -38565,7 +43287,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e8e801b8-e61e-4845-8f0b-1e0559dc7531")
 		(at 263.5312 97.225 90)
@@ -38623,6 +43345,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "74dfa25b-50ea-4dca-8db2-9bd1c2414024")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "01f03d3a-6f23-4f56-abbb-7c142bee15a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/b68312a0-8f9e-543d-99ee-effe490ebf1c")
@@ -38850,7 +43594,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "e94b60c8-a73d-42b5-aaf8-a55374c753cf")
 		(at 313.8 58 90)
@@ -39035,7 +43779,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e9d542eb-b890-4264-be93-0625ec64ffc0")
 		(at 156.375 21.025 90)
@@ -39093,6 +43837,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6eac5e79-f43f-4af6-b1d1-67ad05a2d101")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2707a0b3-e1d9-434c-a656-59c200d3bf30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/80dcb7c2-57e6-5544-aa33-dce1ddf48d6b")
@@ -39320,7 +44086,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "ec78b9d7-b773-4c0f-a96e-4adb00726c14")
 		(at 75.4125 78.175 90)
@@ -39378,6 +44144,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "88f44bab-078a-4b1b-bfa0-d59a26f5ba7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0b234a9a-981d-4f6f-9671-55bdd50f4e4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/f753eda7-9599-5edc-acb8-2a6733d7cfae")
@@ -39605,7 +44393,7 @@
 			)
 		)
 	)
-	(footprint "R_0603"
+	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "ee0ecb68-4b07-4a7c-9496-d007c203be33")
 		(at 120 113 90)
@@ -39790,7 +44578,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "ef1f3684-1b0c-459b-92c2-3a03f6adfe23")
 		(at 251.625 116.275 90)
@@ -39848,6 +44636,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "36763046-ee5a-497d-97ef-a6f6db8c54c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f8545231-5c24-4d86-903b-3ad44d766094")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/6c82ebce-657c-5c74-ae7e-39c55f4d1bc3")
@@ -40075,7 +44885,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "efbf91d0-4cb0-4876-a7b8-13158adc8b71")
 		(at 308.775 21.025 90)
@@ -40133,6 +44943,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "15cb4eaf-65ff-4446-b3b3-f3ece191f272")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "09d2dc40-10c6-431b-9151-9972523d3b6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/bf5aaecc-48b4-59f6-8986-a47c49633ba3")
@@ -40360,7 +45192,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "f68ef253-3e72-4350-bce2-14b7b7e72799")
 		(at 34.9313 97.225 90)
@@ -40418,6 +45250,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2be0d582-6fe5-4a28-b598-263766fb32b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "1d252ed5-7a5e-400e-ac30-038c7ad938ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/a1377312-db86-5ad1-8880-7371d485ec45")
@@ -40645,7 +45499,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "f76452f1-3552-4ccf-9acb-f626e4d94639")
 		(at 199.2375 97.225 90)
@@ -40703,6 +45557,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f3682c44-d5c3-4535-b715-bdac6cbe533c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f98605f7-4c59-4eb2-b7f5-d807ff2bf32c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/72fdf799-49a4-56fe-8146-47f883045f90")
@@ -40930,7 +45806,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "f7fe5c85-7acd-4b1e-a213-11d2f1e69e5d")
 		(at 232.575 116.275 90)
@@ -40988,6 +45864,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a3f34cc9-61bc-4d5f-92fc-69d6db7ff450")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fbbca95f-66af-4476-a39a-9e622acbc0c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/fb5af050-84a8-55c3-9cb5-84571ca3a153")
@@ -41215,7 +46113,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "f88358ed-b1cb-4ff0-b00b-7b4549c65a0b")
 		(at 218.2875 97.225 90)
@@ -41273,6 +46171,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "82625b83-267e-4d04-b35c-35af2763599a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2db2c370-a951-4a36-bef2-ce8265500967")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/3a1eb9ff-9247-5802-8cf5-c77d75aebf46")
@@ -41500,7 +46420,7 @@
 			)
 		)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "faf590f0-b217-40d2-8933-c98c0e437dde")
 		(at 99.225 21.025 90)
@@ -41558,6 +46478,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "4b8058e7-3884-406d-bc01-d6e453311ae1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7fa2127d-342c-4d49-b718-23fdb4709c23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/e9a29ee1-e776-5718-bf83-525d35396b49")
@@ -41785,7 +46727,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint_1.5mm"
+	(footprint "Compute:TestPoint_1.5mm"
 		(layer "B.Cu")
 		(uuid "fafe9e86-188a-4a09-84a3-3545dc418d64")
 		(at 130 122 180)
@@ -41890,7 +46832,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_SOD-123"
+	(footprint "PCM_JLCPCB:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "fdf3a262-25cd-4f38-816d-c57295915204")
 		(at 204 59.125 90)
@@ -41948,6 +46890,28 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "aa06c89b-0295-4c5f-b859-339c67b07722")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "c1d27348-2379-405a-9492-d2cefee18012")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3f2c8007-e05e-5f3d-8080-eb6a4a4ee52c/565055f6-56c2-5a2e-8505-a2abf544e554")

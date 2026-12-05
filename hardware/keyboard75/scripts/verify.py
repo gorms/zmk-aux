@@ -69,6 +69,7 @@ paths = {c.attrib['ref']: {c.find('sheetpath').attrib['tstamps'] + stamp
                           for stamp in c.findtext('tstamps').split()} for c in components}
 for ref, fp in footprints.items():
     assert fp.GetPath().AsString() in paths[ref], (ref, 'schematic UUID path')
+    assert fp.GetFPIDAsString() == (physical[ref]['footprint'] or ''), (ref, 'footprint library ID')
     pads = list(fp.Pads())
     if not pads:
         missing.append(ref)
@@ -77,7 +78,9 @@ for ref, fp in footprints.items():
         number = pad.GetNumber()
         if not number:
             continue
-        expected = physical[ref]['nets'].get(number) or ''
+        expected = actual.get((ref, number), '')
+        if expected.startswith('unconnected-'):
+            expected = expected.replace('/', '{slash}')
         assert pad.GetNetname() == expected, (ref, number, 'PCB net', pad.GetNetname(), expected)
         pad_checks += 1
 assert set(missing) == {f'SW{i}' for i in range(1, 85)} | {'J4'}

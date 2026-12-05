@@ -34,6 +34,47 @@ def box(parent,x1,y1,x2,y2,layer=p.Dwgs_User):
     for a,b in [((x1,y1),(x2,y1)),((x2,y1),(x2,y2)),((x2,y2),(x1,y2)),((x1,y2),(x1,y1))]:line(parent,a,b,layer)
 
 
+def sync_schematic(board, xml):
+    """Apply the exported identities, fields and pad nets to placed footprints."""
+    footprints = {fp.GetReference(): fp for fp in board.GetFootprints()}
+    for comp in xml.findall('./components/comp'):
+        fp = footprints[comp.attrib['ref']]
+        library_id = comp.findtext('footprint')
+        if library_id:
+            fp.SetFPIDAsString(library_id)
+        for entry in comp.findall('./fields/field'):
+            name = entry.attrib['name']
+            if name == 'Footprint':
+                continue
+            field = fp.GetField(name) if fp.HasField(name) else None
+            if field is None:
+                if not entry.text:
+                    continue
+                field = p.PCB_FIELD(fp, p.FIELD_T_USER, name)
+                field.SetPosition(fp.GetPosition())
+                field.SetLayer(fp.Reference().GetLayer())
+                field.SetVisible(False)
+                field.SetText(entry.text)
+                fp.Add(field)
+            else:
+                field.SetText(entry.text or '')
+
+    for net in xml.findall('./nets/net'):
+        name = net.attrib['name']
+        if name.startswith('unconnected-'):
+            name = name.replace('/', '{slash}')
+        info = board.FindNet(name)
+        if info is None:
+            info = p.NETINFO_ITEM(board, name)
+            board.Add(info)
+        for node in net.findall('node'):
+            fp = footprints.get(node.attrib['ref'])
+            if fp is not None:
+                for pad in fp.Pads():
+                    if pad.GetNumber() == node.attrib['pin']:
+                        pad.SetNet(info)
+
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--out',type=Path,required=True);ap.add_argument('--netlist',type=Path,required=True);args=ap.parse_args()
     out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
@@ -52,9 +93,6 @@ def main():
         assert len(candidates) == 1, (c.attrib['ref'], candidates)
         paths[c.attrib['ref']]=c.find('sheetpath').attrib['tstamps']+candidates.pop()
     board=p.BOARD();board.SetCopperLayerCount(4);board.GetDesignSettings().SetBoardThickness(MM(1.6))
-    nets={}
-    for name in sorted({n for c in d['components'].values() for n in c['nets'].values() if n}):
-        net=p.NETINFO_ITEM(board,name);board.Add(net);nets[name]=net
     # Compact rectangle: a 6 mm border around the 304.8 x 114.3 mm key field.
     width,height=316.8,126.3
     boundary=[(0,0),(width,0),(width,height),(0,height)]
@@ -109,9 +147,6 @@ def main():
         x,y,angle,back=positions[ref]
         f.SetPosition(V(x,y));f.SetOrientationDegrees(angle)
         if back:f.Flip(f.GetPosition(),p.FLIP_DIRECTION_LEFT_RIGHT)
-        for pad in f.Pads():
-            net=c['nets'].get(pad.GetNumber())
-            if net:pad.SetNet(nets[net])
         f.Value().SetVisible(False)
         f.Reference().SetVisible(False)  # Labels live on drawing layer until final placement.
         f.SetLocked(ref in key_by_ref or ref=='U5')
@@ -121,6 +156,8 @@ def main():
         f=p.FOOTPRINT(board);f.SetReference('H'+str(i));f.SetAttributes(p.FP_EXCLUDE_FROM_BOM|p.FP_EXCLUDE_FROM_POS_FILES)
         pad=p.PAD(f);pad.SetNumber('');pad.SetAttribute(p.PAD_ATTRIB_NPTH);pad.SetShape(p.PAD_SHAPE_CIRCLE);pad.SetSize(V(diam,diam));pad.SetDrillSize(V(diam,diam));pad.SetLayerSet(through_layers());f.Add(pad)
         board.Add(f);f.SetPosition(V(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False)
+        f.SetBoardOnly(True)
+    sync_schematic(board, xml)
     # Bottom-side module: -90 degree rotation, then left/right flip.
     poly=[(4.7,-4.1),(7.1,-4.1),(7.1,-3),(8.05,-3),(8.05,3),(7.1,3),(7.1,4.1),(4.7,4.1)]
     zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - all four copper layers')
@@ -133,7 +170,7 @@ def main():
     text(board,'AUX / LEFT EDGE',22,102,.8)
     # Both component sides have an adjacent ground reference. Fill after routing.
     for layer in [p.In1_Cu,p.In2_Cu]:
-        fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(nets['GND']);fill.SetZoneName('GND reference plane')
+        fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(board.FindNet('GND'));fill.SetZoneName('GND reference plane')
         outline=fill.Outline();outline.NewOutline()
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)

@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-09-06T11:18:51",
+    "date": "2026-12-05T14:48:38",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -28,8 +28,2574 @@
         "error",
         "warning"
     ],
-    "kicad_version": "10.0.6",
-    "schematic_parity": [],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "No pad found for pin 1 (COL0) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 15.525,
+                        "y": 15.525
+                    },
+                    "uuid": "ca9ee581-ed32-4ee7-8015-42a60cc322e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K1) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 15.525,
+                        "y": 15.525
+                    },
+                    "uuid": "ca9ee581-ed32-4ee7-8015-42a60cc322e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL1) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 34.575,
+                        "y": 15.525
+                    },
+                    "uuid": "97ac0c64-2378-428f-9b49-7ca58c2ad81d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 34.575,
+                        "y": 15.525
+                    },
+                    "uuid": "97ac0c64-2378-428f-9b49-7ca58c2ad81d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 53.625,
+                        "y": 15.525
+                    },
+                    "uuid": "7a9537aa-4ec7-465e-b04e-f92587e4a449"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 53.625,
+                        "y": 15.525
+                    },
+                    "uuid": "7a9537aa-4ec7-465e-b04e-f92587e4a449"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW4",
+                    "pos": {
+                        "x": 72.675,
+                        "y": 15.525
+                    },
+                    "uuid": "4cbb2fca-ed94-43b8-bdb5-258b3654723c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW4",
+                    "pos": {
+                        "x": 72.675,
+                        "y": 15.525
+                    },
+                    "uuid": "4cbb2fca-ed94-43b8-bdb5-258b3654723c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW5",
+                    "pos": {
+                        "x": 91.725,
+                        "y": 15.525
+                    },
+                    "uuid": "c08f180c-fa41-406e-9845-6b94147a5706"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW5",
+                    "pos": {
+                        "x": 91.725,
+                        "y": 15.525
+                    },
+                    "uuid": "c08f180c-fa41-406e-9845-6b94147a5706"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW6",
+                    "pos": {
+                        "x": 110.775,
+                        "y": 15.525
+                    },
+                    "uuid": "7abc9c2c-1f29-495a-9962-45a0e20dd161"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW6",
+                    "pos": {
+                        "x": 110.775,
+                        "y": 15.525
+                    },
+                    "uuid": "7abc9c2c-1f29-495a-9962-45a0e20dd161"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW7",
+                    "pos": {
+                        "x": 129.824999,
+                        "y": 15.525
+                    },
+                    "uuid": "a2d073a6-d922-4b33-8da9-26a7e4883441"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW7",
+                    "pos": {
+                        "x": 129.824999,
+                        "y": 15.525
+                    },
+                    "uuid": "a2d073a6-d922-4b33-8da9-26a7e4883441"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW8",
+                    "pos": {
+                        "x": 148.875,
+                        "y": 15.525
+                    },
+                    "uuid": "885759dd-f06e-475a-aad0-5ba502084d69"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW8",
+                    "pos": {
+                        "x": 148.875,
+                        "y": 15.525
+                    },
+                    "uuid": "885759dd-f06e-475a-aad0-5ba502084d69"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW9",
+                    "pos": {
+                        "x": 167.925,
+                        "y": 15.525
+                    },
+                    "uuid": "447bf715-5b2f-4cb9-99c4-557975e5ea60"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW9",
+                    "pos": {
+                        "x": 167.925,
+                        "y": 15.525
+                    },
+                    "uuid": "447bf715-5b2f-4cb9-99c4-557975e5ea60"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW10",
+                    "pos": {
+                        "x": 186.975,
+                        "y": 15.525
+                    },
+                    "uuid": "5b9d24a1-9d58-47dd-9a67-405d4b9d4bfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW10",
+                    "pos": {
+                        "x": 186.975,
+                        "y": 15.525
+                    },
+                    "uuid": "5b9d24a1-9d58-47dd-9a67-405d4b9d4bfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW11",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 15.525
+                    },
+                    "uuid": "c9eeb08b-24de-4f86-ac12-9f04b05597aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW11",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 15.525
+                    },
+                    "uuid": "c9eeb08b-24de-4f86-ac12-9f04b05597aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW12",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 15.525
+                    },
+                    "uuid": "5bc3e4b9-c9c8-422d-8df2-c315ad6dc7a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW12",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 15.525
+                    },
+                    "uuid": "5bc3e4b9-c9c8-422d-8df2-c315ad6dc7a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW13",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 15.525
+                    },
+                    "uuid": "50ee3a5a-b180-4062-8332-fbd836989da1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW13",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 15.525
+                    },
+                    "uuid": "50ee3a5a-b180-4062-8332-fbd836989da1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW14",
+                    "pos": {
+                        "x": 263.175,
+                        "y": 15.525
+                    },
+                    "uuid": "52e61b02-a3dc-4e15-88ec-0bafed658673"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW14",
+                    "pos": {
+                        "x": 263.175,
+                        "y": 15.525
+                    },
+                    "uuid": "52e61b02-a3dc-4e15-88ec-0bafed658673"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW15",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 15.525
+                    },
+                    "uuid": "d894830c-c920-4379-b690-6baaddd167e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW15",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 15.525
+                    },
+                    "uuid": "d894830c-c920-4379-b690-6baaddd167e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW16",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 15.525
+                    },
+                    "uuid": "3e77d3da-72c3-44a8-ae22-3bc90aebe31e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K16) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW16",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 15.525
+                    },
+                    "uuid": "3e77d3da-72c3-44a8-ae22-3bc90aebe31e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL0) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW17",
+                    "pos": {
+                        "x": 15.525,
+                        "y": 34.575
+                    },
+                    "uuid": "e44cb7ec-04c8-46e4-a7e3-d1ed02d83a49"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K17) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW17",
+                    "pos": {
+                        "x": 15.525,
+                        "y": 34.575
+                    },
+                    "uuid": "e44cb7ec-04c8-46e4-a7e3-d1ed02d83a49"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL1) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW18",
+                    "pos": {
+                        "x": 34.575,
+                        "y": 34.575
+                    },
+                    "uuid": "be813b00-1c03-47cc-aa65-2c0b793a26c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K18) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW18",
+                    "pos": {
+                        "x": 34.575,
+                        "y": 34.575
+                    },
+                    "uuid": "be813b00-1c03-47cc-aa65-2c0b793a26c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW19",
+                    "pos": {
+                        "x": 53.625,
+                        "y": 34.575
+                    },
+                    "uuid": "2a3cabfb-a9e1-453e-8f37-b75fe6ad97f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K19) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW19",
+                    "pos": {
+                        "x": 53.625,
+                        "y": 34.575
+                    },
+                    "uuid": "2a3cabfb-a9e1-453e-8f37-b75fe6ad97f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW20",
+                    "pos": {
+                        "x": 72.675,
+                        "y": 34.575
+                    },
+                    "uuid": "a7e4a519-aa57-4991-b46f-cb7ef2ce68ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K20) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW20",
+                    "pos": {
+                        "x": 72.675,
+                        "y": 34.575
+                    },
+                    "uuid": "a7e4a519-aa57-4991-b46f-cb7ef2ce68ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW21",
+                    "pos": {
+                        "x": 91.725,
+                        "y": 34.575
+                    },
+                    "uuid": "14638500-c637-4505-ad1b-fa3a7292f96d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K21) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW21",
+                    "pos": {
+                        "x": 91.725,
+                        "y": 34.575
+                    },
+                    "uuid": "14638500-c637-4505-ad1b-fa3a7292f96d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW22",
+                    "pos": {
+                        "x": 110.775,
+                        "y": 34.575
+                    },
+                    "uuid": "37cf8190-8663-46fb-b876-d98fc58ebd06"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K22) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW22",
+                    "pos": {
+                        "x": 110.775,
+                        "y": 34.575
+                    },
+                    "uuid": "37cf8190-8663-46fb-b876-d98fc58ebd06"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW23",
+                    "pos": {
+                        "x": 129.824999,
+                        "y": 34.575
+                    },
+                    "uuid": "6d52e534-b54d-43d3-9a1f-9a8989eb7c1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K23) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW23",
+                    "pos": {
+                        "x": 129.824999,
+                        "y": 34.575
+                    },
+                    "uuid": "6d52e534-b54d-43d3-9a1f-9a8989eb7c1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW24",
+                    "pos": {
+                        "x": 148.875,
+                        "y": 34.575
+                    },
+                    "uuid": "4bea342b-3a2a-4e36-ab03-6c3224f372fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K24) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW24",
+                    "pos": {
+                        "x": 148.875,
+                        "y": 34.575
+                    },
+                    "uuid": "4bea342b-3a2a-4e36-ab03-6c3224f372fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 167.925,
+                        "y": 34.575
+                    },
+                    "uuid": "f4215a37-aeb2-453c-bbab-12b2db5307fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K25) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 167.925,
+                        "y": 34.575
+                    },
+                    "uuid": "f4215a37-aeb2-453c-bbab-12b2db5307fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW26",
+                    "pos": {
+                        "x": 186.975,
+                        "y": 34.575
+                    },
+                    "uuid": "89941b02-11ae-40fa-bbe7-502d8b0db51a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K26) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW26",
+                    "pos": {
+                        "x": 186.975,
+                        "y": 34.575
+                    },
+                    "uuid": "89941b02-11ae-40fa-bbe7-502d8b0db51a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW27",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 34.575
+                    },
+                    "uuid": "039a5983-c557-4b69-a3fc-310cf7a51940"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K27) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW27",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 34.575
+                    },
+                    "uuid": "039a5983-c557-4b69-a3fc-310cf7a51940"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW28",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 34.575
+                    },
+                    "uuid": "c6e82ec4-8b44-4699-ba57-9bd4afdcef65"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K28) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW28",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 34.575
+                    },
+                    "uuid": "c6e82ec4-8b44-4699-ba57-9bd4afdcef65"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW29",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 34.575
+                    },
+                    "uuid": "5249e550-457f-4fea-bc4d-8444e61c985d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K29) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW29",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 34.575
+                    },
+                    "uuid": "5249e550-457f-4fea-bc4d-8444e61c985d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW30",
+                    "pos": {
+                        "x": 272.7,
+                        "y": 34.575
+                    },
+                    "uuid": "f825347b-27ad-4cf2-9092-0e7b7a75c010"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K30) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW30",
+                    "pos": {
+                        "x": 272.7,
+                        "y": 34.575
+                    },
+                    "uuid": "f825347b-27ad-4cf2-9092-0e7b7a75c010"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW31",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 34.575
+                    },
+                    "uuid": "70c36c0b-cbc9-464b-abae-f6442e2592a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K31) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW31",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 34.575
+                    },
+                    "uuid": "70c36c0b-cbc9-464b-abae-f6442e2592a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL0) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW32",
+                    "pos": {
+                        "x": 20.2875,
+                        "y": 53.625
+                    },
+                    "uuid": "9f88fa06-177e-44be-913a-e78ba1b7d2a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K32) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW32",
+                    "pos": {
+                        "x": 20.2875,
+                        "y": 53.625
+                    },
+                    "uuid": "9f88fa06-177e-44be-913a-e78ba1b7d2a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW33",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 53.625
+                    },
+                    "uuid": "a197ca3b-0d56-45c9-97a8-b649aba67778"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K33) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW33",
+                    "pos": {
+                        "x": 44.1,
+                        "y": 53.625
+                    },
+                    "uuid": "a197ca3b-0d56-45c9-97a8-b649aba67778"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW34",
+                    "pos": {
+                        "x": 63.15,
+                        "y": 53.625
+                    },
+                    "uuid": "5747c1cc-dbdf-4ec3-8068-0515ea6119c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K34) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW34",
+                    "pos": {
+                        "x": 63.15,
+                        "y": 53.625
+                    },
+                    "uuid": "5747c1cc-dbdf-4ec3-8068-0515ea6119c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW35",
+                    "pos": {
+                        "x": 82.2,
+                        "y": 53.625
+                    },
+                    "uuid": "7763f39f-261b-4823-be2a-add255cd88ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K35) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW35",
+                    "pos": {
+                        "x": 82.2,
+                        "y": 53.625
+                    },
+                    "uuid": "7763f39f-261b-4823-be2a-add255cd88ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW36",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 53.625
+                    },
+                    "uuid": "1ab7b56f-e569-4808-8970-a85c1c870486"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K36) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW36",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 53.625
+                    },
+                    "uuid": "1ab7b56f-e569-4808-8970-a85c1c870486"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW37",
+                    "pos": {
+                        "x": 120.3,
+                        "y": 53.625
+                    },
+                    "uuid": "cf2955dc-1335-42ec-9367-947e5c0802cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K37) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW37",
+                    "pos": {
+                        "x": 120.3,
+                        "y": 53.625
+                    },
+                    "uuid": "cf2955dc-1335-42ec-9367-947e5c0802cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW38",
+                    "pos": {
+                        "x": 139.35,
+                        "y": 53.625
+                    },
+                    "uuid": "e0637a49-c2dd-47f6-96af-dc5f724a5604"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K38) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW38",
+                    "pos": {
+                        "x": 139.35,
+                        "y": 53.625
+                    },
+                    "uuid": "e0637a49-c2dd-47f6-96af-dc5f724a5604"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW39",
+                    "pos": {
+                        "x": 158.4,
+                        "y": 53.625
+                    },
+                    "uuid": "530e9927-d47d-4c73-80e5-448ea3e9ad94"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K39) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW39",
+                    "pos": {
+                        "x": 158.4,
+                        "y": 53.625
+                    },
+                    "uuid": "530e9927-d47d-4c73-80e5-448ea3e9ad94"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW40",
+                    "pos": {
+                        "x": 177.45,
+                        "y": 53.625
+                    },
+                    "uuid": "f02e238e-d3f7-4744-8eae-d6056ab2d39b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K40) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW40",
+                    "pos": {
+                        "x": 177.45,
+                        "y": 53.625
+                    },
+                    "uuid": "f02e238e-d3f7-4744-8eae-d6056ab2d39b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW41",
+                    "pos": {
+                        "x": 196.5,
+                        "y": 53.625
+                    },
+                    "uuid": "b5aa01c3-4dc0-419c-9dc7-7b78e0134e55"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K41) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW41",
+                    "pos": {
+                        "x": 196.5,
+                        "y": 53.625
+                    },
+                    "uuid": "b5aa01c3-4dc0-419c-9dc7-7b78e0134e55"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW42",
+                    "pos": {
+                        "x": 215.55,
+                        "y": 53.625
+                    },
+                    "uuid": "3f2c3694-97e7-4185-b8fd-c83d8cb60db3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K42) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW42",
+                    "pos": {
+                        "x": 215.55,
+                        "y": 53.625
+                    },
+                    "uuid": "3f2c3694-97e7-4185-b8fd-c83d8cb60db3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW43",
+                    "pos": {
+                        "x": 234.6,
+                        "y": 53.625
+                    },
+                    "uuid": "a1d50c2a-f116-4e27-bf47-208378f0bc03"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K43) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW43",
+                    "pos": {
+                        "x": 234.6,
+                        "y": 53.625
+                    },
+                    "uuid": "a1d50c2a-f116-4e27-bf47-208378f0bc03"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW44",
+                    "pos": {
+                        "x": 253.65,
+                        "y": 53.625
+                    },
+                    "uuid": "db004e86-dc6e-42f6-8ec8-9103d4d4bbdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K44) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW44",
+                    "pos": {
+                        "x": 253.65,
+                        "y": 53.625
+                    },
+                    "uuid": "db004e86-dc6e-42f6-8ec8-9103d4d4bbdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW45",
+                    "pos": {
+                        "x": 277.4625,
+                        "y": 53.625
+                    },
+                    "uuid": "00087abd-b398-4e49-89ed-dfa90c1f3083"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K45) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW45",
+                    "pos": {
+                        "x": 277.4625,
+                        "y": 53.625
+                    },
+                    "uuid": "00087abd-b398-4e49-89ed-dfa90c1f3083"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW46",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 53.625
+                    },
+                    "uuid": "d8d687ec-eaf1-4138-9930-61e0ff4df459"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K46) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW46",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 53.625
+                    },
+                    "uuid": "d8d687ec-eaf1-4138-9930-61e0ff4df459"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL0) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW47",
+                    "pos": {
+                        "x": 22.6687,
+                        "y": 72.675
+                    },
+                    "uuid": "6aa8d109-692c-43f6-b0e8-50cdc2ffe2bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K47) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW47",
+                    "pos": {
+                        "x": 22.6687,
+                        "y": 72.675
+                    },
+                    "uuid": "6aa8d109-692c-43f6-b0e8-50cdc2ffe2bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW48",
+                    "pos": {
+                        "x": 48.8625,
+                        "y": 72.675
+                    },
+                    "uuid": "3c925841-c929-4892-8e52-aade0b767438"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K48) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW48",
+                    "pos": {
+                        "x": 48.8625,
+                        "y": 72.675
+                    },
+                    "uuid": "3c925841-c929-4892-8e52-aade0b767438"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW49",
+                    "pos": {
+                        "x": 67.9125,
+                        "y": 72.675
+                    },
+                    "uuid": "31c1714d-3322-4e10-ad74-17f5f6abab30"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K49) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW49",
+                    "pos": {
+                        "x": 67.9125,
+                        "y": 72.675
+                    },
+                    "uuid": "31c1714d-3322-4e10-ad74-17f5f6abab30"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW50",
+                    "pos": {
+                        "x": 86.9625,
+                        "y": 72.675
+                    },
+                    "uuid": "567395a7-e3a7-48fd-ae73-649ef102a722"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K50) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW50",
+                    "pos": {
+                        "x": 86.9625,
+                        "y": 72.675
+                    },
+                    "uuid": "567395a7-e3a7-48fd-ae73-649ef102a722"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW51",
+                    "pos": {
+                        "x": 106.0125,
+                        "y": 72.675
+                    },
+                    "uuid": "35629a49-1ca8-435f-bb8f-f0435c5d5d21"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K51) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW51",
+                    "pos": {
+                        "x": 106.0125,
+                        "y": 72.675
+                    },
+                    "uuid": "35629a49-1ca8-435f-bb8f-f0435c5d5d21"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW52",
+                    "pos": {
+                        "x": 125.0625,
+                        "y": 72.675
+                    },
+                    "uuid": "d4a4ffce-92bc-411c-8caa-d3ffd1baf6e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K52) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW52",
+                    "pos": {
+                        "x": 125.0625,
+                        "y": 72.675
+                    },
+                    "uuid": "d4a4ffce-92bc-411c-8caa-d3ffd1baf6e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW53",
+                    "pos": {
+                        "x": 144.1125,
+                        "y": 72.675
+                    },
+                    "uuid": "147d63de-2278-41f8-afdf-06676daf76b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K53) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW53",
+                    "pos": {
+                        "x": 144.1125,
+                        "y": 72.675
+                    },
+                    "uuid": "147d63de-2278-41f8-afdf-06676daf76b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW54",
+                    "pos": {
+                        "x": 163.1625,
+                        "y": 72.675
+                    },
+                    "uuid": "3e6f9fb5-82e1-4728-9743-920323114257"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K54) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW54",
+                    "pos": {
+                        "x": 163.1625,
+                        "y": 72.675
+                    },
+                    "uuid": "3e6f9fb5-82e1-4728-9743-920323114257"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW55",
+                    "pos": {
+                        "x": 182.2125,
+                        "y": 72.675
+                    },
+                    "uuid": "147d72a0-999e-4cbe-a944-407707f57186"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K55) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW55",
+                    "pos": {
+                        "x": 182.2125,
+                        "y": 72.675
+                    },
+                    "uuid": "147d72a0-999e-4cbe-a944-407707f57186"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW56",
+                    "pos": {
+                        "x": 201.2625,
+                        "y": 72.675
+                    },
+                    "uuid": "bb8c04d7-08b1-4aa6-a60e-f5acfda5ce81"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K56) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW56",
+                    "pos": {
+                        "x": 201.2625,
+                        "y": 72.675
+                    },
+                    "uuid": "bb8c04d7-08b1-4aa6-a60e-f5acfda5ce81"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW57",
+                    "pos": {
+                        "x": 220.3125,
+                        "y": 72.675
+                    },
+                    "uuid": "54a85d97-6a6b-4b52-ab1f-2395dbe7212e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K57) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW57",
+                    "pos": {
+                        "x": 220.3125,
+                        "y": 72.675
+                    },
+                    "uuid": "54a85d97-6a6b-4b52-ab1f-2395dbe7212e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW58",
+                    "pos": {
+                        "x": 239.3625,
+                        "y": 72.675
+                    },
+                    "uuid": "afd766b3-085c-4da3-a31f-1d4992e87abc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K58) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW58",
+                    "pos": {
+                        "x": 239.3625,
+                        "y": 72.675
+                    },
+                    "uuid": "afd766b3-085c-4da3-a31f-1d4992e87abc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW59",
+                    "pos": {
+                        "x": 270.3188,
+                        "y": 72.675
+                    },
+                    "uuid": "d0ed4a90-164b-4bca-bbad-34b97244fd42"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K59) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW59",
+                    "pos": {
+                        "x": 270.3188,
+                        "y": 72.675
+                    },
+                    "uuid": "d0ed4a90-164b-4bca-bbad-34b97244fd42"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW60",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 72.675
+                    },
+                    "uuid": "c09c2b6e-b454-469e-87e6-3f0a1c0ef2f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K60) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW60",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 72.675
+                    },
+                    "uuid": "c09c2b6e-b454-469e-87e6-3f0a1c0ef2f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL1) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW61",
+                    "pos": {
+                        "x": 27.4313,
+                        "y": 91.725
+                    },
+                    "uuid": "ec4b42d6-e4e7-4718-b3e4-2055e3d030e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K61) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW61",
+                    "pos": {
+                        "x": 27.4313,
+                        "y": 91.725
+                    },
+                    "uuid": "ec4b42d6-e4e7-4718-b3e4-2055e3d030e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL2) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW62",
+                    "pos": {
+                        "x": 58.3875,
+                        "y": 91.725
+                    },
+                    "uuid": "361074a1-3f0c-4913-8544-aacbaaaa7e54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K62) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW62",
+                    "pos": {
+                        "x": 58.3875,
+                        "y": 91.725
+                    },
+                    "uuid": "361074a1-3f0c-4913-8544-aacbaaaa7e54"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW63",
+                    "pos": {
+                        "x": 77.4375,
+                        "y": 91.725
+                    },
+                    "uuid": "59fe3bf3-0a41-4098-a679-3b16353f5867"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K63) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW63",
+                    "pos": {
+                        "x": 77.4375,
+                        "y": 91.725
+                    },
+                    "uuid": "59fe3bf3-0a41-4098-a679-3b16353f5867"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL4) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW64",
+                    "pos": {
+                        "x": 96.4875,
+                        "y": 91.725
+                    },
+                    "uuid": "1a88ff83-432a-4b9f-b84f-1b48c3ec9aae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K64) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW64",
+                    "pos": {
+                        "x": 96.4875,
+                        "y": 91.725
+                    },
+                    "uuid": "1a88ff83-432a-4b9f-b84f-1b48c3ec9aae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL5) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW65",
+                    "pos": {
+                        "x": 115.5375,
+                        "y": 91.725
+                    },
+                    "uuid": "3805c734-5b3a-45d7-b5b7-21790cd8693a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K65) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW65",
+                    "pos": {
+                        "x": 115.5375,
+                        "y": 91.725
+                    },
+                    "uuid": "3805c734-5b3a-45d7-b5b7-21790cd8693a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW66",
+                    "pos": {
+                        "x": 134.5875,
+                        "y": 91.725
+                    },
+                    "uuid": "6af8a38f-1878-4428-aa94-5b5727e492dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K66) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW66",
+                    "pos": {
+                        "x": 134.5875,
+                        "y": 91.725
+                    },
+                    "uuid": "6af8a38f-1878-4428-aa94-5b5727e492dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL7) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW67",
+                    "pos": {
+                        "x": 153.6375,
+                        "y": 91.725
+                    },
+                    "uuid": "4ef29794-a864-4f90-a333-a522255861c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K67) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW67",
+                    "pos": {
+                        "x": 153.6375,
+                        "y": 91.725
+                    },
+                    "uuid": "4ef29794-a864-4f90-a333-a522255861c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL8) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW68",
+                    "pos": {
+                        "x": 172.6875,
+                        "y": 91.725
+                    },
+                    "uuid": "44037c76-d750-476c-bcc7-c1de63cdc65f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K68) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW68",
+                    "pos": {
+                        "x": 172.6875,
+                        "y": 91.725
+                    },
+                    "uuid": "44037c76-d750-476c-bcc7-c1de63cdc65f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL9) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW69",
+                    "pos": {
+                        "x": 191.7375,
+                        "y": 91.725
+                    },
+                    "uuid": "4433aa6e-e485-410d-845d-c654e83fe2ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K69) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW69",
+                    "pos": {
+                        "x": 191.7375,
+                        "y": 91.725
+                    },
+                    "uuid": "4433aa6e-e485-410d-845d-c654e83fe2ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW70",
+                    "pos": {
+                        "x": 210.7875,
+                        "y": 91.725
+                    },
+                    "uuid": "4ef44b3e-c139-4ddd-9b5b-0123bf8b268e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K70) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW70",
+                    "pos": {
+                        "x": 210.7875,
+                        "y": 91.725
+                    },
+                    "uuid": "4ef44b3e-c139-4ddd-9b5b-0123bf8b268e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW71",
+                    "pos": {
+                        "x": 229.8375,
+                        "y": 91.725
+                    },
+                    "uuid": "410ad21e-b4a1-4aaf-9c9b-9a04a0aea60f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K71) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW71",
+                    "pos": {
+                        "x": 229.8375,
+                        "y": 91.725
+                    },
+                    "uuid": "410ad21e-b4a1-4aaf-9c9b-9a04a0aea60f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW72",
+                    "pos": {
+                        "x": 256.0312,
+                        "y": 91.725
+                    },
+                    "uuid": "648fbb9e-b04d-4633-92fb-97f99b990ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K72) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW72",
+                    "pos": {
+                        "x": 256.0312,
+                        "y": 91.725
+                    },
+                    "uuid": "648fbb9e-b04d-4633-92fb-97f99b990ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW73",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 91.725
+                    },
+                    "uuid": "1b92f2a8-a0ea-46af-b0cd-0c8733b20bcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K73) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW73",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 91.725
+                    },
+                    "uuid": "1b92f2a8-a0ea-46af-b0cd-0c8733b20bcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW74",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 91.725
+                    },
+                    "uuid": "2a8374b1-fe0e-4d09-b5c7-a8f5ba78deb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K74) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW74",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 91.725
+                    },
+                    "uuid": "2a8374b1-fe0e-4d09-b5c7-a8f5ba78deb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL0) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW75",
+                    "pos": {
+                        "x": 17.9062,
+                        "y": 110.775
+                    },
+                    "uuid": "66fba70d-4ffe-491d-a6c1-f85c56b3234c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K75) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW75",
+                    "pos": {
+                        "x": 17.9062,
+                        "y": 110.775
+                    },
+                    "uuid": "66fba70d-4ffe-491d-a6c1-f85c56b3234c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL1) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW76",
+                    "pos": {
+                        "x": 41.7188,
+                        "y": 110.775
+                    },
+                    "uuid": "bfcd8928-c904-4e49-ba04-58aeaf546dea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K76) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW76",
+                    "pos": {
+                        "x": 41.7188,
+                        "y": 110.775
+                    },
+                    "uuid": "bfcd8928-c904-4e49-ba04-58aeaf546dea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL3) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW77",
+                    "pos": {
+                        "x": 65.5312,
+                        "y": 110.775
+                    },
+                    "uuid": "ba0188e1-841b-4cc5-8d74-46d9798af7da"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K77) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW77",
+                    "pos": {
+                        "x": 65.5312,
+                        "y": 110.775
+                    },
+                    "uuid": "ba0188e1-841b-4cc5-8d74-46d9798af7da"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL6) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW78",
+                    "pos": {
+                        "x": 136.9688,
+                        "y": 110.775
+                    },
+                    "uuid": "c0ced32d-8cf4-4414-96c6-33c821f5b694"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K78) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW78",
+                    "pos": {
+                        "x": 136.9688,
+                        "y": 110.775
+                    },
+                    "uuid": "c0ced32d-8cf4-4414-96c6-33c821f5b694"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL10) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW79",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 110.775
+                    },
+                    "uuid": "92b7eb51-7453-447b-94e7-2d7424effe0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K79) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW79",
+                    "pos": {
+                        "x": 206.025,
+                        "y": 110.775
+                    },
+                    "uuid": "92b7eb51-7453-447b-94e7-2d7424effe0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL11) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW80",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 110.775
+                    },
+                    "uuid": "1498405e-e824-4684-bef3-35794ed59437"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K80) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW80",
+                    "pos": {
+                        "x": 225.075,
+                        "y": 110.775
+                    },
+                    "uuid": "1498405e-e824-4684-bef3-35794ed59437"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL12) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW81",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 110.775
+                    },
+                    "uuid": "44f60298-f4ad-4eec-bab8-927efee13a5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K81) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW81",
+                    "pos": {
+                        "x": 244.125,
+                        "y": 110.775
+                    },
+                    "uuid": "44f60298-f4ad-4eec-bab8-927efee13a5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL13) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW82",
+                    "pos": {
+                        "x": 263.175,
+                        "y": 110.775
+                    },
+                    "uuid": "d246e0e5-e366-4cce-9b02-3175fc86ae64"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K82) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW82",
+                    "pos": {
+                        "x": 263.175,
+                        "y": 110.775
+                    },
+                    "uuid": "d246e0e5-e366-4cce-9b02-3175fc86ae64"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL14) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW83",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 110.775
+                    },
+                    "uuid": "84017e5f-b18e-4346-884a-667acf5024c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K83) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW83",
+                    "pos": {
+                        "x": 282.225,
+                        "y": 110.775
+                    },
+                    "uuid": "84017e5f-b18e-4346-884a-667acf5024c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (COL15) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW84",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 110.775
+                    },
+                    "uuid": "63cf9f10-7132-42ee-9576-7ed2fd8c983b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (K84) in schematic",
+            "items": [
+                {
+                    "description": "Footprint SW84",
+                    "pos": {
+                        "x": 301.275,
+                        "y": 110.775
+                    },
+                    "uuid": "63cf9f10-7132-42ee-9576-7ed2fd8c983b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 1 (GND) in schematic",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 99.25
+                    },
+                    "uuid": "a4e31007-8dbd-48b7-aa8a-4dc70f0cb437"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 2 (LINE_L) in schematic",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 99.25
+                    },
+                    "uuid": "a4e31007-8dbd-48b7-aa8a-4dc70f0cb437"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 3 (LINE_R) in schematic",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 99.25
+                    },
+                    "uuid": "a4e31007-8dbd-48b7-aa8a-4dc70f0cb437"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
     "source": "keyboard75.kicad_pcb",
     "unconnected_items": [
         {
@@ -5024,6 +7590,21 @@
             ],
             "severity": "error",
             "type": "hole_clearance"
+        },
+        {
+            "description": "Footprint 'TYPE-C-SMD_HX-TYPE-C-16PIN' does not match copy in library 'PCM_JLCPCB'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 82.2,
+                        "y": 4.0
+                    },
+                    "uuid": "e751043e-2294-4d08-8956-f248873d19ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
         }
     ]
 }

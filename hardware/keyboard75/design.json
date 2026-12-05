@@ -3,14 +3,14 @@
     "J3": {
       "value": "USB-C USB2 DEVICE",
       "symbol": "USB_C_16",
-      "footprint": "PCM_JLCPCB:TYPE-C-SMD_HX-TYPE-C-16PIN",
+      "footprint": "Keyboard:TYPE-C-SMD_HX-TYPE-C-16PIN",
       "nets": {
         "A5": "CC1",
         "B5": "CC2",
-        "A6": "USB_DP",
-        "B6": "USB_DP",
-        "A7": "USB_DM",
-        "B7": "USB_DM",
+        "A6": "USB_D+",
+        "B6": "USB_D+",
+        "A7": "USB_D-",
+        "B7": "USB_D-",
         "A8": null,
         "B8": null,
         "A9B4": "VBUS_RAW",
@@ -30,10 +30,10 @@
       "symbol": "USBLC6_2SC6",
       "footprint": "PCM_JLCPCB:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
       "nets": {
-        "1": "USB_DP",
-        "6": "USB_DP",
-        "3": "USB_DM",
-        "4": "USB_DM",
+        "1": "USB_D+",
+        "6": "USB_D+",
+        "3": "USB_D-",
+        "4": "USB_D-",
         "2": "GND",
         "5": "VBUS_RAW"
       },
@@ -183,15 +183,14 @@
     "SW1": {
       "value": "Esc",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL0",
         "2": "K1"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -212,15 +211,14 @@
     "SW2": {
       "value": "F1",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL1",
         "2": "K2"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -241,15 +239,14 @@
     "SW3": {
       "value": "F2",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL2",
         "2": "K3"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -270,15 +267,14 @@
     "SW4": {
       "value": "F3",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K4"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -299,15 +295,14 @@
     "SW5": {
       "value": "F4",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL4",
         "2": "K5"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -328,15 +323,14 @@
     "SW6": {
       "value": "F5",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL5",
         "2": "K6"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -357,15 +351,14 @@
     "SW7": {
       "value": "F6",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K7"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -386,15 +379,14 @@
     "SW8": {
       "value": "F7",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL7",
         "2": "K8"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -415,15 +407,14 @@
     "SW9": {
       "value": "F8",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL8",
         "2": "K9"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -444,15 +435,14 @@
     "SW10": {
       "value": "F9",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL9",
         "2": "K10"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -473,15 +463,14 @@
     "SW11": {
       "value": "F10",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K11"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -502,15 +491,14 @@
     "SW12": {
       "value": "F11",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K12"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -531,15 +519,14 @@
     "SW13": {
       "value": "F12",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL12",
         "2": "K13"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -560,15 +547,14 @@
     "SW14": {
       "value": "PrtSc",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL13",
         "2": "K14"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -589,15 +575,14 @@
     "SW15": {
       "value": "Ins",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL14",
         "2": "K15"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -618,15 +603,14 @@
     "SW16": {
       "value": "Del",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K16"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -647,15 +631,14 @@
     "SW17": {
       "value": "` ~",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL0",
         "2": "K17"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -676,15 +659,14 @@
     "SW18": {
       "value": "1 !",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL1",
         "2": "K18"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -705,15 +687,14 @@
     "SW19": {
       "value": "2 @",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL2",
         "2": "K19"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -734,15 +715,14 @@
     "SW20": {
       "value": "3 #",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K20"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -763,15 +743,14 @@
     "SW21": {
       "value": "4 $",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL4",
         "2": "K21"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -792,15 +771,14 @@
     "SW22": {
       "value": "5 %",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL5",
         "2": "K22"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -821,15 +799,14 @@
     "SW23": {
       "value": "6 ^",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K23"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -850,15 +827,14 @@
     "SW24": {
       "value": "7 &",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL7",
         "2": "K24"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -879,15 +855,14 @@
     "SW25": {
       "value": "8 *",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL8",
         "2": "K25"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -908,15 +883,14 @@
     "SW26": {
       "value": "9 (",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL9",
         "2": "K26"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -937,15 +911,14 @@
     "SW27": {
       "value": "0 )",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K27"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -966,15 +939,14 @@
     "SW28": {
       "value": "- _",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K28"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -995,15 +967,14 @@
     "SW29": {
       "value": "= +",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL12",
         "2": "K29"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1024,15 +995,14 @@
     "SW30": {
       "value": "Backspace",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL14",
         "2": "K30"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1053,15 +1023,14 @@
     "SW31": {
       "value": "Home",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K31"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1082,15 +1051,14 @@
     "SW32": {
       "value": "Tab",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL0",
         "2": "K32"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1111,15 +1079,14 @@
     "SW33": {
       "value": "Q",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL2",
         "2": "K33"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1140,15 +1107,14 @@
     "SW34": {
       "value": "W",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K34"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1169,15 +1135,14 @@
     "SW35": {
       "value": "E",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL4",
         "2": "K35"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1198,15 +1163,14 @@
     "SW36": {
       "value": "R",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL5",
         "2": "K36"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1227,15 +1191,14 @@
     "SW37": {
       "value": "T",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K37"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1256,15 +1219,14 @@
     "SW38": {
       "value": "Y",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL7",
         "2": "K38"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1285,15 +1247,14 @@
     "SW39": {
       "value": "U",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL8",
         "2": "K39"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1314,15 +1275,14 @@
     "SW40": {
       "value": "I",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL9",
         "2": "K40"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1343,15 +1303,14 @@
     "SW41": {
       "value": "O",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K41"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1372,15 +1331,14 @@
     "SW42": {
       "value": "P",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K42"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1401,15 +1359,14 @@
     "SW43": {
       "value": "[ {",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL12",
         "2": "K43"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1430,15 +1387,14 @@
     "SW44": {
       "value": "] }",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL13",
         "2": "K44"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1459,15 +1415,14 @@
     "SW45": {
       "value": "\\ |",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL14",
         "2": "K45"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1488,15 +1443,14 @@
     "SW46": {
       "value": "PgUp",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K46"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1517,15 +1471,14 @@
     "SW47": {
       "value": "Caps",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL0",
         "2": "K47"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1546,15 +1499,14 @@
     "SW48": {
       "value": "A",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL2",
         "2": "K48"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1575,15 +1527,14 @@
     "SW49": {
       "value": "S",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K49"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1604,15 +1555,14 @@
     "SW50": {
       "value": "D",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL4",
         "2": "K50"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1633,15 +1583,14 @@
     "SW51": {
       "value": "F",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL5",
         "2": "K51"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1662,15 +1611,14 @@
     "SW52": {
       "value": "G",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K52"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1691,15 +1639,14 @@
     "SW53": {
       "value": "H",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL7",
         "2": "K53"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1720,15 +1667,14 @@
     "SW54": {
       "value": "J",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL8",
         "2": "K54"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1749,15 +1695,14 @@
     "SW55": {
       "value": "K",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL9",
         "2": "K55"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1778,15 +1723,14 @@
     "SW56": {
       "value": "L",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K56"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1807,15 +1751,14 @@
     "SW57": {
       "value": "; :",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K57"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1836,15 +1779,14 @@
     "SW58": {
       "value": "' \"",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL12",
         "2": "K58"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1865,15 +1807,14 @@
     "SW59": {
       "value": "Enter",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL13",
         "2": "K59"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1894,15 +1835,14 @@
     "SW60": {
       "value": "PgDn",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K60"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1923,15 +1863,14 @@
     "SW61": {
       "value": "LShift",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL1",
         "2": "K61"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1952,15 +1891,14 @@
     "SW62": {
       "value": "Z",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL2",
         "2": "K62"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -1981,15 +1919,14 @@
     "SW63": {
       "value": "X",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K63"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2010,15 +1947,14 @@
     "SW64": {
       "value": "C",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL4",
         "2": "K64"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2039,15 +1975,14 @@
     "SW65": {
       "value": "V",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL5",
         "2": "K65"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2068,15 +2003,14 @@
     "SW66": {
       "value": "B",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K66"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2097,15 +2031,14 @@
     "SW67": {
       "value": "N",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL7",
         "2": "K67"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2126,15 +2059,14 @@
     "SW68": {
       "value": "M",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL8",
         "2": "K68"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2155,15 +2087,14 @@
     "SW69": {
       "value": ", <",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL9",
         "2": "K69"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2184,15 +2115,14 @@
     "SW70": {
       "value": ". >",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K70"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2213,15 +2143,14 @@
     "SW71": {
       "value": "/ ?",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K71"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2242,15 +2171,14 @@
     "SW72": {
       "value": "RShift",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL13",
         "2": "K72"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2271,15 +2199,14 @@
     "SW73": {
       "value": "Up",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL14",
         "2": "K73"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2300,15 +2227,14 @@
     "SW74": {
       "value": "End",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K74"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2329,15 +2255,14 @@
     "SW75": {
       "value": "LCtrl",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL0",
         "2": "K75"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2358,15 +2283,14 @@
     "SW76": {
       "value": "LWin",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL1",
         "2": "K76"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2387,15 +2311,14 @@
     "SW77": {
       "value": "LAlt",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL3",
         "2": "K77"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2416,15 +2339,14 @@
     "SW78": {
       "value": "Space",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL6",
         "2": "K78"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2445,15 +2367,14 @@
     "SW79": {
       "value": "RAlt",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL10",
         "2": "K79"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2474,15 +2395,14 @@
     "SW80": {
       "value": "Fn",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL11",
         "2": "K80"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2503,15 +2423,14 @@
     "SW81": {
       "value": "RCtrl",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL12",
         "2": "K81"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2532,15 +2451,14 @@
     "SW82": {
       "value": "Left",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL13",
         "2": "K82"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2561,15 +2479,14 @@
     "SW83": {
       "value": "Down",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL14",
         "2": "K83"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2590,15 +2507,14 @@
     "SW84": {
       "value": "Right",
       "symbol": "MX_Hotswap",
-      "footprint": "",
+      "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
         "1": "COL15",
         "2": "K84"
       },
       "fields": {
         "MPN": "CPG151101S11",
-        "Assembly": "Hot-swap socket; MX switch installed manually",
-        "Footprint status": "Socket footprint must be selected and verified before layout"
+        "Assembly": "Hot-swap socket; MX switch installed manually"
       },
       "sheet": "matrix"
     },
@@ -2854,7 +2770,7 @@
     "J4": {
       "value": "3.5mm TRS AUX",
       "symbol": "SJ1_3533NG",
-      "footprint": "",
+      "footprint": "Keyboard:Jack_3.5mm_CUI_SJ1-3533NG_Horizontal",
       "nets": {
         "1": "GND",
         "2": "LINE_L",
@@ -2862,7 +2778,6 @@
       },
       "fields": {
         "MPN": "SJ1-3533NG",
-        "Footprint status": "Author/verify from manufacturer drawing before layout",
         "Assembly": "Through-hole / procurement pending",
         "Datasheet": "https://www.sameskydevices.com/product/resource/sj1-353xng.pdf"
       },
@@ -2963,13 +2878,13 @@
         "C2": "ROW5",
         "C6": "XL1",
         "C8": "COL10",
-        "C9": "USB_DP",
+        "C9": "USB_D+",
         "D1": "COL3",
         "D2": "COL1",
         "D3": "ROW3",
         "D7": "COL11",
         "D8": "ROW0",
-        "D9": "USB_DM",
+        "D9": "USB_D-",
         "E1": "COL6",
         "E2": "COL2",
         "E3": "COL9",

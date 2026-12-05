@@ -24,11 +24,10 @@ assert floorplan['key_origin_mm'] == [6, 6]
 for ref, component in physical.items():
     if ref in {'D85', 'D86', 'D87'}:
         assert footprints[ref].GetLayer() == p.F_Cu
-    elif not ref.startswith('SW') or ref == 'SW85':
+    else:
         assert footprints[ref].GetLayer() == p.B_Cu, (ref, 'must be underside')
 for ref in ['U5', 'U4', 'J3', 'J4']:
-    # Conservative screen against 14 mm switch bodies. Actual sockets/stabs
-    # still need mechanical verification after their footprints are approved.
+    # Additional conservative screen against switch bodies on the opposite face.
     bb = footprints[ref].GetBoundingBox(False, False)
     x,y,w,h = [p.ToMM(v) for v in (bb.GetX(), bb.GetY(), bb.GetWidth(), bb.GetHeight())]
     for key in design['keys']:
@@ -83,7 +82,9 @@ for ref, fp in footprints.items():
             expected = expected.replace('/', '{slash}')
         assert pad.GetNetname() == expected, (ref, number, 'PCB net', pad.GetNetname(), expected)
         pad_checks += 1
-assert set(missing) == {f'SW{i}' for i in range(1, 85)} | {'J4'}
+assert not missing
+assert not list(board.GetTracks())
+assert all(not z.IsFilled() for z in board.Zones())
 for key in design['keys']:
     ref, diode = key['reference'], key['diode']
     assert physical[ref]['nets']['1'] == f'COL{key["column"]}'
@@ -108,4 +109,4 @@ result = {'physical_components': len(physical), 'schematic_pin_assignments_check
           'layers': 4, 'routing_complete': False}
 (review / 'verification.json').write_text(json.dumps(result, indent=2) + '\n')
 print(f'PASS: {len(physical)} components; {checked} schematic pin assignments; '
-      f'{pad_checks} PCB pad assignments; 84 key positions; four layers. 85 footprints pending.')
+      f'{pad_checks} PCB pad assignments; 84 key positions; four layers. All electrical footprints assigned.')

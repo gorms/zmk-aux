@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "PCM_JLCPCB") (type "KiCad") (uri "${KIPRJMOD}/../libraries/JLCPCB/footprints/JLCPCB.pretty") (options "") (descr "Existing community footprints"))
   (lib (name "Compute") (type "KiCad") (uri "${KIPRJMOD}/Compute.pretty") (options "") (descr "Integrated compute footprints"))
+  (lib (name "Keyboard") (type "KiCad") (uri "${KIPRJMOD}/Keyboard.pretty") (options "") (descr "Keyboard mechanics and power"))
 )

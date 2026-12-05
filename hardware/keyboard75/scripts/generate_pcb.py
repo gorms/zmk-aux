@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create an integrated four-layer PCB floorplan without overwriting a board.
 
-Unapproved external footprints are visibly marked mechanical placeholders.
+Load project-local footprints and place the keyboard mechanics and circuitry.
 This script does not claim to produce a routed or fabrication-ready board.
 """
 import argparse
@@ -18,7 +18,7 @@ MM=p.FromMM
 V=lambda x,y:p.VECTOR2I(MM(x),MM(y))
 
 def through_layers():
-    layers=p.LSET.AllCuMask();layers.AddLayer(p.F_Mask);layers.AddLayer(p.B_Mask)
+    layers=p.LSET(p.LSET.AllCuMask());layers.AddLayer(p.F_Mask);layers.AddLayer(p.B_Mask)
     return layers
 
 
@@ -99,15 +99,15 @@ def main():
     for a,b in zip(boundary,boundary[1:]+boundary[:1]):line(board,a,b,p.Edge_Cuts,.05)
     compute=(161,118.25)
     io=p.PCB_IO_KICAD_SEXPR()
-    library={'PCM_JLCPCB':HW/'libraries/JLCPCB/footprints/JLCPCB.pretty','Compute':PROJECT/'Compute.pretty'}
-    positions={'J3':(82.2,4,180,True),'J4':(6,99.25,90,True),
+    library={'PCM_JLCPCB':HW/'libraries/JLCPCB/footprints/JLCPCB.pretty','Compute':PROJECT/'Compute.pretty','Keyboard':PROJECT/'Keyboard.pretty'}
+    positions={'J3':(82.2,4,180,True),'J4':(1.7,77.5,-90,True),
         'U1':(94,4,0,True),'F1':(100,4,90,True),'U2':(110,4,0,True),
         'R1':(73,3,0,True),'R2':(73,6,0,True),'C1':(89,4,90,True),
         'C2':(104,4,90,True),'C3':(115,4,90,True),'C4':(119,4,90,True),'SW85':(205,122,0,True),
         'U3':(100,120,0,True),'U4':(110,111,0,True),'R3':(100,116,90,True),
-        'C5':(96,120,90,True),'C6':(104,120,90,True),'C7':(109,105,0,True),'C8':(113,105,0,True),
-        'C9':(115,113,90,True),'C10':(115,109,90,True),'C11':(105,113,90,True),'C12':(105,109,90,True),
-        'R4':(120,105,90,True),'R5':(120,109,90,True),'R6':(120,113,90,True),'R7':(115,118,0,True),
+        'C5':(96,120,90,True),'C6':(104,120,90,True),'C7':(115,109.4,-90,True),'C8':(116.9,111.5,90,True),
+        'C9':(105,109.4,90,True),'C10':(113.2,106,0,True),'C11':(115,114.8,90,True),'C12':(107,106,0,True),
+        'R4':(150.3,119.2,0,True),'R5':(150.3,120.8,0,True),'R6':(150.3,117.6,0,True),'R7':(115,118,0,True),
         'R8':(110,122,0,True),'R9':(116,122,0,True),'C13':(93,124,0,True),'C14':(99,124,0,True),
         'U5':(161,118.25,-90,True),'C15':(153.5,113.5,90,True),'C16':(153.5,117,90,True),
         'C17':(153.5,121,90,True),'Y1':(161,106.3,0,True),'C18':(156.5,106.3,90,True),
@@ -120,28 +120,27 @@ def main():
     key_by_ref={k['reference']:k for k in d['keys']}
     for k in d['keys']:
         x,y=6+k['x_mm'],6+k['y_mm']
-        positions[k['reference']]=(x,y,0,False)
+        positions[k['reference']]=(x,y,0,True)
         positions[k['diode']]=(x+7.5,y+5.5,90,True)
         box(board,6+k['x_u']*19.05+.5,6+k['y_u']*19.05+.5,6+(k['x_u']+k['width_u'])*19.05-.5,6+(k['y_u']+1)*19.05-.5)
         text(board,k['legend'],x,y-2,1.1)
         text(board,k['reference'],x,y+2,.8)
         if k['stabilizer_u']:
-            # Alignment markers only, not an invented stabilizer drill pattern.
-            spacing=100 if k['stabilizer_u']==6.25 else 23.8
-            for xx in [x-spacing/2,x+spacing/2]:box(board,xx-3,y-7,xx+3,y+7)
+            name = f"STAB_MX_{k['stabilizer_u']}u"
+            stab = io.FootprintLoad(str(library['Keyboard']), name)
+            stab.SetFPIDAsString(f'Keyboard:{name}')
+            stab.SetReference('HST' + k['reference'][2:])
+            stab.SetPosition(V(x, y))
+            stab.SetBoardOnly(True)
+            stab.Value().SetVisible(False)
+            board.Add(stab)
     missing=[]
     for ref,c in d['components'].items():
         if ref.startswith('#'):continue
         fpname=c['footprint']
-        if fpname:
-            lib,name=fpname.split(':');f=io.FootprintLoad(str(library[lib]),name)
-            assert f,fpname
-        else:
-            missing.append(ref)
-            f=p.FOOTPRINT(None);f.SetAttributes(p.FP_EXCLUDE_FROM_POS_FILES)
-            f.SetLibDescription('MECHANICAL PLACEHOLDER - NO COPPER PADS - footprint approval pending')
-            if ref in key_by_ref:box(f,-7,-7,7,7)
-            else:box(f,-4.1,-9,4.1,9)
+        lib,name=fpname.split(':')
+        f=io.FootprintLoad(str(library[lib]),name)
+        assert f,fpname
         f.SetReference(ref);f.SetValue(c['value']);f.SetPath(p.KIID_PATH(paths[ref]))
         board.Add(f)
         x,y,angle,back=positions[ref]
@@ -167,7 +166,7 @@ def main():
     box(board,151,116.3,171,126.3,p.Cmts_User)
     text(board,'ANTENNA / NO METAL',161,129,.9)
     text(board,'USB-C',82.2,-3,1.0)
-    text(board,'AUX / LEFT EDGE',22,102,.8)
+    text(board,'AUX / LEFT EDGE',22,79,.8)
     # Both component sides have an adjacent ground reference. Fill after routing.
     for layer in [p.In1_Cu,p.In2_Cu]:
         fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(board.FindNet('GND'));fill.SetZoneName('GND reference plane')
@@ -175,7 +174,7 @@ def main():
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)
     text(board,'4 LAYERS / UNDERSIDE ELECTRONICS / UNROUTED',215,3,.9)
-    text(board,'FOOTPRINTS / SOCKET CLEARANCE PENDING - NOT FOR FABRICATION',210,129,.7)
+    text(board,'MECHANICAL FIT CHECK PENDING - NOT FOR FABRICATION',210,129,.7)
     board.BuildConnectivity();p.SaveBoard(str(out/'keyboard75.kicad_pcb'),board)
     config=json.loads((PROJECT/'keyboard75.kicad_pro').read_text())
     rules=config['board']['design_settings']['rules'];rules['min_copper_edge_clearance']=.25

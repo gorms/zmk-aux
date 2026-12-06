@@ -77,7 +77,7 @@ violations and zero schematic-to-PCB parity issues. The independent netlist
 check covers 244 components, 605 schematic pin assignments, 975 PCB pad
 assignments and all 84 key positions. All electrical components have pads.
 
-**Partially routed.** KiCad reports 32 unconnected items after two-layer autorouting, local
+**Partially routed.** KiCad reports 28 unconnected items after two-layer autorouting, local
 repairs and filling both ground pours. Verify actual
 socket, stabilizer, case, plate and antenna fit before fabrication. AUX jack ESD,
 thermal performance and prototype measurements remain release checks.

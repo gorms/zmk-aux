@@ -77,9 +77,9 @@ violations and zero schematic-to-PCB parity issues. The independent netlist
 check covers 244 components, 605 schematic pin assignments, 975 PCB pad
 assignments and all 84 key positions. All electrical components have pads.
 
-**Unrouted.** KiCad reports 450 unconnected items. The board contains zero
-tracks and vias, and both ground planes await filling. Verify actual
-socket, stabilizer, case, plate and antenna fit before routing. AUX jack ESD,
+**Partially routed.** KiCad reports 285 unconnected items after the first matrix
+routing pass. Both ground pours await filling. Verify actual
+socket, stabilizer, case, plate and antenna fit before fabrication. AUX jack ESD,
 thermal performance and prototype measurements remain release checks.
 The development-board firmware still needs a board definition, keymap and
 power/audio sequencing. The review BOM records the design parts. Assembly

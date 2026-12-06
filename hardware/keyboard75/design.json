@@ -1777,7 +1777,7 @@
       "sheet": "matrix"
     },
     "SW58": {
-      "value": "' \"",
+      "value": "Quote",
       "symbol": "MX_Hotswap",
       "footprint": "Keyboard:SW_MX_HS_CPG151101S11_1u",
       "nets": {
@@ -2995,13 +2995,14 @@
     "D85": {
       "value": "STATUS 1 / GREEN",
       "symbol": "LED",
-      "footprint": "PCM_JLCPCB:D_0603",
+      "footprint": "Keyboard:LED_Wurth_156120VS75300_Reverse",
       "nets": {
         "1": "STATUS1_K",
         "2": "+3V3"
       },
       "fields": {
-        "Status": "MPN pending"
+        "MPN": "156120VS75300",
+        "Status": "Reverse mount on underside, light through PCB"
       },
       "sheet": "keyboard75"
     },
@@ -3019,13 +3020,14 @@
     "D86": {
       "value": "STATUS 2 / GREEN",
       "symbol": "LED",
-      "footprint": "PCM_JLCPCB:D_0603",
+      "footprint": "Keyboard:LED_Wurth_156120VS75300_Reverse",
       "nets": {
         "1": "STATUS2_K",
         "2": "+3V3"
       },
       "fields": {
-        "Status": "MPN pending"
+        "MPN": "156120VS75300",
+        "Status": "Reverse mount on underside, light through PCB"
       },
       "sheet": "keyboard75"
     },
@@ -3043,13 +3045,14 @@
     "D87": {
       "value": "STATUS 3 / GREEN",
       "symbol": "LED",
-      "footprint": "PCM_JLCPCB:D_0603",
+      "footprint": "Keyboard:LED_Wurth_156120VS75300_Reverse",
       "nets": {
         "1": "STATUS3_K",
         "2": "+3V3"
       },
       "fields": {
-        "Status": "MPN pending"
+        "MPN": "156120VS75300",
+        "Status": "Reverse mount on underside, light through PCB"
       },
       "sheet": "keyboard75"
     },

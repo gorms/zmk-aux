@@ -30,15 +30,17 @@ x = 82.2 mm. The SJ1-3533NG stereo jack faces left at y = 77.5 mm. Allow room
 for both plug bodies in the case. TP1–TP6 provide voltage reference, ground,
 SWD, reset and optional SWO access. [Footprint sources](Keyboard.pretty/SOURCES.md)
 
-Three top-facing green status LEDs (D85–D87) sit in the right border at
-x=313.8 mm, y=58/65/72 mm. STATUS1/2/3 use P1.00/P1.01/P1.04 respectively,
-with individual 6.8k resistors and active-low drive. Each LED anode connects
-to 3V3; its cathode returns through its resistor to the GPIO. Firmware defines
-their meanings; these are not hardwired power indicators. Set GPIO high for
-OFF and low for ON. Nominal current is about 0.19 mA for a 2.0 V LED at 3.3 V;
-select efficient LEDs and verify brightness. The generic 0603 land pattern,
-MPN, colour and polarity require part verification. Case/plate windows must
-leave the LEDs visible.
+All soldered components mount on the underside. The three green status LEDs
+(D85–D87) use Würth 156120VS75300 reverse-mount packages. Each shines through
+a 2.1 mm unplated hole at x = 313.8 mm and y = 58, 65 or 72 mm. Align the
+plate and case windows with these holes. The 6.8 kΩ series resistors sit next
+to the LEDs. P1.00, P1.01 and P1.04 respectively turn the indicators on when
+driven low. Verify brightness through the finished case at the intended
+battery current. [LED drawing, reverse-use land pattern](https://www.we-online.com/components/products/datasheet/156120VS75300.pdf)
+
+The top-side placement file and paste layer are empty. The MX switches and
+Cherry stabilizers still install mechanically from above. Through-hole jack and
+harness assembly remain separate operations from surface-mount reflow.
 
 The four-layer, 1.6 mm board uses the JLC04161H-7628 stackup. Each outer
 signal layer has an adjacent inner GND plane. The antenna rule area excludes

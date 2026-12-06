@@ -1770,469 +1770,295 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_0603"
-		(layer "F.Cu")
+	(footprint "Keyboard:LED_Wurth_156120VS75300_Reverse"
+		(layer "B.Cu")
 		(uuid "8591ac64-eaf4-49a5-9fbc-ed78b86335eb")
 		(at 313.8 72 90)
-		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
-		(tags "LED")
+		(descr "Wurth WL-SMRW reverse land pattern. Center drill admits the cylindrical lens. Pad 1 is cathode.")
 		(property "Reference" "D87"
-			(at 0 -1.43 90)
-			(layer "F.SilkS")
+			(at 0 2 90)
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "98443886-3496-467e-8a83-2b7714951bd2")
+			(uuid "6c2dca78-afbc-4790-967d-8cfbe35c5d1e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "STATUS 3 / GREEN"
-			(at 0 1.43 90)
-			(layer "F.Fab")
+			(at 0 -2 90)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "4be7a6f1-b987-46b3-b27f-e25440ac76ce")
+			(uuid "39a385ac-0da6-4a50-865b-e59e0a47d985")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/156120VS75300.pdf"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "b1d10355-d9d6-41b9-ad4c-e681bf7d584d")
+			(uuid "35a442a4-b0ec-4eeb-90ea-a8b32efd7844")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "de83b5da-0108-4f84-b721-c9b591003c03")
+			(uuid "674320ae-44e7-4245-a613-e8f9721bc3cf")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" "Reverse mount on underside, light through PCB"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "722c0b5f-ab4f-4743-92f6-7a921e67dd80")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+		(property "MPN" "156120VS75300"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "88963e0a-e23e-4a82-aa86-ef72179d7a1a")
+			(uuid "eaf69d2a-af59-4bcb-af35-18d248315abb")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
 		(path "/5274256c-06c0-556a-ab50-d02dd26a656d")
-		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.8 -0.73)
-			(end -1.49 -0.73)
+			(start -2.56 0.85)
+			(end -2.56 -0.85)
 			(stroke
-				(width 0.15)
-				(type solid)
+				(width 0.12)
+				(type default)
 			)
-			(layer "F.SilkS")
-			(uuid "46fe4088-9947-4f06-97a5-8751c50361bd")
+			(layer "B.SilkS")
+			(uuid "b1d40444-f980-47aa-80ce-da279e36483b")
 		)
-		(fp_line
-			(start -1.49 -0.73)
-			(end -1.49 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "fec17c95-6d46-468f-9e15-a40232bbc265")
-		)
-		(fp_line
-			(start -1.49 0.73)
-			(end 0.8 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4312531e-117b-4ad5-bbe4-1c0673ff77ef")
-		)
-		(fp_line
-			(start 1.48 -0.73)
-			(end 1.48 0.73)
+		(fp_rect
+			(start -2.65 1.35)
+			(end 2.65 -1.35)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "41779df6-b37a-4667-bfbc-03c126fe3e79")
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "b9d95609-6ec6-434a-828d-9858f3ef2fba")
 		)
 		(fp_line
-			(start -1.48 -0.73)
-			(end 1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6da2b32b-0086-4d4e-9e8b-102be04ad806")
-		)
-		(fp_line
-			(start 1.48 0.73)
-			(end -1.48 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "0879f2d6-1bc6-4eba-92a8-23d41216e39c")
-		)
-		(fp_line
-			(start -1.48 0.73)
-			(end -1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8b1af7e0-479c-4fbc-8364-8824a067f55e")
-		)
-		(fp_line
-			(start 0.8 -0.4)
-			(end -0.5 -0.4)
+			(start -1.6 0.25)
+			(end -1.05 0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "dabb51b3-6293-447c-b26d-03e243ac9473")
+			(layer "B.Fab")
+			(uuid "57a81aa3-c0f4-410c-bc32-0cadf880653a")
 		)
-		(fp_line
-			(start -0.5 -0.4)
-			(end -0.8 -0.1)
+		(fp_rect
+			(start -1.6 0.8)
+			(end 1.6 -0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "a531ccc3-17d2-4830-861a-7a652454e0ed")
+			(fill no)
+			(layer "B.Fab")
+			(uuid "66872b1f-76c6-4898-a4dc-a237f3fd4564")
 		)
-		(fp_line
-			(start -0.8 -0.1)
-			(end -0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "fe836c17-06c9-4c0a-ae7d-cec20ca36c32")
-		)
-		(fp_line
-			(start 0.8 0.4)
-			(end 0.8 -0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "8cd7851d-62f0-4169-8ad2-d86b5dee1bd9")
-		)
-		(fp_line
-			(start -0.8 0.4)
-			(end 0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "94c997fe-aff1-4cc6-a810-5d3bfdb112f9")
-		)
-		(fp_text user "${REFERENCE}"
+		(pad "" np_thru_hole circle
 			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "e4757e3f-097b-4cb1-8261-bbe48987fc24")
-			(effects
-				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
-				)
-			)
+			(size 2.1 2.1)
+			(drill 2.1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c1be6744-7302-4411-804d-3e7531ec1ed5")
 		)
-		(pad "1" smd roundrect
-			(at -0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "1" smd rect
+			(at -1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "STATUS3_K")
 			(uuid "828dffe8-6dd2-4e34-85b7-e86db094fa1b")
 		)
-		(pad "2" smd roundrect
-			(at 0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "2" smd rect
+			(at 1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "+3V3")
 			(uuid "cd764af9-5fef-41fb-8073-6b30b569f9e0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libraries/JLCPCB/3dmodels/JLCPCB.3dshapes/D_0603.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
-	(footprint "PCM_JLCPCB:D_0603"
-		(layer "F.Cu")
+	(footprint "Keyboard:LED_Wurth_156120VS75300_Reverse"
+		(layer "B.Cu")
 		(uuid "b5eb48ff-b2ca-494f-9146-e4a94668259c")
 		(at 313.8 65 90)
-		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
-		(tags "LED")
+		(descr "Wurth WL-SMRW reverse land pattern. Center drill admits the cylindrical lens. Pad 1 is cathode.")
 		(property "Reference" "D86"
-			(at 0 -1.43 90)
-			(layer "F.SilkS")
+			(at 0 2 90)
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "6bc85dfe-19a5-4461-8f4f-c3e05724321f")
+			(uuid "d37835d4-0807-4526-99f9-712448bf52ce")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "STATUS 2 / GREEN"
-			(at 0 1.43 90)
-			(layer "F.Fab")
+			(at 0 -2 90)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "ad0bafac-cd5a-4305-8e20-5769471e1e16")
+			(uuid "684c1e75-8bf9-4fdf-aaa4-acda48496db1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/156120VS75300.pdf"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "3231d0f7-e14b-4bb4-bfd4-3ed35b9949c8")
+			(uuid "1e818fd3-e593-4f8f-803e-fc90b1b26022")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "2bf4727d-ad3a-4736-a2c1-241225db8ac5")
+			(uuid "fcd1be95-61f9-4724-84e8-e62e105dc9ae")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" "Reverse mount on underside, light through PCB"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a13895b7-609c-4cd7-a5bc-e4cb2deda61f")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+		(property "MPN" "156120VS75300"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "bfeae985-030e-4a7a-bd5c-eb04f35a838f")
+			(uuid "333b09e2-455f-4673-bc7b-954f30f409bd")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
 		(path "/a22b79ff-7258-53ca-b576-3e1b4e7b535f")
-		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.8 -0.73)
-			(end -1.49 -0.73)
+			(start -2.56 0.85)
+			(end -2.56 -0.85)
 			(stroke
-				(width 0.15)
-				(type solid)
+				(width 0.12)
+				(type default)
 			)
-			(layer "F.SilkS")
-			(uuid "4c7a71d5-f862-4e01-a86a-e13a723fab43")
+			(layer "B.SilkS")
+			(uuid "a10409e3-be58-4c8a-9040-6cb37a52a420")
 		)
-		(fp_line
-			(start -1.49 -0.73)
-			(end -1.49 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "cadfe0d5-af7f-40ca-8c61-25b27faedd0f")
-		)
-		(fp_line
-			(start -1.49 0.73)
-			(end 0.8 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "aa9cc52d-5612-4d21-9a59-c5d9d23dda75")
-		)
-		(fp_line
-			(start 1.48 -0.73)
-			(end 1.48 0.73)
+		(fp_rect
+			(start -2.65 1.35)
+			(end 2.65 -1.35)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "b0abce2e-61de-45d7-b76f-1ce001a5bb07")
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "ceeefe06-0855-48ef-b6d7-47d374c50001")
 		)
 		(fp_line
-			(start -1.48 -0.73)
-			(end 1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "03d9e715-51b4-40fc-af7c-76e345af4d1d")
-		)
-		(fp_line
-			(start 1.48 0.73)
-			(end -1.48 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "d7407b9c-a764-4d07-bdd5-e3fe7392ce81")
-		)
-		(fp_line
-			(start -1.48 0.73)
-			(end -1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c537b868-ff2d-4276-9cba-cd8d803753c4")
-		)
-		(fp_line
-			(start 0.8 -0.4)
-			(end -0.5 -0.4)
+			(start -1.6 0.25)
+			(end -1.05 0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "ea4feeef-803e-4d35-bfa6-a4da9fa1a311")
+			(layer "B.Fab")
+			(uuid "44c11d10-c16c-4988-82ae-a5c5477421b7")
 		)
-		(fp_line
-			(start -0.5 -0.4)
-			(end -0.8 -0.1)
+		(fp_rect
+			(start -1.6 0.8)
+			(end 1.6 -0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "e8b9ba4c-4d8c-444e-904a-62c95290212f")
+			(fill no)
+			(layer "B.Fab")
+			(uuid "a4ea2880-8d4e-4609-9076-c6c023d01093")
 		)
-		(fp_line
-			(start -0.8 -0.1)
-			(end -0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "f056cc22-dfe9-441c-bcfa-85262a937bdb")
-		)
-		(fp_line
-			(start 0.8 0.4)
-			(end 0.8 -0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "24169623-5fc9-467c-907e-b1800b31f920")
-		)
-		(fp_line
-			(start -0.8 0.4)
-			(end 0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6baa63a5-8747-4de9-bde1-da4dfa6ac471")
-		)
-		(fp_text user "${REFERENCE}"
+		(pad "" np_thru_hole circle
 			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "6afe8115-4b88-4b03-acee-392a36216e81")
-			(effects
-				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
-				)
-			)
+			(size 2.1 2.1)
+			(drill 2.1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "e640a453-cc8a-4090-8702-f9f0a419b432")
 		)
-		(pad "1" smd roundrect
-			(at -0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "1" smd rect
+			(at -1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "STATUS2_K")
 			(uuid "217cb44f-5843-411d-ba84-b0e327b03d11")
 		)
-		(pad "2" smd roundrect
-			(at 0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "2" smd rect
+			(at 1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "+3V3")
 			(uuid "5af8b5dc-5143-4dd3-8586-87249aab3b51")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libraries/JLCPCB/3dmodels/JLCPCB.3dshapes/D_0603.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Compute:NORA-B106"
 		(locked yes)
@@ -3275,237 +3101,150 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0603"
-		(layer "F.Cu")
+	(footprint "Keyboard:LED_Wurth_156120VS75300_Reverse"
+		(layer "B.Cu")
 		(uuid "ae31e9bd-d7c3-48a0-aa01-a8c036a947fc")
 		(at 313.8 58 90)
-		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
-		(tags "LED")
+		(descr "Wurth WL-SMRW reverse land pattern. Center drill admits the cylindrical lens. Pad 1 is cathode.")
 		(property "Reference" "D85"
-			(at 0 -1.43 90)
-			(layer "F.SilkS")
+			(at 0 2 90)
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "d789b57c-0fd9-4413-9428-7f31749c0d12")
+			(uuid "cb1e1349-0451-45fe-bf5b-b4a0e02e8b02")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "STATUS 1 / GREEN"
-			(at 0 1.43 90)
-			(layer "F.Fab")
+			(at 0 -2 90)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "37aaf24e-85e7-4d94-8099-a32004db0ab8")
+			(uuid "5cbe2af8-7671-4e87-a943-7aa2821572a8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/156120VS75300.pdf"
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "cb9476fa-b00c-4642-ba06-c5998c718c59")
+			(uuid "16ec22b7-87bb-4fe3-9266-67d6db4a97fb")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "82f194b4-11c5-4a12-ad3c-11b390d67026")
+			(uuid "af40faea-15f7-43bf-9f8d-437b7404da41")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Status" "Reverse mount on underside, light through PCB"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "85ce22a9-95f5-4255-a559-fa8c1fc8febd")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Status" "Generic 0603 land pattern; confirm LED MPN, polarity and brightness"
+		(property "MPN" "156120VS75300"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(hide yes)
-			(uuid "4d260cb6-77ae-42a2-8c5b-904895a53d3e")
+			(uuid "9cb1a96f-a329-40c3-a70b-1fc083572f8f")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
 		(path "/05e4db86-069d-57bd-a20f-79d494256730")
-		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.8 -0.73)
-			(end -1.49 -0.73)
+			(start -2.56 0.85)
+			(end -2.56 -0.85)
 			(stroke
-				(width 0.15)
-				(type solid)
+				(width 0.12)
+				(type default)
 			)
-			(layer "F.SilkS")
-			(uuid "5418d88b-92bc-480a-93f4-d69db7ea351e")
+			(layer "B.SilkS")
+			(uuid "c9a99816-6d22-4713-a51d-d440076e9a9b")
 		)
-		(fp_line
-			(start -1.49 -0.73)
-			(end -1.49 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "480f70a5-4907-4241-a340-d44878cf5652")
-		)
-		(fp_line
-			(start -1.49 0.73)
-			(end 0.8 0.73)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "bd731044-58f1-41bb-9d48-09ba51ff93bd")
-		)
-		(fp_line
-			(start 1.48 -0.73)
-			(end 1.48 0.73)
+		(fp_rect
+			(start -2.65 1.35)
+			(end 2.65 -1.35)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
-			(layer "F.CrtYd")
-			(uuid "f4d6dd48-07aa-4d12-869d-69327f6990af")
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "1de4efd7-32f0-45f0-b9cf-ed7ef6d5f93b")
 		)
 		(fp_line
-			(start -1.48 -0.73)
-			(end 1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "65aad9bb-325c-4537-9190-75608b233ca9")
-		)
-		(fp_line
-			(start 1.48 0.73)
-			(end -1.48 0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "cb1c7742-8250-4e09-b7fa-e559a119c15f")
-		)
-		(fp_line
-			(start -1.48 0.73)
-			(end -1.48 -0.73)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "abdd0c46-1f20-42aa-84d9-9bbd91a8b842")
-		)
-		(fp_line
-			(start 0.8 -0.4)
-			(end -0.5 -0.4)
+			(start -1.6 0.25)
+			(end -1.05 0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "b4a934d9-c60d-49a4-b47e-e01f1e89ad2a")
+			(layer "B.Fab")
+			(uuid "d8bf977c-3e80-472a-8743-5356102c64b2")
 		)
-		(fp_line
-			(start -0.5 -0.4)
-			(end -0.8 -0.1)
+		(fp_rect
+			(start -1.6 0.8)
+			(end 1.6 -0.8)
 			(stroke
 				(width 0.1)
-				(type solid)
+				(type default)
 			)
-			(layer "F.Fab")
-			(uuid "66d566ce-1f35-45ef-b291-fd89e118da46")
+			(fill no)
+			(layer "B.Fab")
+			(uuid "fc9c7f61-2463-41ee-a24f-5077ff2b3d42")
 		)
-		(fp_line
-			(start -0.8 -0.1)
-			(end -0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "678e869a-5fc9-4272-b282-bbbe04a851a7")
-		)
-		(fp_line
-			(start 0.8 0.4)
-			(end 0.8 -0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "48d76f4a-a8a8-49e0-8155-a11ecbcba568")
-		)
-		(fp_line
-			(start -0.8 0.4)
-			(end 0.8 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "c566c4a6-467c-4ad8-b4be-23897f6c248f")
-		)
-		(fp_text user "${REFERENCE}"
+		(pad "" np_thru_hole circle
 			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "87af9a3e-3c94-48dc-a9b4-436f91174934")
-			(effects
-				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
-				)
-			)
+			(size 2.1 2.1)
+			(drill 2.1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1aea07f2-27bb-4ba3-aa7f-9ea9c44f7d3d")
 		)
-		(pad "1" smd roundrect
-			(at -0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "1" smd rect
+			(at -1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "STATUS1_K")
 			(uuid "d602d168-0073-41a6-bfb1-1fb371134f10")
 		)
-		(pad "2" smd roundrect
-			(at 0.79 0 90)
-			(size 0.88 0.95)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+		(pad "2" smd rect
+			(at 1.8 0 90)
+			(size 1 1.6)
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "+3V3")
 			(uuid "421b9786-ff34-44dd-9fd3-afaceef33da2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libraries/JLCPCB/3dmodels/JLCPCB.3dshapes/D_0603.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint ""
 		(layer "F.Cu")
@@ -19602,7 +19341,7 @@
 	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "d39b7aa7-171e-49f5-8bb6-600e198bad3e")
-		(at 313.8 65 90)
+		(at 310.8 65 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R11"
@@ -64562,7 +64301,7 @@
 	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "556e7891-fd7b-4887-9dcf-525f2a2a105e")
-		(at 313.8 58 90)
+		(at 310.8 58 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R10"
@@ -71471,7 +71210,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "' \""
+		(property "Value" "Quote"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -77592,7 +77331,7 @@
 	(footprint "PCM_JLCPCB:R_0603"
 		(layer "B.Cu")
 		(uuid "80ebde9b-f12a-40dd-9162-43c913ec9666")
-		(at 313.8 72 90)
+		(at 310.8 72 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R12"

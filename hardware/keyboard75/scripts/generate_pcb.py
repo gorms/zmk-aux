@@ -131,8 +131,8 @@ def main():
     text(board, 'CELL TRAY BELOW PCB', 50, 42.5, 1, p.Cmts_User)
     for i in range(1,7):positions[f'TP{i}']=(130+(i-1)*3,122,0,True)
     for i in range(3):
-        positions[f'D{85+i}']=(313.8,58+i*7,90,False)
-        positions[f'R{10+i}']=(313.8,58+i*7,90,True)
+        positions[f'D{85+i}']=(313.8,58+i*7,90,True)
+        positions[f'R{10+i}']=(310.8,58+i*7,90,True)
         text(board,str(i+1),313.8,60.5+i*7,.8,p.F_SilkS)
     key_by_ref={k['reference']:k for k in d['keys']}
     for k in d['keys']:
@@ -153,6 +153,7 @@ def main():
             if k['stabilizer_u'] == 6.25:
                 stab.SetOrientationDegrees(180)
             stab.SetBoardOnly(True)
+            stab.SetAttributes(stab.GetAttributes() | p.FP_EXCLUDE_FROM_POS_FILES | p.FP_EXCLUDE_FROM_BOM)
             stab.Value().SetVisible(False)
             board.Add(stab)
     missing=[]

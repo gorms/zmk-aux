@@ -36,7 +36,7 @@ were removed at the user's request; recover them from Git history if needed.
 The PCB is a 316.8 × 126.3 mm rectangle. The underside NORA-B106 has its
 antenna flush with the straight top edge and a four-layer copper keepout. USB-C faces
 the top edge at x=82.2 mm and AUX faces left at y=77.5 mm. The audio DAC
-sits underneath the spacebar region. Three F.Cu status LEDs on the right use
+sits underneath the spacebar region. Three reverse-mount B.Cu status LEDs shine upward through the right border and use
 P1.00/P1.01/P1.04, active low. The battery power path is on the underside.
 
 See `hardware/keyboard75/README.md` for status and checks. The board is unrouted.

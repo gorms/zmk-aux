@@ -23,6 +23,8 @@
       126.3
     ]
   ],
+  "assembly_side": "bottom",
+  "top_placements": 0,
   "layers": 4,
   "routing_complete": false
 }

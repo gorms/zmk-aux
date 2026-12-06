@@ -27,3 +27,8 @@ The shielded 1.5 µH inductor uses the TDK VLS3015ET footprint. The battery
 and external thermistor footprints are wire landing pads. J5 pad 1 marks
 the positive red lead of the selected pigtail.
 [TDK VLS3015ET-1R5N](https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=VLS3015ET-1R5N) · [Adafruit 3814 pigtail](https://www.adafruit.com/product/3814)
+
+The 156120VS75300 uses Würth's reverse-use land pattern. The two 1.0 × 1.6 mm
+copper lands have a 2.6 mm inner gap surrounding the 2.1 mm unplated round
+hole. Pad 1 is the cathode. The emitter faces the hole from the underside.
+[Würth WL-SMRW drawing, page 1](https://www.we-online.com/components/products/datasheet/156120VS75300.pdf)

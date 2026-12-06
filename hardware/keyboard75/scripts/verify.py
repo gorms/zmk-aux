@@ -14,7 +14,7 @@ physical = {ref: c for ref, c in design['components'].items() if not ref.startsw
 board = p.LoadBoard(str(PROJECT / 'keyboard75.kicad_pcb'))
 footprints = {f.GetReference(): f for f in board.GetFootprints() if not f.IsBoardOnly()}
 assert set(footprints) == set(physical)
-assert board.GetCopperLayerCount() == 4
+assert board.GetCopperLayerCount() == 2
 assert len(board.Zones()) == 3
 assert not ({'J1', 'J2', 'XJ1', 'XJ2'} & set(footprints))
 assert len(list(footprints['U5'].Pads())) == 82
@@ -138,8 +138,10 @@ for ref, fp in footprints.items():
         assert pad.GetNetname() == expected, (ref, number, 'PCB net', pad.GetNetname(), expected)
         pad_checks += 1
 assert not missing
-assert not list(board.GetTracks())
-assert all(not z.IsFilled() for z in board.Zones())
+pours = [zone for zone in board.Zones() if not zone.GetIsRuleArea()]
+assert {(zone.GetLayer(), zone.GetNetname()) for zone in pours} == {(p.F_Cu, 'GND'), (p.B_Cu, 'GND')}
+board.BuildConnectivity()
+unconnected = board.GetConnectivity().GetUnconnectedCount(False)
 for key in design['keys']:
     ref, diode = key['reference'], key['diode']
     assert physical[ref]['nets']['1'] == f'COL{key["column"]}'
@@ -166,7 +168,8 @@ with (review / 'bom.csv').open('w') as file:
 result = {'physical_components': len(physical), 'schematic_pin_assignments_checked': checked,
           'pcb_pad_assignments_checked': pad_checks, 'missing_footprints': sorted(missing),
           'matrix_keys': len(design['keys']), 'status_leds': 3, 'outline_mm': floorplan['outline_mm'],
-          'assembly_side': 'bottom', 'top_placements': 0, 'layers': 4, 'routing_complete': False}
+          'assembly_side': 'bottom', 'top_placements': 0, 'layers': board.GetCopperLayerCount(),
+          'unconnected_items': unconnected, 'routing_complete': unconnected == 0}
 (review / 'verification.json').write_text(json.dumps(result, indent=2) + '\n')
 print(f'PASS: {len(physical)} components; {checked} schematic pin assignments; '
-      f'{pad_checks} PCB pad assignments; 84 key positions; four layers. All electrical footprints assigned.')
+      f'{pad_checks} PCB pad assignments; 84 key positions; two layers. All electrical footprints assigned.')

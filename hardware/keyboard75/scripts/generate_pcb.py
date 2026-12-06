@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create an integrated four-layer PCB floorplan without overwriting a board.
+"""Create an integrated two-layer PCB floorplan without overwriting a board.
 
 Load project-local footprints and place the keyboard mechanics and circuitry.
 This script does not claim to produce a routed or fabrication-ready board.
@@ -93,7 +93,7 @@ def main():
         candidates = set(c.findtext('tstamps').split()) & unit_one
         assert len(candidates) == 1, (c.attrib['ref'], candidates)
         paths[c.attrib['ref']]=c.find('sheetpath').attrib['tstamps']+candidates.pop()
-    board=p.BOARD();board.SetCopperLayerCount(4);board.GetDesignSettings().SetBoardThickness(MM(1.6))
+    board=p.BOARD();board.SetCopperLayerCount(2);board.GetDesignSettings().SetBoardThickness(MM(1.6))
     # Six-millimeter key-field border around the rectangular base board.
     width,height=316.8,126.3
     boundary=[(0,0),(width,0),(width,height),(0,height)]
@@ -181,7 +181,7 @@ def main():
     sync_schematic(board, xml)
     # The antenna is flush with the straight top edge. Reflect the local polygon for B.Cu.
     poly=[(4.7,-4.1),(7.1,-4.1),(7.1,-3),(8.05,-3),(8.05,3),(7.1,3),(7.1,4.1),(4.7,4.1)]
-    zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - all four copper layers')
+    zone=p.ZONE(board);zone.SetIsRuleArea(True);zone.SetLayerSet(board.GetEnabledLayers() & p.LSET.AllCuMask());zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True);zone.SetDoNotAllowZoneFills(True);zone.SetDoNotAllowPads(True);zone.SetZoneName('NORA antenna keepout - both copper layers')
     o=zone.Outline();o.NewOutline()
     for x,y in poly:o.Append(MM(compute[0]-y),MM(compute[1]-x))
     board.Add(zone)
@@ -189,13 +189,13 @@ def main():
     text(board,'ANTENNA / NO METAL',158.4,-3,.9)
     text(board,'USB-C',82.2,-3,1.0)
     text(board,'AUX / LEFT EDGE',22,79,.8)
-    # Both component sides have an adjacent ground reference. Fill after routing.
-    for layer in [p.In1_Cu,p.In2_Cu]:
-        fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(board.FindNet('GND'));fill.SetZoneName('GND reference plane')
+    # Add a ground pour to each outer layer.
+    for layer in [p.F_Cu,p.B_Cu]:
+        fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(board.FindNet('GND'));fill.SetZoneName('GND pour')
         outline=fill.Outline();outline.NewOutline()
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)
-    text(board,'4 LAYERS / UNROUTED',215,3,.9)
+    text(board,'2 COPPER LAYERS',215,3,.9)
     text(board,'MECHANICAL FIT CHECK PENDING - NOT FOR FABRICATION',210,129,.7)
     board.BuildConnectivity();p.SaveBoard(str(out/'keyboard75.kicad_pcb'),board)
     # pcbnew's Python binding does not expose the layer stackup editor.
@@ -211,8 +211,8 @@ def main():
     config['meta']['filename']='keyboard75.kicad_pro'
     (out/'keyboard75.kicad_pro').write_text(json.dumps(config,indent=2)+'\n')
     copyfile(PROJECT/'keyboard75.kicad_dru', out/'keyboard75.kicad_dru')
-    (out/'floorplan.json').write_text(json.dumps({'layers':4,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'bottom','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
-    print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 4 copper layers. No routing performed.')
+    (out/'floorplan.json').write_text(json.dumps({'layers':2,'board_thickness_mm':1.6,'outline_mm':boundary,'key_origin_mm':[6,6],'module_center_mm':compute,'module_side':'bottom','positions':positions,'missing_footprints':missing,'routing_complete':False},indent=2)+'\n')
+    print(f'Placed {len(positions)} components; {len(missing)} mechanical placeholders; 2 copper layers. No routing performed.')
 
 
 if __name__=='__main__':main()

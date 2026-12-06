@@ -9,8 +9,8 @@
 	(paper "A4")
 	(layers
 		(0 "F.Cu" signal)
-		(4 "In1.Cu" signal)
-		(6 "In2.Cu" signal)
+
+
 		(2 "B.Cu" signal)
 		(9 "F.Adhes" user "F.Adhesive")
 		(11 "B.Adhes" user "B.Adhesive")
@@ -41,11 +41,7 @@
             (layer "F.Paste" (type "Top Solder Paste"))
             (layer "F.Mask" (type "Top Solder Mask") (thickness 0.015) (epsilon_r 3.8))
             (layer "F.Cu" (type "copper") (thickness 0.035))
-            (layer "dielectric 1" (type "prepreg") (thickness 0.2104) (material "FR4 7628") (epsilon_r 4.4))
-            (layer "In1.Cu" (type "copper") (thickness 0.0152))
-            (layer "dielectric 2" (type "core") (thickness 1.065) (material "FR4") (epsilon_r 4.6))
-            (layer "In2.Cu" (type "copper") (thickness 0.0152))
-            (layer "dielectric 3" (type "prepreg") (thickness 0.2104) (material "FR4 7628") (epsilon_r 4.4))
+            (layer "dielectric 1" (type "core") (thickness 1.5) (material "FR4") (epsilon_r 4.4))
             (layer "B.Cu" (type "copper") (thickness 0.035))
             (layer "B.Mask" (type "Bottom Solder Mask") (thickness 0.015) (epsilon_r 3.8))
             (layer "B.Paste" (type "Bottom Solder Paste"))
@@ -99004,7 +99000,7 @@
 			)
 		)
 	)
-	(gr_text "4 LAYERS / UNROUTED"
+	(gr_text "2 COPPER LAYERS"
 		(at 215 3 0)
 		(layer "Dwgs.User")
 		(uuid "675d7d92-459a-4588-83dc-d50659ced078")
@@ -99962,9 +99958,9 @@
 		)
 	)
 	(zone
-		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(layers "F.Cu" "B.Cu")
 		(uuid "560feb7b-acc4-41e1-9180-44fb0e90ee0b")
-		(name "NORA antenna keepout - all four copper layers")
+		(name "NORA antenna keepout - both copper layers")
 		(hatch edge 0.5)
 		(connect_pads
 			(clearance 0)
@@ -99995,9 +99991,9 @@
 	)
 	(zone
 		(net "GND")
-		(layer "In1.Cu")
+		(layer "F.Cu")
 		(uuid "c557fdea-7202-4a97-a00d-9af0261fe3d4")
-		(name "GND reference plane")
+		(name "GND pour")
 		(hatch edge 0.5)
 		(connect_pads
 			(clearance 0.5)
@@ -100016,9 +100012,9 @@
 	)
 	(zone
 		(net "GND")
-		(layer "In2.Cu")
+		(layer "B.Cu")
 		(uuid "060c5bb0-7b2d-4892-9c25-be58ec34d26c")
-		(name "GND reference plane")
+		(name "GND pour")
 		(hatch edge 0.5)
 		(connect_pads
 			(clearance 0.5)

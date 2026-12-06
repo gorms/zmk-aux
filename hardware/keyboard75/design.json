@@ -4506,7 +4506,7 @@
       "stabilizer_u": null
     }
   ],
-  "architecture": "integrated-four-layer",
+  "architecture": "integrated-two-layer",
   "layers": 4,
   "status_leds": [
     {

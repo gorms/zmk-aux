@@ -1,7 +1,7 @@
 # Integrated 75% US ANSI keyboard
 
 Open **keyboard75.kicad_pro** in KiCad 10. This is the primary hardware project:
-one four-layer PCB containing the NORA-B106 compute circuitry, 84-key matrix,
+one two-layer PCB containing the NORA-B106 compute circuitry, 84-key matrix,
 USB/power and PCM5102A stereo line output.
 
 [PCB preview](review/placement.png) · [Five-sheet schematic PDF](review/schematic.pdf)
@@ -15,7 +15,7 @@ Shift. `layout.json` and `matrix.csv` define the switch centers. The PCB is a
 U5, the NORA-B106 radio module, mounts on the underside at (158.4, 8.05) mm
 with its antenna tip flush with the straight top edge. The six antenna ground
 pads sit fully on the PCB. The stepped antenna keepout extends 3.35 mm inward
-on all four copper layers. F7 and F8 use sockets rotated 180° about their key
+on both copper layers. F7 and F8 use sockets rotated 180° about their key
 centers to clear the radio. Their diodes, the crystal, its load capacitors,
 supply bypass and I²S source resistors sit on the underside.
 Keep the plate, case metal and fasteners at least 10 mm from the antenna.
@@ -42,11 +42,9 @@ The top-side placement file and paste layer are empty. The MX switches and
 Cherry stabilizers still install mechanically from above. Through-hole jack and
 harness assembly remain separate operations from surface-mount reflow.
 
-The four-layer, 1.6 mm board uses the JLC04161H-7628 stackup. Each outer
-signal layer has an adjacent inner GND plane. The antenna rule area excludes
-copper on all four layers. The USB90 class specifies 0.190 mm outer-layer
-traces with a 0.127 mm gap for the 90 Ω differential target. Confirm finished
-impedance with the fabricator before ordering.
+The nominal 1.6 mm board uses two 35 µm copper layers with a ground pour
+on each side. The USB pair width and gap from the previous four-layer stackup
+require recalculation and fabricator confirmation for a 90 Ω differential target.
 
 ## Battery and system power
 

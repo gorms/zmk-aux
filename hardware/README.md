@@ -1,7 +1,7 @@
 # Keyboard hardware
 
 Open [keyboard75/keyboard75.kicad_pro](keyboard75/keyboard75.kicad_pro) in KiCad 10.
-The [integrated four-layer keyboard](keyboard75/README.md) combines the nRF5340
+The [integrated two-layer keyboard](keyboard75/README.md) combines the nRF5340
 module, 84-key US ANSI matrix, USB/power and stereo AUX line output on one PCB.
 
 - `keyboard75/`: primary native KiCad project, local libraries and layout data.

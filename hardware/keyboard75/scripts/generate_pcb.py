@@ -192,6 +192,8 @@ def main():
     # Add a ground pour to each outer layer.
     for layer in [p.F_Cu,p.B_Cu]:
         fill=p.ZONE(board);fill.SetLayer(layer);fill.SetNet(board.FindNet('GND'));fill.SetZoneName('GND pour')
+        fill.SetPadConnection(p.ZONE_CONNECTION_THT_THERMAL)
+        fill.SetLocalClearance(MM(.25));fill.SetMinThickness(MM(.2))
         outline=fill.Outline();outline.NewOutline()
         for x,y in boundary:outline.Append(MM(x),MM(y))
         board.Add(fill)
